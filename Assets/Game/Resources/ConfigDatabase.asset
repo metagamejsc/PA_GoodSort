@@ -1,0 +1,469 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 13eaf8d0769ff0747b649ef483007015, type: 3}
+  m_Name: ConfigDatabase
+  m_EditorClassIdentifier: 
+  maxLevel: 85
+  defaultInventory:
+  - id: 2
+    amount: 5
+  defaultValueFormat: '#,##0'
+  uiGrayscale: {fileID: 2100000, guid: 09dde368955e2cd41b722acd20033c7a, type: 2}
+  defaultWalls:
+  - {fileID: 11400000, guid: 00e9deaa03cf6ff49bccefd0a9f5a230, type: 2}
+  defaultPieces:
+  - {fileID: 11400000, guid: af0a873861682514581c47a7a8e53c3c, type: 2}
+  heartRegenCooldown: 900
+  maxHeart: 5
+  levelWinstreak: 13
+  levelStarterPack: 6
+  levelSpecialPack: 16
+  levelRainOfBooster: 25
+  doubleItems:
+  - id: 101
+  - id: 102
+  - id: 103
+  - id: 104
+  - id: 111
+  - id: 112
+  - id: 113
+  audioConfig:
+    home:
+      audios:
+      - clip: {fileID: 8300000, guid: 7635b6e7c6382d34e960ff8f4209ba46, type: 3}
+        channel: 1
+        volume: 0.75
+        loop: 1
+        delay: 0
+    loading:
+      audios:
+      - clip: {fileID: 8300000, guid: 594ca970ba3040f469a5413b96e03f95, type: 3}
+        channel: 1
+        volume: 1
+        loop: 1
+        delay: 0
+    ingame:
+      audios:
+      - clip: {fileID: 8300000, guid: 8c2b3486efd3e64469df7a466d50774c, type: 3}
+        channel: 1
+        volume: 0.75
+        loop: 1
+        delay: 0
+    victory:
+      audios:
+      - clip: {fileID: 8300000, guid: e72e9155bfc77df418504d7821fc2925, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    lose:
+      audios:
+      - clip: {fileID: 8300000, guid: ec419c059787ec145802a8b28c8d0053, type: 3}
+        channel: 1
+        volume: 1
+        loop: 0
+        delay: 0
+    building:
+      audios:
+      - clip: {fileID: 8300000, guid: c37ba09c5dc90594ca59843723bb086d, type: 3}
+        channel: 0
+        volume: 0
+        loop: 0
+        delay: 0
+    buttonPress:
+      audios:
+      - clip: {fileID: 8300000, guid: 943871cdf651da04ba03c101562f3ed9, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    openChest:
+      audios:
+      - clip: {fileID: 8300000, guid: 8b6d70810af2bb64ebbd7ea095346c42, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    iapComplete:
+      audios:
+      - clip: {fileID: 8300000, guid: 695369d34e80f7b48ad450b330f57126, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    pickElement:
+      audios:
+      - clip: {fileID: 8300000, guid: f3a1d873341af8a43bd5495cf6f4715c, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    dropElement:
+      audios:
+      - clip: {fileID: 8300000, guid: ee0ea9bbdfd08464cbcb42eee8f29b09, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    mergeElement:
+      audios:
+      - clip: {fileID: 8300000, guid: 56290bbe7bb1d6446a4d5f2320267a71, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    starCollect:
+      audios: []
+    itemCollect:
+      audios:
+      - clip: {fileID: 8300000, guid: ff48fb2bfe8460c4aaf529383b879347, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    tickSound:
+      audios:
+      - clip: {fileID: 8300000, guid: 7c4aca31303136041b0a5466165ca910, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    lastTickSound:
+      audios:
+      - clip: {fileID: 8300000, guid: 14d38e65216a0694b9bb6ef542ae87c8, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    breakSound:
+      audios:
+      - clip: {fileID: 8300000, guid: f07751a127dd91545881948dfe2abe96, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    startPhase:
+      audios:
+      - clip: {fileID: 8300000, guid: 37b8c67e1532f8c429e712069ed7ab5c, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+      - clip: {fileID: 8300000, guid: fa1a055174aeb5d468b41d30a19aa3af, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 1
+    endPhase:
+      audios: []
+    loseBattle:
+      audios:
+      - clip: {fileID: 8300000, guid: b912b8d705c667a41821a476738dfdce, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    winBattle:
+      audios:
+      - clip: {fileID: 8300000, guid: eaf6c9663c2437e4d9bc78a0e7a7e637, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    smallHammer:
+      audios:
+      - clip: {fileID: 8300000, guid: 33f364ec433e75b4d8d4b750cb2918a6, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    magicWand:
+      audios:
+      - clip: {fileID: 8300000, guid: fbcdecd07a8421d479e7d28627f064fe, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    timeFreeze:
+      audios:
+      - clip: {fileID: 8300000, guid: f5a26ca24735c014b8c177d64fff8bf4, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    reroll:
+      audios:
+      - clip: {fileID: 8300000, guid: 0462a1fd86b336a40ad05252b2ae19dd, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    bigHammer:
+      audios:
+      - clip: {fileID: 8300000, guid: 33f364ec433e75b4d8d4b750cb2918a6, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    moreTime:
+      audios:
+      - clip: {fileID: 8300000, guid: ea39772e8b05370439c69ee3991ea0f2, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    doubleStar:
+      audios:
+      - clip: {fileID: 8300000, guid: a81f6ad9d55884343a33acc1c9998e12, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    buildFurniture:
+      audios:
+      - clip: {fileID: 8300000, guid: dae9a3acbd763da49be4ed1335718938, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+      - clip: {fileID: 8300000, guid: 642225fc97da70b419f5a3159f042137, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+      - clip: {fileID: 8300000, guid: affd5ab41ef32464c8cff2a8e12c17bf, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    unlockFurniture:
+      audios:
+      - clip: {fileID: 8300000, guid: 0bde2a7b383102c47bd3c942c7734429, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    completeRoom:
+      audios:
+      - clip: {fileID: 8300000, guid: 3a0f10ccf4669e548ac34252381a9cb2, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    unlockRoom:
+      audios:
+      - clip: {fileID: 8300000, guid: 520903a38bd94fe4191354defe973edd, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    bling:
+      audios:
+      - clip: {fileID: 8300000, guid: 41252482e6bfe8240b68346476d2d577, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    unlock:
+      audios:
+      - clip: {fileID: 8300000, guid: a890c8c78c5e1064991deb37b93ba555, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    firePaper:
+      audios:
+      - clip: {fileID: 8300000, guid: 81eacb1c094b9dd43be6018cf175f569, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    card1:
+      audios:
+      - clip: {fileID: 8300000, guid: 49b4121e2a8f0b144857458e6c898d07, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    card2:
+      audios:
+      - clip: {fileID: 8300000, guid: 32fddec68cb64a34e9aa459d9f0803ec, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    card3:
+      audios:
+      - clip: {fileID: 8300000, guid: 82c91bd68ecb63c4b8ff52a41dbdfae2, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    card4:
+      audios:
+      - clip: {fileID: 8300000, guid: 9e4292ba620b65d44aca5325137c95b2, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    card5:
+      audios:
+      - clip: {fileID: 8300000, guid: d367ad1c14c1a704990ab40055bca392, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    unlockAnimCard:
+      audios:
+      - clip: {fileID: 8300000, guid: 4be75e4746193144582b5f90f800c84e, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    battleSearch:
+      audios:
+      - clip: {fileID: 8300000, guid: 556a46a348ae7344e8c5b0e69d2f0315, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    searchBot:
+      audios:
+      - clip: {fileID: 8300000, guid: 9b867d361f3a1694d88fcf96d0e0342e, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+    doneSearch:
+      audios:
+      - clip: {fileID: 8300000, guid: c0347c49e2700a841a82546c899a3b70, type: 3}
+        channel: 2
+        volume: 1
+        loop: 0
+        delay: 0
+  vfxConfig:
+    merge:
+      particles:
+      - {fileID: 198610475595956014, guid: a08cfa926d2fafa4b8cadd834cb2684d, type: 3}
+      audios:
+        audios: []
+    merge2:
+      particles:
+      - {fileID: 198610475595956014, guid: a08cfa926d2fafa4b8cadd834cb2684d, type: 3}
+      audios:
+        audios: []
+    merge3:
+      particles:
+      - {fileID: 198610475595956014, guid: a08cfa926d2fafa4b8cadd834cb2684d, type: 3}
+      audios:
+        audios: []
+    mergeComboText:
+    - particles:
+      - {fileID: 2838751024732315622, guid: f74a12bcb4eb77749a21af3a76cac563, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 49a0473ce1545fd4086bc12c606e6292, type: 3}
+          channel: 2
+          volume: 0.5
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 1086005693611949256, guid: 70de81366278e2e43a8f0629e7ccd4af, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 69f530f8d8ab2d3489c3bbe8ea695acc, type: 3}
+          channel: 2
+          volume: 0.5
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 2148151813042794434, guid: 61567f0cacf1f4247a88c4d08044279d, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: bcdcdc5b08d474d448e6422e009cc439, type: 3}
+          channel: 2
+          volume: 0.5
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 2365015965185553246, guid: 98ca1545a5a326d499c15395a449ea82, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 381023b889c850a4eb3aad4b14af3dd7, type: 3}
+          channel: 2
+          volume: 1
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 8145106128252619856, guid: 2180466f30da6304d95a29f3318f739d, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: e3ec77bae9026d54786970a4dbe22218, type: 3}
+          channel: 2
+          volume: 1
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 1476300369419496993, guid: a54a154a3c2127b48bddf113585388a7, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 18553dc6acca6c24dbf5d041ca35f486, type: 3}
+          channel: 2
+          volume: 0.5
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 5269074398692245638, guid: 00df12d0fa3cd4048a6a10011183f7ce, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 9c83c81e04015a94d872f61ad4fe85f4, type: 3}
+          channel: 2
+          volume: 1
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 5577681443997587611, guid: 728504fc9a327c84cb519f10ca35b603, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: bea191225386442428ab5c29b1011a7e, type: 3}
+          channel: 2
+          volume: 0.5
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 2394224283531539923, guid: 1dfb2ddfd0434c34dbf8e42a13314726, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 8f2d90f36494efe40b9a87770d77101a, type: 3}
+          channel: 2
+          volume: 1
+          loop: 0
+          delay: 0
+    - particles:
+      - {fileID: 1012822399121246189, guid: 526f6deab0cb3324297ea50195568bce, type: 3}
+      audios:
+        audios:
+        - clip: {fileID: 8300000, guid: 9cfed771de93bee4ea35ef9af8c3dce0, type: 3}
+          channel: 2
+          volume: 1
+          loop: 0
+          delay: 0
+    dragHighlight:
+      particles:
+      - {fileID: 1429813147671620908, guid: 0811199619cc78340a61f843bdba873d, type: 3}
+      audios:
+        audios: []
+    buildFurniture:
+      particles:
+      - {fileID: 19855650, guid: 4821597675bd6724c8e4c9e152c1abcc, type: 3}
+      audios:
+        audios: []
