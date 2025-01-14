@@ -285,7 +285,7 @@ public class LevelGenerator : MonoBehaviour {
         }
 
         private void Clear(List<Cell> cells) {
-            Element[] elements = generator.elementsContainer.GetComponentsInChildren<Element>();
+            ElementItem[] elements = generator.elementsContainer.GetComponentsInChildren<ElementItem>();
 
             for (int i = 0; i < elements.Length; i++) {
                 DestroyImmediate(elements[i].gameObject);
@@ -1327,14 +1327,14 @@ public static class LevelHelper {
         }
     }
 
-    private static Element CreateElementPreview(Transform container, Cell cell, int layer, int index, int element) {
+    private static ElementItem CreateElementPreview(Transform container, Cell cell, int layer, int index, int element) {
         Slot slot = cell.Slots[index];
 
         Vector3 position = slot.View.Container.position + Cell.offset * 2 * layer;
 
         ElementData data = ElementDatabase.Instance.GetDataById(element);
 
-        Element instance = Object.Instantiate(data.Prefab, position, Quaternion.identity, container);
+        ElementItem instance = Object.Instantiate(data.Prefab, position, Quaternion.identity, container);
 
         return instance;
     }

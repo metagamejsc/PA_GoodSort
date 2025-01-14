@@ -1,4 +1,4 @@
-using TMPro;
+
 using UnityEngine;
 using Spine.Unity;
 using DG.Tweening;
@@ -8,7 +8,7 @@ public class CellLock : MonoBehaviour
     [Tooltip("Value must be greater than 4!!!")]
     [SerializeField] private int hitsToBreak = 0;
     [SerializeField] private GameObject hitsToBreakGameObj;
-    [SerializeField] private TextMeshProUGUI hitsToBreakText;
+    //[SerializeField] private TextMeshProUGUI hitsToBreakText;
 
     [SerializeField] private SkeletonGraphicUI skeletonGraphicUI;
     [SerializeField, SpineAnimation] string[] animationQueue;
@@ -74,7 +74,7 @@ public class CellLock : MonoBehaviour
 
     private void UpdateUI()
     {
-        hitsToBreakText?.SetText(hitsToBreak.ToString());
+        //hitsToBreakText?.SetText(hitsToBreak.ToString());
 
         switch(hitsToBreak)
         {

@@ -6,20 +6,20 @@ public class ElementView : MonoBehaviour {
     [SerializeField] private Transform container;
 
     private ElementData data;
-    private Element instance;
+    private ElementItem instance;
 
     public ElementData Data => data;
 
     public Transform Container => container;
 
-    public Element Instance => instance;
+    public ElementItem Instance => instance;
 
     public bool HasElement => instance != null;
 
     public bool Hidden => hidden;
 
-    public void TakeElement(Element element, ElementData data, bool resetPosition = true) {
-        this.instance = element;
+    public void TakeElement(ElementItem elementItem, ElementData data, bool resetPosition = true) {
+        this.instance = elementItem;
         this.data = data;
 
         instance.transform.SetParent(Container);

@@ -9,7 +9,7 @@ public interface IPlayerInputListener {
     void OnFocus(bool isFocus);
 }
 
-public class PlayerInputHandler : MonoBehaviour, IPointerDownHandler, IPointerMoveHandler, IPointerUpHandler, IPointerClickHandler {
+public class PlayerInputHandler : MonoBehaviour, IPointerDownHandler, IDragHandler, IPointerUpHandler, IPointerClickHandler {
     public bool active = true;
 
     [SerializeField]private IPlayerInputListener listener;
@@ -60,15 +60,6 @@ public class PlayerInputHandler : MonoBehaviour, IPointerDownHandler, IPointerMo
         }
     }
 
-    public void OnPointerMove(PointerEventData eventData) {
-        if (!active) return;
-
-        if (eventData.pointerId != pointerId) return;
-
-        if (listener != null) {
-            listener.OnPointerMove(eventData.position);
-        }
-    }
 
     public void OnPointerUp(PointerEventData eventData) {
         if (!active) return;
@@ -86,6 +77,17 @@ public class PlayerInputHandler : MonoBehaviour, IPointerDownHandler, IPointerMo
 
         if (listener != null) {
             listener.OnPointerClick(eventData.position);
+        }
+    }
+
+    public void OnDrag(PointerEventData eventData)
+    {
+        if (!active) return;
+
+        if (eventData.pointerId != pointerId) return;
+
+        if (listener != null) {
+            listener.OnPointerMove(eventData.position);
         }
     }
 }

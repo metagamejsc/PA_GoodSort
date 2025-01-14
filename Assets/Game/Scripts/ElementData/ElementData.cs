@@ -10,18 +10,18 @@ public class ElementData : ScriptableObject, IIdentify<int> {
     [SerializeField] private int id;
     [SerializeField, SpriteField] private Sprite icon;
     [SerializeField, TextArea(3, 5)] private string description;
-    [SerializeField, ResourcePath(typeof(Element))] private string prefab;
+    [SerializeField, ResourcePath(typeof(ElementItem))] private string prefab;
     [SerializeField] private ItemStack price;
 
-    [System.NonSerialized] private Element prefabLoaded;
+    [System.NonSerialized] private ElementItem prefabLoaded;
 
     public int Id => id;
     public Sprite Icon => icon;
     public string Description => description;
-    public Element Prefab {
+    public ElementItem Prefab {
         get {
             if (prefabLoaded == null) {
-                prefabLoaded = Resources.Load<Element>(prefab);
+                prefabLoaded = Resources.Load<ElementItem>(prefab);
             }
 
             return prefabLoaded;

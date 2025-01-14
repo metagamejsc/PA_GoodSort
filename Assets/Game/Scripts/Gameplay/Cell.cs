@@ -170,7 +170,7 @@ public class Cell : MonoBehaviour {
         return null;
     }
 
-    public Element GiveUpElement(Slot slot)
+    public ElementItem GiveUpElement(Slot slot)
     {
         for (int i = 0; i < slots.Length; i++)
         {
@@ -187,7 +187,7 @@ public class Cell : MonoBehaviour {
         return null;
     }
 
-    public void TakeElement(Slot slot, Element element, ElementData data, bool resetPosition = true)
+    public void TakeElement(Slot slot, ElementItem elementItem, ElementData data, bool resetPosition = true)
     {
         for (int i = 0; i < slots.Length; i++)
         {
@@ -203,7 +203,7 @@ public class Cell : MonoBehaviour {
                     newLayerData[i] = data.Id;
                     AddLayer(newLayerData);
                 }
-                slots[i].TakeElement(element, data, resetPosition);
+                slots[i].TakeElement(elementItem, data, resetPosition);
                 break;
             }
         }

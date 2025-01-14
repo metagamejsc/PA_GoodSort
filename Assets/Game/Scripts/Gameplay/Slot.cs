@@ -31,8 +31,8 @@ public class Slot : DragItem {
         return collectable != null;
     }
 
-    public void TakeElement(Element element, ElementData data, bool resetPosition = true) {
-        view.TakeElement(element, data, resetPosition);
+    public void TakeElement(ElementItem elementItem, ElementData data, bool resetPosition = true) {
+        view.TakeElement(elementItem, data, resetPosition);
         if(view != null && view.Instance != null)
         {
             view.Instance.PlayBounce(offsetBounce, 0.125f, 0.1f, Ease.Linear, false, () =>
@@ -42,20 +42,20 @@ public class Slot : DragItem {
         }
     }
 
-    public Element GiveUpElement() {
-        Element element = view.Instance;
+    public ElementItem GiveUpElement() {
+        ElementItem elementItem = view.Instance;
         view.GiveUpElement();
-        return element;
+        return elementItem;
     }
 
     public void PushPendingElement() {
         if (pendingView.Instance != null) {
-            Element element = pendingView.Instance;
+            ElementItem elementItem = pendingView.Instance;
             ElementData data = pendingView.Data;
 
             pendingView.GiveUpElement();
 
-            view.TakeElement(element, data, true);
+            view.TakeElement(elementItem, data, true);
             view.Instance.ShowNormalState();
         }
     }

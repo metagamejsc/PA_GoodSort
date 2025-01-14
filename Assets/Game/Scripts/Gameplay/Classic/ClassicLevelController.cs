@@ -435,9 +435,9 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     protected virtual void SwitchElement(Slot from, Slot to) {
         TotalMove++;
         ElementData data = from.View.Data;
-        Element element = from.Cell.GiveUpElement(from);
+        ElementItem elementItem = from.Cell.GiveUpElement(from);
 
-        to.Cell.TakeElement(to, element, data, true);
+        to.Cell.TakeElement(to, elementItem, data, true);
 
         if (from.Cell.IsEmpty) {
             from.Cell.PushNextElements();

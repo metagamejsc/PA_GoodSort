@@ -1,0 +1,945 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="e520c511-09a8-4acb-93f9-9bf8af70adf1" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/.idea.good_sort_playable/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/Game/Data/New Palette.prefab" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Assets/SVC_Luna.asset" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/luna.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.good_sort_playable/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.good_sort_playable/.idea/encodings.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.good_sort_playable/.idea/indexLayout.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.idea.good_sort_playable/.idea/vcs.xml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Games/Pieces/cell_3_full.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Games/Pieces/cell_3_full.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_1000.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_1000.prefab.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Data/New Palette.prefab.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_1001.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_1001.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_1002.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_1002.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_12.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_12.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_13.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_13.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_14.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_14.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_16.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_16.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_17.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_17.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_18.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_18.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_2.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_2.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_24.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_24.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_26.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_26.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_28.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_28.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_3.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_3.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_30.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_30.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_32.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_32.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_35.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_35.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_38.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_38.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_4.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_4.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_41.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_41.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_42.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_42.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_43.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_43.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_48.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_48.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_5.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_5.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_52.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_52.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_53.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_53.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_54.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_54.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_55.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_55.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_6.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_6.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_63.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_63.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_65.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_65.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_66.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_66.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_67.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_67.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_68.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_68.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_69.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_69.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_72.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_72.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_74.prefab" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_74.prefab.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_76.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_76.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_77.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_77.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_78.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_78.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_81.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_81.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_84.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_84.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_Empty/Level_Empty.prefab" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Resources/Levels/Level_Empty/Level_Empty.prefab" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/ElementData/ElementData.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/ElementData/ElementData.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/ElementData/ElementView.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/ElementData/ElementView.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Cell.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Cell.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/ClassicLevelController.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/ClassicLevelController.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/DragItem.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/DragItem.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/PlayerInputHandler.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/PlayerInputHandler.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Element.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementItem.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Element.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementItem.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementSpecial.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementItemSpecial.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementSpecial.cs.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementItemSpecial.cs.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/LevelGenerator.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/LevelGenerator.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/PlayMode/CellLock/CellLock.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/PlayMode/CellLock/CellLock.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Slot.cs" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Slot.cs" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Game/Spines/UI/InGame/CellLock/lock_Material.mat" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Game/Spines/UI/InGame/CellLock/lock_Material.mat" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/Scenes/SampleScene.unity" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/1 The Spine GameObject.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/1 The Spine GameObject.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/2 Controlling Animation.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/2 Controlling Animation.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/3 Controlling Animation Continued.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/3 Controlling Animation Continued.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/4 Object Oriented Sample.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/4 Object Oriented Sample.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/5 Basic Platformer.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/5 Basic Platformer.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/6 SkeletonGraphic.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Getting Started/6 SkeletonGraphic.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Images.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Images/outline-shaders-heading.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Images/outline-shaders-heading.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Animation Tester.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Animation Tester/Animation Tester.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Animation Tester/Animation Tester.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Animation Tester/SpineAnimationTesterTool.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Animation Tester/SpineAnimationTesterTool.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/AtlasRegionAttacher.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/AtlasRegionAttacher.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/BlendModes.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/BlendModes.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Drunkboy.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Drunkboy.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/FixedTimestepUpdates.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/FixedTimestepUpdates.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Freezeboy.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Freezeboy.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Goblins.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Goblins.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Instantiate from Script.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Instantiate from Script.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Goggles Normal.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Goggles Normal.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Goggles Tactical.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Goggles Tactical.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Gun Freeze.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Gun Freeze.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Gun Normal.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip Assets/Gun Normal.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Equip.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Skins.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match Skins.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Mix and Match.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Outline Shaders.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Outline Shaders.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Per Instance Material Properties.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Per Instance Material Properties.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/RenderTexture FadeOut Transparency.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/RenderTexture FadeOut Transparency.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonAnimationMulti.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonAnimationMulti.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonRenderSeparator.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonRenderSeparator.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Animated Physics.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Animated Physics.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Eyes.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Eyes.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility GroundConstraint.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility GroundConstraint.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Platformer HingeChain Physics.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Platformer HingeChain Physics.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Ragdoll.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SkeletonUtility Ragdoll.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SpineGauge.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SpineGauge.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Sprite Shaders.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/Sprite Shaders.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SpriteMask and RectMask2D.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/SpriteMask and RectMask2D.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/StateMachine SkeletonAnimation.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/StateMachine SkeletonAnimation/Hero Logic StateMachine.controller" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/StateMachine SkeletonAnimation/Hero Logic StateMachine.controller.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/StateMachine SkeletonAnimation/Mecanim Logic SkeletonAnimation View.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/StateMachine SkeletonAnimation/Mecanim Logic SkeletonAnimation View.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/VertexEffect.unity" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Other Examples/VertexEffect.unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/AttackSpineboy.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/AttackSpineboy.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/DraggableTransform.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/DraggableTransform.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/FootSoldierExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/FootSoldierExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/BasicPlatformerController.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/BasicPlatformerController.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/ConstrainedCamera.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/ConstrainedCamera.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/Raptor.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/Raptor.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineBeginnerTwo.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineBeginnerTwo.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineBlinkPlayer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineBlinkPlayer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerInput.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerInput.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerModel.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerModel.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerView.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerView.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerViewGraphic.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyBeginnerViewGraphic.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyTargetController.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyTargetController.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyTargetControllerGraphic.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/SpineboyTargetControllerGraphic.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/TransitionDictionaryExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Getting Started Scripts/TransitionDictionaryExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Goblins.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Goblins.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/HandleEventWithAudioExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/HandleEventWithAudioExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/HeroEffectsHandlerExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/HeroEffectsHandlerExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/HurtFlashEffect.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/HurtFlashEffect.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MaterialPropertyBlockExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MaterialPropertyBlockExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MaterialReplacementExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MaterialReplacementExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic/DummyMecanimControllerExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic/DummyMecanimControllerExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic/MecanimToAnimationHandleExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic/MecanimToAnimationHandleExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic/SkeletonAnimationHandleExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mecanim as Logic/SkeletonAnimationHandleExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier/AnimationMatchModifierAsset.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier/AnimationMatchModifierAsset.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier/AnimationMatchModifierAsset.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier/AnimationMatchModifierAsset.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier/Default Match All Animations.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MecanimAnimationMatchModifier/Default Match All Animations.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipAssetExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipAssetExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipButtonExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipButtonExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipSystemExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipSystemExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipsVisualsComponentExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/EquipsVisualsComponentExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/MixAndMatchSkinsButtonExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/MixAndMatchSkinsButtonExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/MixAndMatchSkinsExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Mix and Match Character Customize/MixAndMatchSkinsExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MixAndMatch.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MixAndMatch.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MixAndMatchGraphic.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/MixAndMatchGraphic.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/RaggedySpineboy.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/RaggedySpineboy.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/ReloadSceneOnKeyDown.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/ReloadSceneOnKeyDown.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/RenderTextureFadeoutExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/RenderTextureFadeoutExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Rotator.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Rotator.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/RuntimeLoadFromExportsExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/RuntimeLoadFromExportsExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/BoneLocalOverride.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/BoneLocalOverride.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/CombinedSkin.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/CombinedSkin.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/Shaders.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/Shaders/Spine-Special-Skeleton-Ghost.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/Shaders/Spine-Special-Skeleton-Ghost.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/SkeletonGhost.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/SkeletonGhost.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/SkeletonGhostRenderer.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Ghost/SkeletonGhostRenderer.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Legacy.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Legacy/AtlasRegionAttacher.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Legacy/AtlasRegionAttacher.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Legacy/SpriteAttacher.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Legacy/SpriteAttacher.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/OutlineSkeletonGraphic.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/OutlineSkeletonGraphic.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/RenderCombinedMesh.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/RenderCombinedMesh.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/RenderExistingMesh.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/RenderExistingMesh.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/RootMotionDeltaCompensation.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/RootMotionDeltaCompensation.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Sample VertexEffects.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Sample VertexEffects/JitterEffectExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Sample VertexEffects/JitterEffectExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Sample VertexEffects/TwoByTwoTransformEffectExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/Sample VertexEffects/TwoByTwoTransformEffectExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SetRigidbodySolverIterations.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SetRigidbodySolverIterations.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonAnimationFixedTimestep.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonAnimationFixedTimestep.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonAnimationMulti.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonAnimationMulti/SkeletonAnimationMulti.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonAnimationMulti/SkeletonAnimationMulti.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonColorInitialize.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonColorInitialize.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonGraphicMirror.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonGraphicMirror.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonGraphicPlayAnimationAtEvent.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonGraphicPlayAnimationAtEvent.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/RenderQuadMaterial.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/RenderQuadMaterial.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/RenderQuadShader.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/RenderQuadShader.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonGraphicRenderTexture.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonGraphicRenderTexture.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonRenderTexture.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonRenderTexture.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonRenderTextureBase.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonRenderTextureBase.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonRenderTextureFadeout.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonRenderTexture/SkeletonRenderTextureFadeout.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor/SkeletonRagdoll2DInspector.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor/SkeletonRagdoll2DInspector.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor/SkeletonRagdollInspector.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor/SkeletonRagdollInspector.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor/spine-unity-examples-editor.asmdef" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/Editor/spine-unity-examples-editor.asmdef.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonRagdoll.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonRagdoll.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonRagdoll2D.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonRagdoll2D.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonUtilityEyeConstraint.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonUtilityEyeConstraint.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonUtilityGroundConstraint.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonUtilityGroundConstraint.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonUtilityKinematicShadow.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SkeletonUtility Modules/SkeletonUtilityKinematicShadow.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SlotTintBlackFollower.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SlotTintBlackFollower.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SpineEventUnityHandler.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Sample Components/SpineEventUnityHandler.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpawnFromSkeletonDataExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpawnFromSkeletonDataExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpawnSkeletonGraphicExample.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpawnSkeletonGraphicExample.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineGauge.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineGauge.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Spineboy.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/Spineboy.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyBodyTilt.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyBodyTilt.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyFacialExpression.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyFacialExpression.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyFootplanter.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyFreeze.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyFreeze.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyPole.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyPole.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Scripts/SpineboyPoleGraphic.cs.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Footstep.ogg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Footstep.ogg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Hardfall.ogg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Hardfall.ogg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Jump.ogg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Jump.ogg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Spineboygun.ogg" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Sound/Spineboygun.ogg.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon2.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon2.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon3.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon3.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon4.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon4.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon5.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon5.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon6.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon6.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon2.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon2.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon3.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon3.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon4.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon4.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon5.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon5.mat.meta" beforeDir="false" afterPath="$PROJECT_DIR$/Assets/SVC_Luna.asset.meta" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon6.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/dragon_dragon6.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/license.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Dragon/license.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Eyes/eyes_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/Equipment/Equipment_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FS_White_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FootSoldier.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FootSoldier.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FootSoldier_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/FootSoldier_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/license.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/FootSoldier/license.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/Gauge_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/ReferenceAssets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/ReferenceAssets/Fill.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Gauge/ReferenceAssets/Fill.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/dagger.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/dagger.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Goblins/goblins_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/attack.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/attack.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/crouch-from fall.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/crouch-from fall.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/crouch.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/crouch.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/fall.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/fall.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/head-turn.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/head-turn.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/idle-from fall.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/idle-from fall.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/idle.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/idle.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/jump.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/jump.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/run-from fall.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/run-from fall.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/run.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/run.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/walk.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/ReferenceAssets/walk.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_MaterialOutline.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_MaterialOutline.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_MaterialOutlineOnly.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_MaterialOutlineOnly.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/hero-pro_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/license.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Hero/license.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/Raggedy Spineboy_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/raggedy spineboy.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raggedy Spineboy/raggedy spineboy.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/Jump.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/Jump.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/gungrab.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/gungrab.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/gunkeep.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/gunkeep.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/walk.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/ReferenceAssets/walk.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Raptor/raptor_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Runtime Template Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Runtime Template Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/Doi_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/ReferenceAssets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/ReferenceAssets/blink.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/ReferenceAssets/blink.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/ReferenceAssets/main.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Spineunitygirl/ReferenceAssets/main.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-diffuse-pma_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-emission.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-emission.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-normals.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman-normals.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/Stretchyman/stretchyman_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pma_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pro.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pro.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pro_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/mix-and-match/mix-and-match-pro_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/SpriteMask_Mask.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/SpriteMask_Mask.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_MaterialOutline.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_MaterialOutline.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Material_InsideMask.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Material_InsideMask.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Material_OutsideMask.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pma_Material_OutsideMask.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pro.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pro.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pro_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/raptor-pro-and-mask/raptor-pro_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/aim.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/aim.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/death.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/death.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/footstep.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/footstep.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/hoverboard.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/hoverboard.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/idle-turn.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/idle-turn.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/idle.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/idle.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/jump.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/jump.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/portal.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/portal.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/run-to-idle.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/run-to-idle.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/run.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/run.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/shoot.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/shoot.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/walk.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/ReferenceAssets/walk.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy-pro_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy_spineboy.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-pro/spineboy_spineboy.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/goggles-normal.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/goggles-normal.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/goggles-tactical.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/goggles-tactical.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/gun-freeze.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/gun-freeze.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/gun-normal.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/Equips/gun-normal.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/death.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/death.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/diagonal.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/diagonal.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/footstep.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/footstep.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/frozen.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/frozen.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/gun toss.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/gun toss.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/hit old.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/hit old.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/hit.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/hit.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/idle.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/idle.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/idlebag.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/idlebag.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/jump old.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/jump old.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/jump rm.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/jump rm.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/jump.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/jump.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/pole.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/pole.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/run rm.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/run rm.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/run.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/run.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/shoot.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/shoot.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/walk rm.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/walk rm.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/walk.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/ReferenceAssets/walk.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy-unity.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy-unity.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy-unity_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy-unity_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Material Fill.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Material Fill.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Material Grayscale.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Material Grayscale.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/spineboy-unity/spineboy_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/square32.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/square32.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes.atlas.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes.atlas.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Atlas.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Atlas.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material-Additive.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material-Additive.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material-Multiply.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material-Multiply.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material-Screen.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material-Screen.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_Material.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_SkeletonData.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/Spine Skeletons/whirlyblendmodes/whirlyblendmodes_SkeletonData.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/spine-unity-examples.asmdef" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/Spine Examples/spine-unity-examples.asmdef.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Documentation.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Fonts.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Fonts/LiberationSans.ttf" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Fonts/LiberationSans.ttf.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Drop Shadow.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Drop Shadow.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Fallback.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Outline.mat" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF - Outline.mat.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Fonts &amp; Materials/LiberationSans SDF.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Sprite Assets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Sprite Assets/EmojiOne.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Style Sheets.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/Style Sheets/Default Style Sheet.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/TMP Settings.asset" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Resources/TMP Settings.asset.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/SDFFunctions.hlsl.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Custom-Atlas.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Bitmap-Mobile.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Bitmap.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF Overlay.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF SSD.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP LIT.shadergraph.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-HDRP UNLIT.shadergraph.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Masking.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile Overlay.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface-Mobile.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-Surface.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Lit.shadergraph.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF-URP Unlit.shadergraph.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_SDF.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMP_Sprite.shader.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro.cginc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro.cginc.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro_Mobile.cginc.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro_Properties.cginc.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Shaders/TMPro_Surface.cginc.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne.json.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Assets/TextMesh Pro/Sprites/EmojiOne.png.meta" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/manifest.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/manifest.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Packages/packages-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/Packages/packages-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectSettings.asset" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/ProjectVersion.txt" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/ProjectVersion.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ProjectSettings/QualitySettings.asset" beforeDir="false" afterPath="$PROJECT_DIR$/ProjectSettings/QualitySettings.asset" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/ElementData/ElementData.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/BagColllector.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Cabine.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/CameraController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Cell.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/ClassicLevelController.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Classic/DragItem.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/ElementItemSpecial.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/LevelGenerator.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/PlayMode/CellLock/CellLock.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Gameplay/Sheft.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/ItemData/ItemStack.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/Game/Scripts/Manager/ConfigDatabase.cs" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/Assets/HAVIGAME/Runtime/Core/Runtime/Pool/GameObjectPool/GameObjectPool.cs" root0="FORCE_HIGHLIGHTING" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectId" id="2rO4zdgiO97S01yovezzWaro9aF" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Discover.Launch.Via.Unity": "true",
+    "RunOnceActivity.OpenProjectViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "WebServerToolWindowFactoryState": "false",
+    "nodejs_package_manager_path": "npm",
+    "vue.rearranger.settings.migration": "true"
+  }
+}]]></component>
+  <component name="RunManager" selected="Attach to Unity Editor.Attach to Unity Editor">
+    <configuration name="UnitTests (batch mode)" type="RunUnityExe" factoryName="Unity Executable">
+      <option name="EXE_PATH" value="F:\Unity\UnityEditor\2022.3.47f1\Editor\Unity.exe" />
+      <option name="PROGRAM_PARAMETERS" value="-runTests -batchmode -projectPath F:\Unity\Unity_Project\good_sort_playable -testResults Logs/results.xml -testPlatform EditMode -debugCodeOptimization" />
+      <option name="WORKING_DIRECTORY" value="F:\Unity\Unity_Project\good_sort_playable" />
+      <option name="PASS_PARENT_ENVS" value="1" />
+      <option name="USE_EXTERNAL_CONSOLE" value="0" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to Unity Editor &amp; Play" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="UNITY_ATTACH_AND_PLAY" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <method v="2" />
+    </configuration>
+    <configuration name="Attach to Unity Editor" type="UNITY_DEBUG_RUN_CONFIGURATION" factoryName="Unity Debug" show_console_on_std_err="false" show_console_on_std_out="false" port="50000" address="localhost">
+      <option name="allowRunningInParallel" value="false" />
+      <option name="listenPortForConnections" value="false" />
+      <option name="pid" />
+      <option name="projectPathOnTarget" />
+      <option name="selectedOptions">
+        <list />
+      </option>
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e520c511-09a8-4acb-93f9-9bf8af70adf1" name="Changes" comment="" />
+      <created>1736417052841</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1736417052841</updated>
+      <workItem from="1736417061235" duration="626000" />
+      <workItem from="1736475445347" duration="590000" />
+      <workItem from="1736735505486" duration="2642000" />
+      <workItem from="1736750532677" duration="229000" />
+      <workItem from="1736751304374" duration="663000" />
+      <workItem from="1736753607257" duration="1060000" />
+      <workItem from="1736756477301" duration="8866000" />
+      <workItem from="1736821658817" duration="6822000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="UnityCheckinConfiguration" checkUnsavedScenes="true" />
+  <component name="UnityProjectConfiguration" hasMinimizedUI="true" />
+  <component name="UnityUnitTestConfiguration" currentTestLauncher="EditMode" />
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="CLEAR_INITIAL_COMMIT_MESSAGE" value="true" />
+  </component>
+</project>
