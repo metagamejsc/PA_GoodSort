@@ -6,7 +6,7 @@ namespace HAVIGAME.Editor {
     public class GoodsSelectorPropertyDrawer : PropertyDrawer {
         public override void OnGUI(Rect position, SerializedProperty property, GUIContent label) {
 
-            ElementDatabase database = ElementDatabase.Instance;
+            /*ElementDatabase database = ElementDatabase.Instance;
             int capacity = database.GetCount();
             GUIContent[] gUIContents = new GUIContent[capacity + 1];
 
@@ -30,7 +30,7 @@ namespace HAVIGAME.Editor {
 
                 ElementData data = database.GetDataByIndex(selectedIndex - 1);
                 property.intValue = data.Id;
-            }
+            }*/
         }
     }
 }

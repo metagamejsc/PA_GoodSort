@@ -10,7 +10,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     [SerializeField] protected Raycaster raycaster;
 
 
-    protected List<Cell> cells;
+    public List<Cell> cells;
     protected Slot draggingSlot;
     protected Slot highlightSlot;
     protected ParticleSystem highlightVFX;
@@ -59,14 +59,14 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         
         dictBooster = new Dictionary<int, int>();
 
-        cells = generator.CellTilemap.GetComponentsInChildren<Cell>().ToList();
+        //cells = generator.CellTilemap.GetComponentsInChildren<Cell>().ToList();
 
         foreach (Cell cell in cells) {
             cell.Initialize();
         }
         generator.Generate(cells);
 
-        CameraController.Instance.UpdateCamera(generator.Bounds);
+        //CameraController.Instance.UpdateCamera(generator.Bounds);
 
         OnStartLevel();
     }
@@ -80,7 +80,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         LoadLevelOption levelOption = LoadLevelOption.Create(1,null,null);
         Initilaze(levelOption,null);
     }
-
+[ContextMenu("OnStartLevel")]
     protected override void OnStartLevel()
     {
         base.OnStartLevel();
@@ -164,6 +164,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
     public override void WinLevel(bool isWinBySkip = false) {
         base.WinLevel();
+        LunaManager.ins.ShowWinCard();
     }
 
     protected override void OnWinLevel(bool isWinBySkip = false)
@@ -174,6 +175,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
     public override void LoseLevel() {
         base.LoseLevel();
+        LunaManager.ins.ShowEndCard();
     }
 
     protected override void OnLoseLevel()
@@ -500,8 +502,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         if (IsResolving) return;
 
         if (IsAllCellEmpty()) {
+            Debug.LogError("win");
             WinLevel();
         } else if (IsAllCellFull()) {
+            Debug.LogError("lose");
             LoseLevel();
         }
     }
@@ -519,7 +523,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         foreach (var item in cells) {
             if (item.HasElement) return false;
         }
-
         return true;
     }
 

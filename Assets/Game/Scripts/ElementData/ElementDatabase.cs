@@ -8,7 +8,6 @@ public class ElementDatabase : Database<ElementDatabase, int, ElementData> {
         foreach (var item in database) {
             item.Dispose();
         }
-
         base.Dispose();
     }
 }
