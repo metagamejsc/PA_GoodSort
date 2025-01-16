@@ -92,29 +92,14 @@ public class Slot : DragItem {
     }
 
     public void CompletedElement(int combo) {
-        /*if (combo >= 10) {
-            ConfigDatabase.Instance.VfxConfig.merge3.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);
-        } else if (combo >= 5) {
-            ConfigDatabase.Instance.VfxConfig.merge2.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);
-        } else {
-            ConfigDatabase.Instance.VfxConfig.merge.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);
-        }*/
-
-        //var particle=ConfigDatabase.Instance.VfxConfig.merge.particles[0].Spawn(transform.position + offsetVfx);
         ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position + offsetVfx, Quaternion.identity);
-        //particle.Play();
         DestroyElement();
     }
 
     public void DestroyElement() {
         view.DestroyModel();
     }
-
-    public void CompletedPendingElement() {
-        ConfigDatabase.Instance.VfxConfig.merge.Play(pendingView.Instance.GetBounds().center + new Vector3(0, 0, -1), Quaternion.identity);
-
-        DestroyPendingElement();
-    }
+    
 
     public void DestroyPendingElement() {
         pendingView.DestroyModel();

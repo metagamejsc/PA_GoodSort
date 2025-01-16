@@ -16,7 +16,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     protected Slot highlightSlot;
     protected ParticleSystem highlightVFX;
     protected LevelInfomation infomation;
-    protected BagColllector bagColllector;
     private int boosterUsed;
     protected bool isUsingBooster;
     protected bool isResolving;
@@ -520,8 +519,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         if (slot.Cell.IsEmpty) {
             slot.Cell.PushNextElements();
         }
-        specialElement.Collect(bagColllector);
-
         CheckWinLose();
     }
 

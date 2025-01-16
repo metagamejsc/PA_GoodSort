@@ -275,22 +275,6 @@ public class Cell : MonoBehaviour {
         for (int i = 0; i < slots.Length; i++) {
             slots[i].CompletedElement(combo);
         }
-
-        /*ClassicLevelController levelController = GameController.Instance.LevelController as ClassicLevelController;
-        if (levelController.Parent != null)
-        {
-            BattleLevelController battleLevelController = levelController.Parent as BattleLevelController;
-            battleLevelController.OnResolve(this.transform.position + new Vector3(0, 0.35f, -1));
-            return;
-        }*/
-
-        if (combo > 1)
-        {
-            if(combo % 2 == 1)
-            {
-                ConfigDatabase.Instance.VfxConfig.mergeComboText[((combo-2) / 2) % ConfigDatabase.Instance.VfxConfig.mergeComboText.Length].Play(this.transform.position + new Vector3(0, 0.5f, -1), 1);
-            }
-        }
     }
 
     public void PlayCompleteAnimation(Action onCompleted = null) {
@@ -309,20 +293,7 @@ public class Cell : MonoBehaviour {
     Sequence moveSequence;
     Tween moveDown;
     public static readonly float speed = 5;
-    public void MoveDownTo(float yPos, float timeDelay, Action onComplete = null)
-    {
-        targetYPos = yPos;
-        Sequence moveSequence = DOTween.Sequence();
-
-        moveSequence.AppendInterval(timeDelay);
-        moveSequence.Append(this.transform.DOLocalMoveY(yPos, 0.3f).SetEase(Ease.Linear));
-
-        moveSequence.OnComplete(() =>
-        {
-            onComplete?.Invoke();
-            ResetName();
-        });
-    }
+   
 
     public void Destroy() {
         for (int i = 0; i < slots.Length; i++) {
@@ -354,12 +325,6 @@ public class Cell : MonoBehaviour {
     public int[] GetLayer(int index) {
         int[] result = layerDatas[index];
         return result;
-    }
-
-    public virtual void RemoveLayer(int index) {
-        layerDatas.RemoveAt(index);
-
-        UpdateExtension();
     }
 
     public int GetElementCountInLayer(int index) {
