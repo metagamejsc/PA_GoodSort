@@ -292,8 +292,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                     });*/
                 } else if (hitSlot.IsEmpty) {
 
-                } else if (hitSlot.CanCollect(out ICollectable collectable)) {
-                    CollectSpecialElement(hitSlot, collectable);
                 } else if (!hitSlot.IsEmpty && !hitSlot.Cell.IsLocked) {
                     draggingSlot = hitSlot;
                     highlightSlot = draggingSlot;
@@ -514,7 +512,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         });
     }
 
-    protected virtual void CollectSpecialElement(Slot slot, ICollectable specialElement) {
+    protected virtual void CollectSpecialElement(Slot slot) {
         slot.Cell.GiveUpElement(slot);
         if (slot.Cell.IsEmpty) {
             slot.Cell.PushNextElements();

@@ -87,7 +87,7 @@ public class Cell : MonoBehaviour {
         get {
             foreach (Slot slot in slots) {
                 if (slot.IsEmpty) return false;
-                if (slot.CanCollect(out ICollectable collectable)) return false;
+               
             }
 
             return true;

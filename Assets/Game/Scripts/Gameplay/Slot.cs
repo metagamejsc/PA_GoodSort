@@ -24,12 +24,7 @@ public class Slot : DragItem {
         view.ResetAll();
         pendingView.ResetAll();
     }
-
-    public bool CanCollect(out ICollectable collectable)
-    {
-        view.Instance.transform.TryGetComponent<ICollectable>(out collectable);
-        return collectable != null;
-    }
+    
 
     public void TakeElement(ElementItem elementItem, ElementData data, bool resetPosition = true) {
         view.TakeElement(elementItem, data, resetPosition);
