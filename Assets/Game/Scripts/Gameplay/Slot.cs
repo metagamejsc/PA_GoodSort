@@ -100,6 +100,9 @@ public class Slot : DragItem {
             ConfigDatabase.Instance.VfxConfig.merge.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);
         }*/
 
+        //var particle=ConfigDatabase.Instance.VfxConfig.merge.particles[0].Spawn(transform.position + offsetVfx);
+        ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position + offsetVfx, Quaternion.identity);
+        //particle.Play();
         DestroyElement();
     }
 

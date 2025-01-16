@@ -66,9 +66,7 @@ public class ElementView : MonoBehaviour {
     }
 
     public void DestroyModel() {
-        Debug.Log("DestroyModel");
         if (instance != null) {
-            Debug.Log("instance != null");
             instance.Destroy();
             instance = null;
             data = null;

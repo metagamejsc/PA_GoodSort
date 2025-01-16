@@ -44,7 +44,11 @@ public class LunaManager : MonoBehaviour
     public void HideStartCard()
     {
         //AudioManager.ins.PlaySoundReward();
-        StartCard.SetActive(false);
+        if (StartCard.gameObject.activeSelf)
+        {
+            StartCard.SetActive(false);
+        }
+        
     }
     public void ShowEndCard()
     {
@@ -53,7 +57,7 @@ public class LunaManager : MonoBehaviour
             return;
         }
         isCreativeEnd = true;
-        //AudioManager.ins.PlaySoundReward();
+        AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.lose.audios[0]);
         EndCard.SetActive(true);
         Debug.Log("Show end card");
         Luna.Unity.LifeCycle.GameEnded();
@@ -65,6 +69,7 @@ public class LunaManager : MonoBehaviour
             return;
         }
         isCreativeEnd = true;
+        AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.victory.audios[0]);
         //AudioManager.ins.PlaySoundReward();
         WinCard.SetActive(true);
         Debug.Log("Show win card");

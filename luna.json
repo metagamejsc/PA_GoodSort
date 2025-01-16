@@ -1,8 +1,8 @@
 {
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
-    "applicationID": 20984,
-    "creativeName": "",
+    "applicationID": 24314,
+    "creativeName": "Base",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -131,7 +131,8 @@
                 "Assets/Game/Resources/Games/",
                 "Assets/Game/Resources/Games/Background/",
                 "Assets/Game/Resources/Games/Pieces/",
-                "Assets/Game/Resources/Games/Elements/"
+                "Assets/Game/Resources/Games/Elements/",
+                "Assets/TextMesh Pro/Sprites/EmojiOne.png"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -156,7 +157,9 @@
                 "Assets/Game/Resources/Games/Elements/Element 1 4.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 20.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 19.prefab",
-                "Assets/Game/Resources/ElementDatabase.asset"
+                "Assets/Game/Resources/ElementDatabase.asset",
+                "Assets/Game/Prefabs/VFX/BasicZoneGreen.prefab",
+                "Assets/Game/Resources/ConfigDatabase.asset"
             ]
         },
         "scenes": [
@@ -208,8 +211,8 @@
             },
             {
                 "name": "particle-system",
-                "excluded": true,
-                "forceIncluded": false
+                "excluded": false,
+                "forceIncluded": true
             },
             {
                 "name": "reflection",
@@ -594,10 +597,6 @@
                 "excluded": true
             },
             {
-                "name": "System.OperationCanceledException",
-                "excluded": true
-            },
-            {
                 "name": "System.OverflowException",
                 "excluded": true
             },
@@ -771,10 +770,6 @@
             },
             {
                 "name": "System.Threading.Thread",
-                "excluded": true
-            },
-            {
-                "name": "System.Threading.Tasks.TaskCanceledException",
                 "excluded": true
             },
             {
@@ -1482,10 +1477,6 @@
                 "excluded": true
             },
             {
-                "name": "Luna.Unity.DTO.UnityEngine.ParticleSystemTypes.Data.GradientColorKey",
-                "excluded": true
-            },
-            {
                 "name": "Luna.Unity.DTO.UnityEngine.ParticleSystemTypes.MinMaxGradient",
                 "excluded": true
             },
@@ -1970,10 +1961,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.TrailModule",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.TrailRenderer.Parameters",
                 "excluded": true
             },
@@ -2230,10 +2217,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.AudioClip",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.AudioListener",
                 "excluded": true
             },
@@ -2467,10 +2450,6 @@
             },
             {
                 "name": "UnityEngine.LineRenderer",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.ParticleSystemRenderer",
                 "excluded": true
             },
             {
@@ -3019,7 +2998,7 @@
             },
             {
                 "name": "Luna.Unity.DTO.UnityEngine.ParticleSystemTypes.Data.GradientAlphaKey",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Luna.Unity.DTO.UnityEngine.ParticleSystemTypes.Gradient",
@@ -4147,7 +4126,7 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemAnimationMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemAnimationRowMode",
@@ -4159,7 +4138,7 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemAnimationType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemColliderQueryMode",
@@ -4199,7 +4178,7 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemEmitterVelocityMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemForceFieldShape",
@@ -4215,7 +4194,7 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemInheritVelocityMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemMeshDistribution",
@@ -4223,11 +4202,11 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemMeshShapeType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemNoiseQuality",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemOverlapAction",
@@ -4235,11 +4214,11 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemRenderMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemRenderSpace",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemRingBufferMode",
@@ -4247,11 +4226,11 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemScalingMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemShapeMultiModeValue",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemShapeTextureChannel",
@@ -4259,23 +4238,23 @@
             },
             {
                 "name": "UnityEngine.ParticleSystemShapeType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemSimulationSpace",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemSortMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemStopAction",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemStopBehavior",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ParticleSystemSubEmitterProperties",
@@ -6511,7 +6490,7 @@
             },
             {
                 "name": "UnityEngine.EventSystems.IDropHandler",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.EventSystems.IEndDragHandler",
@@ -7662,10 +7641,6 @@
                 "excluded": false
             },
             {
-                "name": "ConfigDatabase.GameAudio",
-                "excluded": false
-            },
-            {
                 "name": "ConfigDatabase.VFXConfigData",
                 "excluded": false
             },
@@ -7703,7 +7678,7 @@
             },
             {
                 "name": "HAVIGAME.IGameObjectPoolable",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "HAVIGAME.IndentAttribute.IndentMode",
@@ -13137,7 +13112,7 @@
                     },
                     {
                         "name": "$ctor2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -13157,7 +13132,7 @@
                     },
                     {
                         "name": "Enqueue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetEnumerator",
@@ -13173,7 +13148,7 @@
                     },
                     {
                         "name": "Dequeue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Peek",
@@ -13197,7 +13172,7 @@
                     },
                     {
                         "name": "MoveNext",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TrimExcess",
@@ -13579,7 +13554,7 @@
                     },
                     {
                         "name": "Count#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$ICollection$IsSynchronized#get",
@@ -13607,11 +13582,11 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getItem",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$Generic$IList$1$getItem",
@@ -17509,7 +17484,7 @@
                     },
                     {
                         "name": "rotation#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "forward#get",
@@ -17725,7 +17700,7 @@
                     },
                     {
                         "name": "SetPositionAndRotation",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -18503,7 +18478,7 @@
                     },
                     {
                         "name": "bounds#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sortingOrder#get",
@@ -20857,7 +20832,7 @@
                     },
                     {
                         "name": "IsDontDestroyOnLoad#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Create",
@@ -22259,7 +22234,7 @@
                     },
                     {
                         "name": "CreatePool",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DestroyPool$1",
@@ -22275,7 +22250,7 @@
                     },
                     {
                         "name": "HasPool",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsPooling$1",
@@ -22291,11 +22266,11 @@
                     },
                     {
                         "name": "Spawn",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Spawn$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Recycle$1",
@@ -22698,67 +22673,11 @@
                         "excluded": false
                     },
                     {
-                        "name": "MaxLevel#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DefaultInventory#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DefaultValueFormat#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DefaultWalls#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DefaultPieces#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "HeartRegenCooldown#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "MaxHeart#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "LevelWinstreak#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "LevelStarterPack#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "LevelSpecialPack#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "LevelRainOfBooster#get",
-                        "excluded": true
-                    },
-                    {
                         "name": "AudioConfig#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "VfxConfig#get",
                         "excluded": false
                     },
                     {
-                        "name": "UiGrayscale#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "DoubleItems#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "init",
+                        "name": "VfxConfig#get",
                         "excluded": false
                     }
                 ]
@@ -24817,11 +24736,11 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetParticles",
@@ -24841,11 +24760,11 @@
                     },
                     {
                         "name": "Play",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Play$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Pause",
@@ -25968,36 +25887,6 @@
                 ]
             },
             {
-                "className": "ConfigDatabase.DoubleItem",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "getDefaultValue",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Id#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "ctor",
-                        "excluded": false
-                    },
-                    {
-                        "name": "getHashCode",
-                        "excluded": true
-                    },
-                    {
-                        "name": "equals",
-                        "excluded": true
-                    },
-                    {
-                        "name": "$clone",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
                 "className": "ConfigDatabase.GameVFX",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -26007,7 +25896,7 @@
                     },
                     {
                         "name": "Play$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Play$2",
@@ -26015,7 +25904,7 @@
                     },
                     {
                         "name": "PlayAudio",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -26139,7 +26028,7 @@
                 "instanceMethods": [
                     {
                         "name": "Prefab#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SpawnedCount#get",
@@ -26155,15 +26044,15 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Spawn",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Recycle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DestroyAll",
@@ -27299,7 +27188,7 @@
                     },
                     {
                         "name": "CheckHideTutorial",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnPointerDown",
@@ -28025,7 +27914,7 @@
                     },
                     {
                         "name": "gravity#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "gravity#set",
@@ -28541,7 +28430,7 @@
                     },
                     {
                         "name": "GetBounds",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ShowNormalState",
@@ -30977,15 +30866,15 @@
                     },
                     {
                         "name": "Spawn$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Spawn$3",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Spawn$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Spawn$5",
@@ -36160,6 +36049,324 @@
                         "excluded": true
                     }
                 ]
+            },
+            {
+                "className": "System.OperationCanceledException",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "CancellationToken#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CancellationToken#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor5",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor4",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor3",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.Threading.Tasks.TaskCanceledException",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Task#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor3",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "ScreenVFXManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "inherits",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "AudioManager",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlaySound",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PlayMusic",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "ConfigDatabase.GameAudio",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Luna.Unity.DTO.UnityEngine.ParticleSystemTypes.Data.GradientColorKey",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.TrailModule",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "enabled#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "enabled#set",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.ParticleSystemRenderer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "mesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "mesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "meshCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "meshCount#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "activeVertexStreamsCount#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "activeVertexStreamsCount#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "renderMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "renderMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sortMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sortMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "lengthScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "lengthScale#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "velocityScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "velocityScale#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "cameraVelocityScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "cameraVelocityScale#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "normalDirection#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "normalDirection#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sortingFudge#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sortingFudge#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minParticleSize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minParticleSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxParticleSize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxParticleSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "pivot#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "pivot#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "trailMaterial#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "trailMaterial#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BakeTrailsMesh",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BakeMesh",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "AutoRecycleParticle",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "OnParticleSystemStopped",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.AudioClip",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "name#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "length#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "HAVIGAME.Audios.Audio",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Clip#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Play",
+                        "excluded": false
+                    }
+                ]
             }
         ],
         "stubberDataList": [],
@@ -36190,77 +36397,7 @@
                     {
                         "maxWidth": 512,
                         "maxHeight": 512,
-                        "format": "png32",
-                        "compression": "none",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Resources/unity_builtin_extra/Default-Particle"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Models/Cabinets/Cabinet_Texture.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_4.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_21.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_11.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_8.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_19.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
+                        "format": "png8",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
@@ -36268,44 +36405,34 @@
                         "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_17.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png8",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_2.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_2.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/hello_kitty_4.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_8.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_3.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_10.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_11.png"
                     },
                     {
                         "maxWidth": 512,
@@ -36318,804 +36445,14 @@
                         "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_18.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_6.png"
-                    },
-                    {
                         "maxWidth": 512,
                         "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_12.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_6.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_11.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_4.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_10.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_8.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_3.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_10.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_3.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_5.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_7.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_18.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_17.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_8.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_5.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_7.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_11.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_20.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_11.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_6.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_19.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_3.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_19.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_18.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_17.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_14.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_4.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_3.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_7.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_19.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_17.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_22.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_2.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_15.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_18.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_10.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_3.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_14.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_2.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_16.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_16.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_8.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_10.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Cute_Animal_2.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_3.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_6.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_7.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_5.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_16.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_6.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_13.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_2.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_20.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Toy_Store_12.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_7.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_20.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_13.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_10.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_13.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_23.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_5.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_20.png"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_21.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_4.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_16.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_4.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_14.png"
                     },
                     {
                         "maxWidth": 512,
@@ -37125,97 +36462,67 @@
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_6.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_13.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_3.png"
                     },
                     {
                         "maxWidth": 512,
                         "maxHeight": 512,
-                        "format": "png24",
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_5.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_2.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_1.png"
                     },
                     {
                         "maxWidth": 512,
                         "maxHeight": 512,
-                        "format": "png24",
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_2.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_24.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_22.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_14.png"
                     },
                     {
                         "maxWidth": 512,
                         "maxHeight": 512,
-                        "format": "png24",
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_15.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_4.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_7.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_12.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_15.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_10.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_16.png"
                     },
                     {
                         "maxWidth": 512,
@@ -37228,284 +36535,14 @@
                         "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_7.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_11.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_8.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_6.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_8.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_14.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_12.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_15.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Noel_9.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_12.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Beauty_5.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_8.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/Elements/items_size/Book_10.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/pretty_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/good_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/bravo_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/wow_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/perfect_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/awesome_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/great_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/amazing_stroke.png"
-                    },
-                    {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/VFX/Fx/Asset/Trail_002.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/unbelievable_stroke.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/VFX/TextCombo/cool_stroke.png"
-                    },
-                    {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/VFX/Fx/Asset/Glow3.png"
-                    },
-                    {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/VFX/Fx/Asset/Trail_001.png"
-                    },
-                    {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Resources/unity_builtin_extra/Default-ParticleSystem"
-                    },
-                    {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Models/Cabinets/shadow/shadow4.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_13.png"
                     },
                     {
                         "maxWidth": 512,
@@ -37515,37 +36552,47 @@
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Models/Cabinets/shadow/shadow3.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_9.png"
                     },
                     {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/VFX/Fx/Asset/Glow2.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_6.png"
                     },
                     {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Models/Cabinets/shadow/shadow1.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_20.png"
                     },
                     {
-                        "maxWidth": 126,
-                        "maxHeight": 126,
-                        "format": "png24",
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Models/Cabinets/shadow/shadow2.png"
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_15.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_5.png"
                     },
                     {
                         "maxWidth": 512,
@@ -37568,56 +36615,6 @@
                         "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png32",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/light2.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png32",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/light1.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png32",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/PLAY NOW_.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png32",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/UI/Ingame/Group 307.png"
-                    },
-                    {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
-                        "format": "png32",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/Textures/UI/Ingame/Group 306.png"
-                    },
-                    {
                         "maxWidth": 512,
                         "maxHeight": 512,
                         "format": "png32",
@@ -37625,7 +36622,7 @@
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/frame.png"
+                        "name": "Assets/Game/"
                     }
                 ]
             },
@@ -37633,13 +36630,54 @@
                 "default": {
                     "channels": 1,
                     "startTime": "00:00.000",
-                    "endTime": "00:00.000",
-                    "lengthInSeconds": 0.0,
+                    "endTime": "00:30.000",
+                    "lengthInSeconds": 30.0,
                     "bitrate": 128,
                     "script": "",
                     "ext": ""
                 },
-                "overrides": []
+                "overrides": [
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:00.000",
+                        "lengthInSeconds": 0.0,
+                        "bitrate": 128,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/Music/GoodsMBG4.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 128,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/Music/Ingame.wav"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 128,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/SoundFX/Gameplay/SFX_Ingame_Confetti.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 128,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/SoundFX/Gameplay/lose.wav"
+                    }
+                ]
             },
             "font": {
                 "default": {

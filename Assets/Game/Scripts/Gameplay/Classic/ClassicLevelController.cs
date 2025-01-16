@@ -3,6 +3,7 @@ using System;
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
+using HAVIGAME;
 using UnityEngine;
 
 public class ClassicLevelController : LevelController, IPlayerInputListener {
@@ -207,6 +208,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         if (highlightVFX != null)
         {
+            highlightVFX.Recycle();
             highlightVFX = null;
         }
         CheckHideTutorial();
@@ -224,7 +226,23 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     }
 
     private void CheckHideTutorial() {
-       
+        /*if (tutorial != null) {
+            tutorial.StopTutorial();
+
+            if (draggingSlot != null) {
+                draggingSlot.EndMove(draggingSlot.DragTarget.position);
+
+                GiveBackElement(draggingSlot);
+
+                if (highlightVFX != null) {
+                    highlightVFX.Recycle();
+                    highlightVFX = null;
+                }
+
+                highlightSlot = null;
+                draggingSlot = null;
+            }
+        }*/
     }
     #endregion
 
@@ -246,15 +264,22 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     }
 
     public void MouseDown(Vector3 screenPoint, InputSource inputSource) {
-       
+        switch (inputSource) {
+            case InputSource.Player:
+                CheckHideTutorial();
+                break;
+            case InputSource.Tutorial:
+                break;
+            default:
+                break;
+        }
 
-        Debug.Log("OnPointerDown");
+
         if (IsUsingBooster) return;
-        Debug.Log("OnPointerDown1");
+
         if (draggingSlot != null) return;
-        Debug.Log("OnPointerDown2");
+
         if (raycaster.ScreenRaycast(screenPoint, out RaycastHit hit)) {
-            Debug.Log("OnPointerDown3");
             Slot hitSlot = hit.collider.GetComponent<Slot>();
 
             if (hitSlot != null) {
@@ -263,7 +288,9 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                     return;
                 }
                 if (hitSlot.Cell.IsLocked) {
-                   
+                    /*OnCellLockClick(() => {
+                        hitSlot.Cell.CellLock.Break(true);
+                    });*/
                 } else if (hitSlot.IsEmpty) {
 
                 } else if (hitSlot.CanCollect(out ICollectable collectable)) {
@@ -276,7 +303,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                     raycaster.PlaneRaycast(screenPoint, out hitPoint);
 
                     draggingSlot.BeginMove(hitPoint);
-                    //ConfigDatabase.Instance.AudioConfig.pickElement.Play();
+                    ConfigDatabase.Instance.AudioConfig.pickElement.Play();
                 }
             } else {
                 highlightSlot = null;
@@ -289,11 +316,11 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, 0.05f, 0));
             else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, 0.05f, 0);
 
-            //highlightVFX.transform.SetParent(highlightSlot.transform, true);
+            highlightVFX.transform.SetParent(highlightSlot.transform, true);
 
         } else {
             if (highlightVFX != null) {
-                
+                highlightVFX.Recycle();
                 highlightVFX = null;
             }
         }
@@ -341,10 +368,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                 if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, 0.05f, 0));
                 else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, 0.05f, 0);
 
-//                highlightVFX.transform.SetParent(highlightSlot.transform, true);
+                highlightVFX.transform.SetParent(highlightSlot.transform, true);
             } else {
                 if (highlightVFX != null) {
-                    
+                    highlightVFX.Recycle();
                     highlightVFX = null;
                 }
             }
@@ -352,7 +379,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     }
 
     public void MouseUp(Vector3 screenPoint, InputSource inputSource) {
-        if (draggingSlot == null) return;
+       if (draggingSlot == null) return;
 
         switch (inputSource) {
             case InputSource.Player:
@@ -364,7 +391,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                 GiveBackElement(draggingSlot);
 
                 if (highlightVFX != null) {
-                   
+                    highlightVFX.Recycle();
                     highlightVFX = null;
                 }
 
@@ -379,7 +406,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         raycaster.PlaneRaycast(screenPoint, out hitPoint);
 
         draggingSlot.EndMove(hitPoint);
-        //ConfigDatabase.Instance.AudioConfig.dropElement.Play();
+        ConfigDatabase.Instance.AudioConfig.dropElement.Play();
 
         Vector3 worldPoint = draggingSlot.DragTarget.position + new Vector3(0, 0.75f, 0);
 
@@ -408,7 +435,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         }
 
         if (highlightVFX != null) {
-            
+            highlightVFX.Recycle();
             highlightVFX = null;
         }
 
@@ -502,10 +529,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         if (IsResolving) return;
 
         if (IsAllCellEmpty()) {
-            Debug.LogError("win");
+
             WinLevel();
         } else if (IsAllCellFull()) {
-            Debug.LogError("lose");
+           
             LoseLevel();
         }
     }
@@ -532,6 +559,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             draggingSlot.EndMove(draggingSlot.DragTarget.position);
 
             if (highlightVFX != null) {
+                highlightVFX.Recycle();
                 highlightVFX = null;
             }
 
