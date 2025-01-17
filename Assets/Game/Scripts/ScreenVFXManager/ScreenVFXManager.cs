@@ -13,7 +13,7 @@ public class ScreenVFXManager : Singleton<ScreenVFXManager> {
             Vector3 mousePosition = Input.mousePosition;
             Camera mainCamera = cam;
             Vector3 worldPosition = mainCamera.ScreenToWorldPoint(mousePosition);
-            worldPosition += (mainCamera.transform.forward *2+new Vector3(0,0,-1));
+            worldPosition += (mainCamera.transform.forward);
             ParticleSystem particleSystem = touchVfx.Spawn(worldPosition);
             particleSystem.Play();
         }

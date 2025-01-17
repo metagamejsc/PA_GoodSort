@@ -24,6 +24,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     protected bool isWon = false;
     protected Dictionary<int, int> dictBooster;
     public PlayerInputHandler playerInputHandler;
+    public int countMoveCurrent=0;
 
     public LevelInfomation Infomation => infomation;
 
@@ -70,9 +71,23 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         OnStartLevel();
     }
-
+[ContextMenu("UpdateCamera")]
+    public void UpdateCamera()
+    {
+        CameraController.Instance.UpdateCamera(generator.Bounds);
+    }
     public override void StartLevel() {
         base.StartLevel();
+    }
+
+    private void Awake()
+    {
+        /*foreach (Cell cell in cells) {
+            cell.Initialize();
+        }
+        generator.Generate(cells);
+
+        CameraController.Instance.UpdateCamera(generator.Bounds);*/
     }
 
     private void Start()
@@ -399,6 +414,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                 break;
         }
 
+        countMoveCurrent++;
         Vector3 hitPoint = draggingSlot.DragTarget.position;
         raycaster.PlaneRaycast(screenPoint, out hitPoint);
 
@@ -438,6 +454,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         highlightSlot = null;
         draggingSlot = null;
+        if (countMoveCurrent>=LunaManager.ins.countMove)
+        {
+            LunaManager.ins.ShowEndCard();
+        }
     }
     #endregion
 
@@ -711,7 +731,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         Slot[] removeSlots = generator.CompleteElementSets(cells, 1);
 
         if (removeSlots != null && removeSlots.Length > 0) {
-            infomation.OnResolved(removeSlots);
+            //infomation.OnResolved(removeSlots);
             CheckWinLose();
         }
         return removeSlots;
@@ -722,7 +742,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         Slot[] removedSlots = generator.CompleteElementSets(cells, 3);
 
         if (removedSlots != null && removedSlots.Length > 0) {
-            infomation.OnResolved(removedSlots);
+            //infomation.OnResolved(removedSlots);
             CheckWinLose();
         }
         return removedSlots;

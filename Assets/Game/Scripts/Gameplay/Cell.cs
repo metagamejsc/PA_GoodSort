@@ -9,6 +9,7 @@ using UnityEditor;
 #endif
 
 public class Cell : MonoBehaviour {
+    
     public static readonly IComparer<Cell> hintsComparer = new CellHintsComparer();
     public static readonly IComparer<Cell> amountComparer = new CellAmountComparer();
     public static readonly IComparer<Cell> slotComparer = new CellSlotComparer();
@@ -186,7 +187,7 @@ public class Cell : MonoBehaviour {
 
         return null;
     }
-
+   
     public void TakeElement(Slot slot, ElementItem elementItem, ElementData data, bool resetPosition = true)
     {
         for (int i = 0; i < slots.Length; i++)

@@ -84,24 +84,6 @@ public class LunaManager : MonoBehaviour
 
    
 
+    [LunaPlaygroundField("Move")] public int countMove;
    
-    [Space(10)]
-    [Header("__________________________________")]
-    [LunaPlaygroundField("BG")] public Sprite bgSprite;
-    public SpriteRenderer imgBG;
-    [Space(10)]
-    [Header("__________________________________")]
-    [LunaPlaygroundField("ColorBG")] public Color colorBG;
-    [Space(10)]
-    [Header("__________________________________")]
-    [LunaPlaygroundField("Box")] public Sprite boxSprite;
-    public SpriteRenderer imgBox;
-
-    public void SetupField()
-    {
-        imgBG.sprite = bgSprite;
-        imgBG.color = colorBG;
-        imgBox.sprite = boxSprite;
-    }
-
 }

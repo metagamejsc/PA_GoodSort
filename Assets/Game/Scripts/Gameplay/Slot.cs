@@ -88,6 +88,7 @@ public class Slot : DragItem {
 
     public void CompletedElement(int combo) {
         ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position + offsetVfx, Quaternion.identity);
+        //ConfigDatabase.Instance.VfxConfig.merge.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);
         DestroyElement();
     }
 

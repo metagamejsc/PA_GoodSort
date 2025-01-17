@@ -9,15 +9,10 @@ using UnityEditor;
 public class ElementData : ScriptableObject, IIdentify<int> {
     [SerializeField] private int id;
     [SerializeField, SpriteField] private Sprite icon;
-    [SerializeField, TextArea(3, 5)] private string description;
     [SerializeField, ResourcePath(typeof(ElementItem))] private string prefab;
     [SerializeField] private ItemStack price;
-
     [System.NonSerialized] private ElementItem prefabLoaded;
-
     public int Id => id;
-    public Sprite Icon => icon;
-    public string Description => description;
     public ElementItem Prefab {
         get {
             if (prefabLoaded == null) {
@@ -27,8 +22,6 @@ public class ElementData : ScriptableObject, IIdentify<int> {
             return prefabLoaded;
         }
     }
-    public ItemStack Price => price;
-
     public void Dispose() {
         prefabLoaded = null;
     }

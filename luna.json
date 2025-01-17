@@ -6869,10 +6869,6 @@
                 "excluded": false
             },
             {
-                "name": "BagColllector",
-                "excluded": true
-            },
-            {
                 "name": "CellExtension",
                 "excluded": true
             },
@@ -7325,10 +7321,6 @@
                 "excluded": true
             },
             {
-                "name": "ElementItemSpecial",
-                "excluded": true
-            },
-            {
                 "name": "Spine.CurveTimeline",
                 "excluded": true
             },
@@ -7655,10 +7647,6 @@
             {
                 "name": "DG.Tweening.DOTweenCYInstruction",
                 "excluded": true
-            },
-            {
-                "name": "ICollectable",
-                "excluded": false
             },
             {
                 "name": "GenerateType",
@@ -12790,7 +12778,7 @@
                     },
                     {
                         "name": "remove",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetEnumerator",
@@ -12858,11 +12846,11 @@
                     },
                     {
                         "name": "IncreaseCapacity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetCapacity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddIfNotPresent",
@@ -13020,7 +13008,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -18136,7 +18124,7 @@
                     },
                     {
                         "name": "orthographicSize#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "orthographic#get",
@@ -20969,10 +20957,6 @@
                         "excluded": false
                     },
                     {
-                        "name": "MoveDownTo",
-                        "excluded": true
-                    },
-                    {
                         "name": "Destroy$1",
                         "excluded": true
                     },
@@ -20987,10 +20971,6 @@
                     {
                         "name": "GetLayer",
                         "excluded": false
-                    },
-                    {
-                        "name": "RemoveLayer",
-                        "excluded": true
                     },
                     {
                         "name": "GetElementCountInLayer",
@@ -22141,20 +22121,8 @@
                         "excluded": false
                     },
                     {
-                        "name": "Icon#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Description#get",
-                        "excluded": true
-                    },
-                    {
                         "name": "Prefab#get",
                         "excluded": false
-                    },
-                    {
-                        "name": "Price#get",
-                        "excluded": true
                     },
                     {
                         "name": "init",
@@ -24498,7 +24466,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetTexture",
@@ -25144,7 +25112,7 @@
                     },
                     {
                         "name": "UnRegisterCanvasElementForRebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsRebuildingLayout",
@@ -27337,6 +27305,14 @@
                     {
                         "name": "DoubleStars",
                         "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateCamera",
+                        "excluded": false
                     }
                 ]
             },
@@ -27366,10 +27342,6 @@
                     },
                     {
                         "name": "Initialize",
-                        "excluded": false
-                    },
-                    {
-                        "name": "CanCollect",
                         "excluded": false
                     },
                     {
@@ -27403,10 +27375,6 @@
                     {
                         "name": "DestroyElement",
                         "excluded": false
-                    },
-                    {
-                        "name": "CompletedPendingElement",
-                        "excluded": true
                     },
                     {
                         "name": "DestroyPendingElement",
@@ -35104,7 +35072,7 @@
                     },
                     {
                         "name": "HideStartCard",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ShowEndCard",
@@ -35117,10 +35085,6 @@
                     {
                         "name": "OnClickEndCard",
                         "excluded": false
-                    },
-                    {
-                        "name": "SetupField",
-                        "excluded": true
                     }
                 ]
             },
@@ -35876,7 +35840,7 @@
                     },
                     {
                         "name": "UnRegisterTextObjectForUpdate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UnRegisterTextElementForRebuild",
@@ -35924,7 +35888,7 @@
                     },
                     {
                         "name": "InternalUnRegisterTextObjectForUpdate",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
