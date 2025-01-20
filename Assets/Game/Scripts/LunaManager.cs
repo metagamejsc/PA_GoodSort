@@ -6,15 +6,19 @@ using Random = UnityEngine.Random;
 public class LunaManager : MonoBehaviour
 {
     public static LunaManager ins;
-    public bool isCreativeEnd=false;
+    public bool isCreativeEnd = false;
+
     private void Awake()
     {
         ins = this;
     }
-    public Button[] lstBtnInstall;
-    public GameObject EndCard,StartCard,WinCard;
 
-    // Start is called before the first frame update
+    public Button[] lstBtnInstall;
+
+    public GameObject EndCard, StartCard, WinCard;
+    public DragDropTutorial Tutorial;
+
+// Start is called before the first frame update
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -23,11 +27,11 @@ public class LunaManager : MonoBehaviour
         {
             VARIABLE.onClick.AddListener(OnClickEndCard);
         }
+
         EndCard.SetActive(false);
         WinCard.SetActive(false);
         StartCard.SetActive(true);
-        Invoke(nameof(ShowEndCard),30f);
-
+        Invoke(nameof(ShowEndCard), 30f);
     }
 
     public void PauseGameplay()
@@ -41,33 +45,40 @@ public class LunaManager : MonoBehaviour
         Debug.Log("Load game");
         Time.timeScale = 1;
     }
+
     public void HideStartCard()
     {
-        //AudioManager.ins.PlaySoundReward();
+        if (Tutorial)
+        {
+            Tutorial.gameObject.SetActive(false);
+        }
         if (StartCard.gameObject.activeSelf)
         {
             StartCard.SetActive(false);
         }
-        
     }
+
     public void ShowEndCard()
     {
         if (isCreativeEnd)
         {
             return;
         }
+
         isCreativeEnd = true;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.lose.audios[0]);
         EndCard.SetActive(true);
         Debug.Log("Show end card");
         Luna.Unity.LifeCycle.GameEnded();
     }
+
     public void ShowWinCard()
     {
         if (isCreativeEnd)
         {
             return;
         }
+
         isCreativeEnd = true;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.victory.audios[0]);
         //AudioManager.ins.PlaySoundReward();
@@ -75,15 +86,12 @@ public class LunaManager : MonoBehaviour
         Debug.Log("Show win card");
         Luna.Unity.LifeCycle.GameEnded();
     }
+
     public void OnClickEndCard()
     {
-
         Debug.Log("Click end card");
         Luna.Unity.Playable.InstallFullGame();
     }
 
-   
-
     [LunaPlaygroundField("Move")] public int countMove;
-   
 }

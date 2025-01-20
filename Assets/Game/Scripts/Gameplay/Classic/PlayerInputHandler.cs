@@ -50,6 +50,7 @@ public class PlayerInputHandler : MonoBehaviour, IPointerDownHandler, IDragHandl
         if (!active) return;
         if (pointerId != int.MinValue) return;
         LunaManager.ins.HideStartCard();
+        
         pointerId = eventData.pointerId;
 
         if (listener != null) {
