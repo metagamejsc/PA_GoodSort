@@ -132,11 +132,7 @@
                 "Assets/Game/Resources/Games/Background/",
                 "Assets/Game/Resources/Games/Pieces/",
                 "Assets/Game/Resources/Games/Elements/",
-                "Assets/TextMesh Pro/Sprites/EmojiOne.png"
-            ],
-            "includes": [
-                "Assets/Resources/DOTweenSettings.asset",
-                "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+                "Assets/TextMesh Pro/Sprites/EmojiOne.png",
                 "Assets/Game/Resources/Games/Elements/Element 1 6.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 17.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 15.prefab",
@@ -156,10 +152,36 @@
                 "Assets/Game/Resources/Games/Elements/Element 1 5.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 4.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 20.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 1 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 1 19.prefab"
+            ],
+            "includes": [
+                "Assets/Resources/DOTweenSettings.asset",
+                "Assets/TextMesh Pro/Resources/TMP Settings.asset",
                 "Assets/Game/Resources/ElementDatabase.asset",
                 "Assets/Game/Prefabs/VFX/BasicZoneGreen.prefab",
-                "Assets/Game/Resources/ConfigDatabase.asset"
+                "Assets/Game/Resources/ConfigDatabase.asset",
+                "Assets/Game/Resources/Games/Elements/Element 4 16.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 4.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 2.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 9.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 3.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 8.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 5.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 12.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 7.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 18.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 1.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 13.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 17.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 6.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 15.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 22.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 11.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 21.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 14.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 20.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 4 10.prefab"
             ]
         },
         "scenes": [
@@ -9802,7 +9824,7 @@
                 "instanceMethods": [
                     {
                         "name": "format",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "equals",
@@ -18100,7 +18122,7 @@
                     },
                     {
                         "name": "orthographicSize#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "orthographicSize#set",

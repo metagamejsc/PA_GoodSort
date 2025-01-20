@@ -7,6 +7,7 @@ public class CameraController : Singleton<CameraController> {
     [SerializeField] private Camera mainCamera;
     [SerializeField, MinMaxSlider(0, 1)] private Vector2 widthRange = new Vector2(0.1f, 0.9f);
     [SerializeField, MinMaxSlider(0, 1)] private Vector2 heightRange = new Vector2(0.1f, 0.9f);
+    public Vector3 center,extent;
 
     public Vector2 HeightRange
     {
@@ -39,7 +40,7 @@ public class CameraController : Singleton<CameraController> {
     }
 
     public void UpdateCamera(Bounds bounds) {
-        Vector2 heightRange = this.heightRange;
+        /*Vector2 heightRange = this.heightRange;
 
 
 
@@ -78,7 +79,29 @@ public class CameraController : Singleton<CameraController> {
 
             Vector3 offset = new Vector3(0, 0, 0.5f);
             transform.position = bounds.center - offset;
+        }*/
+        
+        Vector2 heightRange = this.heightRange;
+        float boundsAspect = extent.x / extent.y;
+        float cameraAspect = mainCamera.aspect;
+        float limitCameraAspect = cameraAspect * ((widthRange.y - widthRange.x) / (heightRange.y - heightRange.x));
+
+        float cameraWidth = 0;
+        float cameraHeight = 0;
+        float widthPercent = 1f - widthRange.x - (1f - widthRange.y);
+        float heightPercent = 1f - heightRange.x - (1f - heightRange.y);
+        
+        if (boundsAspect > limitCameraAspect) {
+            cameraWidth = extent.x / widthPercent;
+            cameraHeight = cameraWidth / cameraAspect;
+        } else {
+            cameraHeight = extent.y / heightPercent;
         }
+        mainCamera.orthographicSize = cameraHeight / 2;
+        transform.position = center;
+        Debug.LogError($"transform.position:{transform.position.x}:{transform.position.y}:{transform.position.z}");
+        Debug.LogError($"cameraWidth:{cameraWidth}:{cameraHeight}");
+        Debug.LogError($"mainCamera.orthographicSize:{mainCamera.orthographicSize}");
     }
 
     private void OnDrawGizmos() {

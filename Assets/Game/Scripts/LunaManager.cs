@@ -48,8 +48,9 @@ public class LunaManager : MonoBehaviour
 
     public void HideStartCard()
     {
-        if (Tutorial)
+        if (Tutorial!=null)
         {
+            Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
         }
         if (StartCard.gameObject.activeSelf)

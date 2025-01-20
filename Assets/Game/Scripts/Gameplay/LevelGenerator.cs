@@ -1,9 +1,7 @@
-using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 using static HAVIGAME.Utility.Random;
-using HAVIGAME;
 using System.Linq;
 
 
@@ -140,6 +138,7 @@ public class LevelGenerator : MonoBehaviour {
         private int tabIndex = 0;
 
         private LevelGenerator generator;
+        private ClassicLevelController _levelController;
 
         private void OnEnable() {
             generator = (LevelGenerator)target;
@@ -344,7 +343,7 @@ public class LevelGenerator : MonoBehaviour {
             }
 
             generator.bounds = new Bounds(center, size);
-
+            Debug.Log(generator.bounds+"_"+size);
             generator.background.position = center + new Vector3(0, 0, 1);
         }
 
