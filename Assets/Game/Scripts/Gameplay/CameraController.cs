@@ -99,9 +99,6 @@ public class CameraController : Singleton<CameraController> {
         }
         mainCamera.orthographicSize = cameraHeight / 2;
         transform.position = center;
-        Debug.LogError($"transform.position:{transform.position.x}:{transform.position.y}:{transform.position.z}");
-        Debug.LogError($"cameraWidth:{cameraWidth}:{cameraHeight}");
-        Debug.LogError($"mainCamera.orthographicSize:{mainCamera.orthographicSize}");
     }
 
     private void OnDrawGizmos() {
