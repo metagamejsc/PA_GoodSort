@@ -22,6 +22,7 @@ public class ElementItem : MonoBehaviour {
         if(spriteRenderer != null)
         {
             spriteRenderer?.gameObject.SetActive(!is3D);
+            shader.color = new Color(0, 0, 0, 0);
             //shader.sprite = spriteRenderer.sprite;
         }
     }

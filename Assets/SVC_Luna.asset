@@ -116,6 +116,31 @@ MonoBehaviour:
     - UNITY_UI_ALPHACLIP
     - UNITY_UI_CLIP_RECT
     - OUTLINE_ON
+  - shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - PIXELSNAP_ON
+  - shader: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 200, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
   - shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
     passType: 1
     passId: 0
@@ -158,31 +183,6 @@ MonoBehaviour:
   - shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
     passType: 2
     passId: 1
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords:
-    - PIXELSNAP_ON
-  - shader: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 200, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
     subShaderIndex: 0
     upToDate: 1
     keywords: []
@@ -355,7 +355,7 @@ MonoBehaviour:
     keywords: []
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 1745
+  version: 1863
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0

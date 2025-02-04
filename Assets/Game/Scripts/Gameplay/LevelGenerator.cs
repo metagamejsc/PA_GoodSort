@@ -37,6 +37,8 @@ public class LevelGenerator : MonoBehaviour {
     public void Generate(List<Cell> cells) {
         switch (generateSettings.generateType) {
             case GenerateType.Standard:
+                UpdateBounds(cells);
+                GenerateLevel(this, cells);
                 LevelHelper.FillElementData(this, cells, layerSettings, generateSettings);
                 break;
             case GenerateType.Flat:
@@ -46,7 +48,85 @@ public class LevelGenerator : MonoBehaviour {
                 break;
         }
     }
+    private void UpdateBounds(List<Cell> cells) {
+            float xMin = float.MaxValue;
+            float xMax = float.MinValue;
+            float yMin = float.MaxValue;
+            float yMax = float.MinValue;
 
+            foreach (var cell in cells) {
+                foreach (var slot in cell.Slots) {
+                    Vector3 slotCenterPosition = slot.View.Container.position + new Vector3(0, 0.95f, 0);
+
+                    if (slotCenterPosition.x < xMin) xMin = slotCenterPosition.x;
+                    if (slotCenterPosition.x > xMax) xMax = slotCenterPosition.x;
+                    if (slotCenterPosition.y < yMin) yMin = slotCenterPosition.y;
+                    if (slotCenterPosition.y > yMax) yMax = slotCenterPosition.y;
+                }
+            }
+
+            xMin -= 0.625f;
+            xMax += 0.625f;
+            yMin -= 1.05f;
+            yMax += 1.05f;
+
+            int maxLayer = layerSettings.Length;
+
+            foreach (var item in cells) {
+                if (item.Settings.Length > maxLayer) {
+                    maxLayer = item.Settings.Length;
+                }
+            }
+
+            float zMin = -0.5f;
+            float zMax = 1.5f;
+
+            Vector3 center;
+            Vector3 size;
+            switch (generateSettings.generateType)
+            {
+                case GenerateType.Standard:
+                    center = new Vector3((xMax + xMin) / 2, (yMax + yMin) / 2, (zMax + zMin) / 2);
+                    size = new Vector3(xMax - xMin, yMax - yMin, zMax - zMin);
+                    break;
+                case GenerateType.Flat:
+                    center = new Vector3((xMax + xMin) / 2, (yMin + 13.5f + yMin) / 2, (zMax + zMin) / 2);
+                    size = new Vector3(xMax - xMin, yMin + 13.5f - yMin, zMax - zMin);
+                    break;
+                default:
+                    center = Vector3.zero;
+                    size = Vector3.zero;
+                    break;
+            }
+
+            bounds = new Bounds(center, size);
+            Debug.Log(bounds+"_"+size);
+            background.position = center + new Vector3(0, 0, 1);
+        }
+    public static void GenerateLevel(LevelGenerator generator,List<Cell> cells)
+    {
+        int[] difficult = new int[1] { 0 };
+        int[] groups = GetElementGroupLayer(LunaManager.ins.elementGroup);
+        int elementSets = LunaManager.ins.elementSets;
+        //int[] groups = new int[2] { 1,2 };
+        LevelHelper.GenerateParamater generateParamater = new LevelHelper.GenerateParamater(GenerateType.Standard, elementSets, difficult, groups, 0, 0.5f);
+
+        if (LevelHelper.GenerateData(generator, cells, generateParamater, out LayerSettings[] layerSettings)) {
+            generator.layerSettings = layerSettings;
+        }
+    }
+    private static int[] GetElementGroupLayer(string strElementGroup) {
+        string[] elemenGroupSplits = strElementGroup.Split(',');
+        int[] groups = new int[elemenGroupSplits.Length];
+        for (int i = 0; i < elemenGroupSplits.Length; i++) {
+            if (int.TryParse(elemenGroupSplits[i], out int category)) {
+                groups[i] = category;
+            } else {
+                groups[i] = 0;
+            }
+        }
+        return groups;
+    }
     public void Shuffle(List<Cell> cells) {
         LevelHelper.ShuffleData(cells, out LayerSettings[] layerSettings);
 
@@ -219,7 +299,9 @@ public class LevelGenerator : MonoBehaviour {
                 UpdateBounds(cells);
                 SetLevelDirty();
             }
-
+            if (GUILayout.Button("GenerateNew")) {
+                GenerateLevel(generator,cells);
+            }
             if (GUILayout.Button("Play")) {
 #if UNITY_EDITOR
                 EditorPrefs.SetString("TEST_LEVEL", generator.name);
@@ -781,7 +863,7 @@ public static class LevelHelper {
     private static Dictionary<int, int> randomBagElements = new Dictionary<int, int>(16);
     private static readonly List<int> randomBagIndexs = new List<int>(4);
     private static readonly Bag<ElementData> elementDataBag = new Bag<ElementData>(64);
-
+    
     public static void FillElementData(LevelGenerator generator, List<Cell> cells, LayerSettings[] layerSettings, GenerateSettings generateSettings) {
         randomBagElements.Clear();
 
