@@ -526,8 +526,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             cell.PushNextElements();
 
             isResolving = false;
-
             onCompleteAnimReslove?.Invoke();
+            GameController.Intance.UpdatePoint(30);
             CheckWinLose();
         });
     }

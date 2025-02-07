@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
@@ -12,10 +13,14 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
+    [LunaPlaygroundField("Level Text")] public int level;
+    [LunaPlaygroundField("Bg index")] public int bgNumber;
     public SpriteRenderer backGround;
+    public Sprite[] SpriteBG;
     private void Awake()
     {
         ins = this;
+        backGround.sprite = SpriteBG[bgNumber];
         backGround.color = BgColor;
     }
 
