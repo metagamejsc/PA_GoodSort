@@ -21,10 +21,16 @@ public class GameController : MonoBehaviour
     {
         txtLevel.text = $"Level {LunaManager.ins.level}";
         UpdatePoint(0);
+        TimeRemaining = LunaManager.ins.TimeCreative;
     }
 
     private void Update()
     {
+        if (TimeRemaining<0)
+        {
+            txtTimeRemaining.text = $"00:{00}";
+            return;
+        }
         TimeRemaining -= Time.deltaTime;
         txtTimeRemaining.text = $"00:{(int)TimeRemaining}";
     }

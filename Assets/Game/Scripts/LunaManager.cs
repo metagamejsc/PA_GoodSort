@@ -14,13 +14,14 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Level Text")] public int level;
-    [LunaPlaygroundField("Bg index")] public int bgNumber;
+    [LunaPlaygroundField("Time Creative")] public int TimeCreative;
+    [LunaPlaygroundAsset("Background")] public Texture2D spr;
     public SpriteRenderer backGround;
-    public Sprite[] SpriteBG;
+    public RawImage RawImage;
     private void Awake()
     {
         ins = this;
-        backGround.sprite = SpriteBG[bgNumber];
+        RawImage.texture = spr;
         backGround.color = BgColor;
     }
 
@@ -42,7 +43,7 @@ public class LunaManager : MonoBehaviour
         EndCard.SetActive(false);
         WinCard.SetActive(false);
         StartCard.SetActive(true);
-        Invoke(nameof(ShowEndCard), 30f);
+        Invoke(nameof(ShowEndCard), TimeCreative);
     }
 
     public void PauseGameplay()
