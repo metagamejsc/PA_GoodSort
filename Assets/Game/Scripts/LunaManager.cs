@@ -12,16 +12,17 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
-    [LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Level Text")] public int level;
-    [LunaPlaygroundField("Bg index")] public int bgNumber;
+    
+    [LunaPlaygroundField("Background Color")] public Color BgColor;
+    [LunaPlaygroundAsset("Back Ground")] public Texture2D TextureBG;
+    public RawImage RawImageBG;
     public SpriteRenderer backGround;
-    public Sprite[] SpriteBG;
     private void Awake()
     {
         ins = this;
-        backGround.sprite = SpriteBG[bgNumber];
-        backGround.color = BgColor;
+        RawImageBG.texture = TextureBG;
+        RawImageBG.color = BgColor;
     }
 
     public Button[] lstBtnInstall;
