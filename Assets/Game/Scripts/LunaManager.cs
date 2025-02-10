@@ -16,13 +16,12 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Level Text")] public int level;
     [LunaPlaygroundField("Time Creative")] public int TimeCreative;
     [LunaPlaygroundAsset("Background")] public Texture2D spr;
-    public SpriteRenderer backGround;
     public RawImage RawImage;
     private void Awake()
     {
         ins = this;
         RawImage.texture = spr;
-        backGround.color = BgColor;
+        RawImage.color = BgColor;
     }
 
     public Button[] lstBtnInstall;
@@ -39,7 +38,6 @@ public class LunaManager : MonoBehaviour
         {
             VARIABLE.onClick.AddListener(OnClickEndCard);
         }
-
         EndCard.SetActive(false);
         WinCard.SetActive(false);
         StartCard.SetActive(true);
