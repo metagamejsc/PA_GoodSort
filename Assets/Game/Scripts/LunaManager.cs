@@ -7,7 +7,6 @@ public class LunaManager : MonoBehaviour
 {
     public static LunaManager ins;
     public bool isCreativeEnd = false;
-
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
@@ -18,13 +17,9 @@ public class LunaManager : MonoBehaviour
         ins = this;
         backGround.color = BgColor;
     }
-
     public Button[] lstBtnInstall;
-
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
-
-// Start is called before the first frame update
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -33,7 +28,6 @@ public class LunaManager : MonoBehaviour
         {
             VARIABLE.onClick.AddListener(OnClickEndCard);
         }
-
         EndCard.SetActive(false);
         WinCard.SetActive(false);
         StartCard.SetActive(true);
