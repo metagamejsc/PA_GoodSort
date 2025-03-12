@@ -7,10 +7,16 @@ public class LunaManager : MonoBehaviour
 {
     public static LunaManager ins;
     public bool isCreativeEnd = false;
+    [LunaPlaygroundField("Move")] public int countMove;
+    [LunaPlaygroundAsset("BG")] public Texture TextureBG;
+    [LunaPlaygroundField("Color BG")] public Color bgColor;
+    public RawImage RawImageBG;
 
     private void Awake()
     {
         ins = this;
+        RawImageBG.texture = TextureBG;
+        RawImageBG.color = bgColor;
     }
 
     public Button[] lstBtnInstall;
@@ -94,5 +100,5 @@ public class LunaManager : MonoBehaviour
         Luna.Unity.Playable.InstallFullGame();
     }
 
-    [LunaPlaygroundField("Move")] public int countMove;
+    
 }
