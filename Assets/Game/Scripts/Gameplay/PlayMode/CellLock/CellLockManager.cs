@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using HAVIGAME;
 using UnityEditor;
 using UnityEngine;
 
@@ -6,6 +7,7 @@ public class CellLockManager : MonoBehaviour
 {
     [SerializeField] private List<CellLock> cellLocks;
     private Queue<CellLock> cellLockQueue;
+    public ClassicLevelController classicLevelController;
 
     private void Awake()
     {
@@ -42,12 +44,12 @@ public class CellLockManager : MonoBehaviour
 
     private void Start()
     {
-        //EventDispatcher.AddListener<GameEvent.LevelInfomationChanged>(OnLevelInfomationChanged);
+        EventDispatcher.AddListener<GameEvent.LevelInfomationChanged>(OnLevelInfomationChanged);
     }
 
     private void OnDestroy()
     {
-        //EventDispatcher.RemoveListener<GameEvent.LevelInfomationChanged>(OnLevelInfomationChanged);
+        EventDispatcher.RemoveListener<GameEvent.LevelInfomationChanged>(OnLevelInfomationChanged);
     }
 
     //private void OnLevelInfomationChanged(GameEvent.LevelInfomationChanged changed)
@@ -75,15 +77,14 @@ public class CellLockManager : MonoBehaviour
     //}
 
     [SerializeField] private int currentIndex = 0;
-    /*
     private void OnLevelInfomationChanged(GameEvent.LevelInfomationChanged changed)
     {
         if (changed.Slots == null) return;
-        if (cellLocks.IsNullOrEmpty()) return;
         if(currentIndex < 0) currentIndex = cellLocks.Count - 1;
 
         // Find next locked cell. If can't find it => return;
         CellLock nextCellLock = cellLocks[currentIndex];
+        Debug.Log(nextCellLock.name);
         while (!nextCellLock.IsLocked)
         {
             cellLocks.RemoveAt(currentIndex--);
@@ -116,13 +117,11 @@ public class CellLockManager : MonoBehaviour
             currentIndex = cellLocks.Count - 1;
         }
     }
-    */
 
     private bool IsCanBreak(CellLock cellLock)
     {
-        return false;
-        /*ClassicLevelController classicLevelController = GameController.Instance.LevelController as ClassicLevelController;
-        return classicLevelController.Generator.Bounds.Contains((Vector2)cellLock.transform.position);*/
+        Debug.Log("IsCanBreak"+cellLock.name);
+        return classicLevelController.Generator.Bounds.Contains((Vector2)cellLock.transform.position);
 
     }
 

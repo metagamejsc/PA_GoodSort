@@ -2,13 +2,14 @@
 using UnityEngine;
 using Spine.Unity;
 using DG.Tweening;
+using TMPro;
 
 public class CellLock : MonoBehaviour
 {
     [Tooltip("Value must be greater than 4!!!")]
     [SerializeField] private int hitsToBreak = 0;
     [SerializeField] private GameObject hitsToBreakGameObj;
-    //[SerializeField] private TextMeshProUGUI hitsToBreakText;
+    [SerializeField] private TextMeshProUGUI hitsToBreakText;
 
     [SerializeField] private SkeletonGraphicUI skeletonGraphicUI;
     [SerializeField, SpineAnimation] string[] animationQueue;
@@ -35,7 +36,7 @@ public class CellLock : MonoBehaviour
 
     private void OnValidate()
     {
-        if (hitsToBreak >= 4)
+        if (hitsToBreak >= 1)
         {
             hitsToBreakGameObj.SetActive(true);
             gameObject.SetActive(true);
@@ -74,7 +75,7 @@ public class CellLock : MonoBehaviour
 
     private void UpdateUI()
     {
-        //hitsToBreakText?.SetText(hitsToBreak.ToString());
+        hitsToBreakText?.SetText(hitsToBreak.ToString());
 
         switch(hitsToBreak)
         {
@@ -113,11 +114,5 @@ public class CellLock : MonoBehaviour
         }
     }
 
-    [ContextMenu("Check in bound")]
-    public void IsCanBreak()
-    {
-        /*ClassicLevelController classicLevelController = GameController.Instance.LevelController as ClassicLevelController;
-
-        Log.Debug(classicLevelController.Generator.Bounds.Contains((Vector2)this.transform.position).ToString());*/
-    }
+   
 }

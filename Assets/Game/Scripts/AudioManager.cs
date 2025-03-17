@@ -1,6 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using HAVIGAME;
 using HAVIGAME.Audios;
 using UnityEngine;
 
@@ -9,6 +10,7 @@ public class AudioManager : MonoBehaviour
     private void Awake()
     {
         ins = this;
+        EventDispatcher.Initialize();
     }
 
     public static AudioManager ins;

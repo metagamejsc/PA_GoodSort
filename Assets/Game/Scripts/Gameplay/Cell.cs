@@ -20,6 +20,7 @@ public class Cell : MonoBehaviour {
     
     [SerializeField] private Slot[] slots;
     [SerializeField] private CellExtension[] extensions;
+    [SerializeField] public GameObject emptyObject;
 
     private bool canSelect = true;
     private float targetYPos;
@@ -47,9 +48,7 @@ public class Cell : MonoBehaviour {
     {
         get
         {
-            
-
-            return false;
+            return !HasElement;
         }
     }
 
@@ -58,7 +57,6 @@ public class Cell : MonoBehaviour {
             foreach (Slot slot in slots) {
                 if (!slot.IsEmpty) return false;
             }
-
             return true;
         }
     }
@@ -68,7 +66,7 @@ public class Cell : MonoBehaviour {
             foreach (Slot slot in slots) {
                 if (!slot.IsEmpty) return true;
             }
-
+            emptyObject.SetActive(true);
             return false;
         }
     }
@@ -105,7 +103,6 @@ public class Cell : MonoBehaviour {
                 for (int i = 1; i < slots.Length; i++) {
                     if (slots[i].View.Data != data) return false;
                 }
-
                 return true;
             } else {
                 return false;

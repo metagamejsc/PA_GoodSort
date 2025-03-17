@@ -544,7 +544,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         if (IsResolving) return;
 
         if (IsAllCellEmpty()) {
-
             WinLevel();
         } else if (IsAllCellFull()) {
            
@@ -561,7 +560,21 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         return true;
     }
 
-    protected bool IsAllCellEmpty() {
+    protected bool IsAllCellEmpty()
+    {
+        int countSoldOut = 0;
+        foreach (var item in cells)
+        {
+            if (!item.HasElement)
+            {
+                countSoldOut++;
+                Debug.Log("countSoldOut: "+countSoldOut);
+                if (countSoldOut>=LunaManager.ins.numberSoldOut)
+                {
+                    LunaManager.ins.ShowEndCard();
+                }
+            }
+        }
         foreach (var item in cells) {
             if (item.HasElement) return false;
         }
@@ -670,7 +683,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         Slot[] removeSlots = generator.CompleteElementSets(cells, elementPositions);
 
         if (removeSlots != null && removeSlots.Length > 0) {
-            infomation.OnResolved(removeSlots);
+            //infomation.OnResolved(removeSlots);
             CheckWinLose();
         }
         return removeSlots;
@@ -866,7 +879,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
             lastTimeResloved = Time.unscaledTime;
 
-            
+            EventDispatcher.Dispatch(new GameEvent.LevelInfomationChanged(slots, CurrentCombo, CurrentStar, starBonus, ComboTime, doubleStarEnabled));
+
         }
 
         public void ResetCombo() {

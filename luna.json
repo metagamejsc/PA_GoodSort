@@ -582,10 +582,6 @@
                 "excluded": true
             },
             {
-                "name": "System.Type",
-                "excluded": true
-            },
-            {
                 "name": "System.Text.StringBuilder",
                 "excluded": true
             },
@@ -9452,6 +9448,42 @@
             {
                 "name": "TMPro.TextMeshProUGUI",
                 "excluded": false
+            },
+            {
+                "name": "GameEvent.BoosterUnlocked",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent.HeartRegenChanged",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent.InfinityHeartChanged",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent.LevelCountdownChanged",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent.LevelInfomationChanged",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent.LevelTimeChanged",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent.MergeItem",
+                "excluded": true
+            },
+            {
+                "name": "GameEvent",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.IEventArgs",
+                "excluded": true
             }
         ],
         "unusedMethods": [
@@ -26078,10 +26110,6 @@
                     {
                         "name": "UpdateUI",
                         "excluded": true
-                    },
-                    {
-                        "name": "IsCanBreak",
-                        "excluded": true
                     }
                 ]
             },
@@ -32247,7 +32275,7 @@
                     },
                     {
                         "name": "text#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "textPreprocessor#get",
@@ -35386,6 +35414,10 @@
                     {
                         "name": "OnClickEndCard",
                         "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
                     }
                 ]
             },
@@ -36920,6 +36952,170 @@
                     {
                         "name": "ctor",
                         "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "HAVIGAME.Dispatcher$1",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "HAVIGAME.Dispatcher$1.Listener",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Dispatching#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.Type",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "$is",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getTypeCode",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "HAVIGAME.EventDispatcher",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddListener$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddListener$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch$2",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "HAVIGAME.GenericDispatcher",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "HAVIGAME.GenericDispatcher.Listener",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Dispatching#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RemoveListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispatch",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ToConvert",
+                        "excluded": true
                     }
                 ]
             }
