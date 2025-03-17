@@ -1,4 +1,6 @@
+using System;
 using System.Collections;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
@@ -11,6 +13,9 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
+    [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
+    public float currentTime=30;
+    public TextMeshProUGUI txtTime;
     public SpriteRenderer backGround;
     private void Awake()
     {
@@ -31,7 +36,21 @@ public class LunaManager : MonoBehaviour
         EndCard.SetActive(false);
         WinCard.SetActive(false);
         StartCard.SetActive(true);
-        Invoke(nameof(ShowEndCard), 30f);
+        currentTime = timeEndCreative;
+        Invoke(nameof(ShowEndCard), timeEndCreative);
+    }
+
+    private void Update()
+    {
+        if (currentTime>0)
+        {
+            currentTime -= Time.deltaTime;
+            txtTime.text = "00:"+((int)currentTime).ToString();
+        }
+        else
+        {
+            txtTime.text = "00:00";
+        }
     }
 
     public void PauseGameplay()
