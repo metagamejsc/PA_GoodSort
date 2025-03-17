@@ -24,6 +24,7 @@ public class ElementItem : MonoBehaviour {
             spriteRenderer?.gameObject.SetActive(!is3D);
             //shader.sprite = spriteRenderer.sprite;
         }
+        shader.gameObject.SetActive(false);
     }
 
     public Bounds GetBounds() {
@@ -35,7 +36,7 @@ public class ElementItem : MonoBehaviour {
         if(spriteRenderer != null)
         {
             spriteRenderer.color = normalColor;
-            shader.gameObject.SetActive(true);
+            //shader.gameObject.SetActive(true);
         }
     }
 
@@ -44,7 +45,7 @@ public class ElementItem : MonoBehaviour {
         if (spriteRenderer != null)
         {
             spriteRenderer.color = disabledColor;
-            shader.gameObject.SetActive(false);
+            //shader.gameObject.SetActive(false);
         }
     }
 
