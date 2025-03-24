@@ -13,9 +13,9 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
-    [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
-    [LunaPlaygroundField("SoldOut")] public int numberSoldOut=5;
-    public float currentTime=30;
+    [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
+    [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    public float currentTime = 30;
     public TextMeshProUGUI txtTime;
     public SpriteRenderer backGround;
     private void Awake()
@@ -43,10 +43,10 @@ public class LunaManager : MonoBehaviour
 
     private void Update()
     {
-        if (currentTime>0)
+        if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
-            txtTime.text = "00:"+((int)currentTime).ToString();
+            txtTime.text = "00:" + ((int)currentTime).ToString();
         }
         else
         {
@@ -68,7 +68,7 @@ public class LunaManager : MonoBehaviour
 
     public void HideStartCard()
     {
-        if (Tutorial!=null)
+        if (Tutorial != null)
         {
             Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
@@ -88,7 +88,7 @@ public class LunaManager : MonoBehaviour
 
         isCreativeEnd = true;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.lose.audios[0]);
-        EndCard.SetActive(true);
+        //EndCard.SetActive(true);
         Debug.Log("Show end card");
         Luna.Unity.LifeCycle.GameEnded();
     }
@@ -103,7 +103,7 @@ public class LunaManager : MonoBehaviour
         isCreativeEnd = true;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.victory.audios[0]);
         //AudioManager.ins.PlaySoundReward();
-        WinCard.SetActive(true);
+        //WinCard.SetActive(true);
         Debug.Log("Show win card");
         Luna.Unity.LifeCycle.GameEnded();
     }
@@ -114,5 +114,5 @@ public class LunaManager : MonoBehaviour
         Luna.Unity.Playable.InstallFullGame();
     }
 
-    
+
 }
