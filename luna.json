@@ -5286,7 +5286,7 @@
             },
             {
                 "name": "UnityEngine.Space",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.SpriteAlignment",
@@ -6982,10 +6982,6 @@
             },
             {
                 "name": "DG.Tweening.Plugins.DoublePlugin",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.Plugins.FloatPlugin",
                 "excluded": true
             },
             {
@@ -17916,7 +17912,7 @@
                     },
                     {
                         "name": "Translate$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Translate$2",
@@ -17944,7 +17940,7 @@
                     },
                     {
                         "name": "TransformDirection$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TransformDirection",
@@ -20994,15 +20990,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -21014,7 +21010,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -29764,7 +29760,7 @@
                     },
                     {
                         "name": "To$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "To$1",
@@ -35436,7 +35432,7 @@
                     },
                     {
                         "name": "PlusScore",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -37262,7 +37258,7 @@
                     },
                     {
                         "name": "AddMergePoints",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateScoreText",
@@ -37327,6 +37323,44 @@
                     {
                         "name": "ResetPosition",
                         "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.FloatPlugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
+                        "excluded": false
                     }
                 ]
             }

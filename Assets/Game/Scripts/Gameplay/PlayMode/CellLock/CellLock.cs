@@ -62,10 +62,10 @@ public class CellLock : MonoBehaviour
         bool isBreaked = !IsLocked;
         UpdateUI();
 
-        if(isBreaked)
+        if (isBreaked)
         {
-           //ConfigDatabase.Instance.AudioConfig.breakSound.Play();
-            if(isAds)
+            //ConfigDatabase.Instance.AudioConfig.breakSound.Play();
+            if (isAds)
             {
                 cellLockManager?.ResestQueue();
             }
@@ -75,44 +75,44 @@ public class CellLock : MonoBehaviour
 
     private void UpdateUI()
     {
-        hitsToBreakText?.SetText(hitsToBreak.ToString());
+        // hitsToBreakText?.SetText(hitsToBreak.ToString());
 
-        switch(hitsToBreak)
-        {
-            case 4:
-                skeletonGraphicUI.PlayAnimation(animationQueue[0], true);
-                break;
-            case 3:
-                skeletonGraphicUI.PlayAnimation(animationQueue[1], false, () =>
-                {
-                    skeletonGraphicUI.PlayAnimation(animationQueue[2], true);
-                });
-                break;
-            case 2:
-                skeletonGraphicUI.PlayAnimation(animationQueue[3], false, () =>
-                {
-                    skeletonGraphicUI.PlayAnimation(animationQueue[4], true);
-                });
-                break;
-            case 1:
-                skeletonGraphicUI.PlayAnimation(animationQueue[5], false, () =>
-                {
-                    skeletonGraphicUI.PlayAnimation(animationQueue[6], true);
-                });
-                break;
-            case 0:
-                DOVirtual.DelayedCall(2f, () =>
-                {
-                    this.gameObject.SetActive(false);
-                });
-                hitsToBreakGameObj.SetActive(false);
-                skeletonGraphicUI.PlayAnimation(animationQueue[7], false, () =>
-                {
-                    this.gameObject.SetActive(false);
-                });
-                break;
-        }
+        // switch(hitsToBreak)
+        // {
+        //     case 4:
+        //         skeletonGraphicUI.PlayAnimation(animationQueue[0], true);
+        //         break;
+        //     case 3:
+        //         skeletonGraphicUI.PlayAnimation(animationQueue[1], false, () =>
+        //         {
+        //             skeletonGraphicUI.PlayAnimation(animationQueue[2], true);
+        //         });
+        //         break;
+        //     case 2:
+        //         skeletonGraphicUI.PlayAnimation(animationQueue[3], false, () =>
+        //         {
+        //             skeletonGraphicUI.PlayAnimation(animationQueue[4], true);
+        //         });
+        //         break;
+        //     case 1:
+        //         skeletonGraphicUI.PlayAnimation(animationQueue[5], false, () =>
+        //         {
+        //             skeletonGraphicUI.PlayAnimation(animationQueue[6], true);
+        //         });
+        //         break;
+        //     case 0:
+        //         DOVirtual.DelayedCall(2f, () =>
+        //         {
+        //             this.gameObject.SetActive(false);
+        //         });
+        //         hitsToBreakGameObj.SetActive(false);
+        //         skeletonGraphicUI.PlayAnimation(animationQueue[7], false, () =>
+        //         {
+        //             this.gameObject.SetActive(false);
+        //         });
+        //         break;
+        // }
     }
 
-   
+
 }
