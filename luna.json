@@ -383,7 +383,8 @@
                 "Assets/Game/Data/Elements/Element 2 15.asset",
                 "Assets/Game/Data/Elements/Element 4 22.asset",
                 "Assets/Game/Resources/Games/Elements/Element 1 20.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 4 10.prefab"
+                "Assets/Game/Resources/Games/Elements/Element 4 10.prefab",
+                "Assets/Game/Data/Elements/Element 8 21.asset"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -476,9 +477,11 @@
             ]
         },
         "scenes": [
+            "Assets/Scenes/v3.unity"
+        ],
+        "disabledScenes": [
             "Assets/Scenes/SampleScene.unity"
         ],
-        "disabledScenes": [],
         "startupScene": 0,
         "packages": {
             "default": {
@@ -4079,7 +4082,7 @@
             },
             {
                 "name": "UnityEngine.FontStyle",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ForceMode",
@@ -4135,7 +4138,7 @@
             },
             {
                 "name": "UnityEngine.HorizontalWrapMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.HumanBodyBones",
@@ -5363,7 +5366,7 @@
             },
             {
                 "name": "UnityEngine.TextAnchor",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.TextClipping",
@@ -5895,7 +5898,7 @@
             },
             {
                 "name": "UnityEngine.VerticalWrapMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.VFX.VFXCameraBufferTypes",
@@ -6486,10 +6489,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.FontData",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.LayoutUtility",
                 "excluded": true
             },
@@ -6683,7 +6682,7 @@
             },
             {
                 "name": "UnityEngine.UI.Image.FillMethod",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.Image.Type",
@@ -17821,11 +17820,11 @@
                     },
                     {
                         "name": "childCount#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#set",
@@ -17889,7 +17888,7 @@
                     },
                     {
                         "name": "GetChild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsChildOf",
@@ -17997,7 +17996,7 @@
                     },
                     {
                         "name": "GetEnumerator",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Find",
@@ -19977,7 +19976,7 @@
                     },
                     {
                         "name": "type#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fillMethod#get",
@@ -19985,7 +19984,7 @@
                     },
                     {
                         "name": "fillMethod#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fillCenter#get",
@@ -20017,7 +20016,7 @@
                     },
                     {
                         "name": "fillAmount#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "preserveAspect#get",
@@ -20229,7 +20228,7 @@
                 "instanceMethods": [
                     {
                         "name": "material#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -20237,7 +20236,7 @@
                     },
                     {
                         "name": "fontData#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fontData#set",
@@ -20245,7 +20244,7 @@
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alignment#get",
@@ -20261,7 +20260,7 @@
                     },
                     {
                         "name": "text#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "font#get",
@@ -20377,7 +20376,7 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -20385,19 +20384,19 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ConfigureForEntity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEnable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDisable",
@@ -20405,7 +20404,7 @@
                     },
                     {
                         "name": "ApplyFontDataChanges",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CalculateLayoutInputHorizontal",
@@ -21315,6 +21314,10 @@
                     },
                     {
                         "name": "OnDrawGizmos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CreateX",
                         "excluded": true
                     }
                 ]
@@ -26294,6 +26297,14 @@
                     {
                         "name": "DestroyModel",
                         "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DestroyContainerChildren",
+                        "excluded": false
                     }
                 ]
             },
@@ -28862,10 +28873,6 @@
                         "excluded": true
                     },
                     {
-                        "name": "CreateStandardPreview",
-                        "excluded": true
-                    },
-                    {
                         "name": "CreateFlatPreview",
                         "excluded": true
                     },
@@ -28927,6 +28934,14 @@
                     },
                     {
                         "name": "IsLayerEmpty",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FillElementDataOne",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CreateStandardPreviewOneLayer",
                         "excluded": true
                     }
                 ]
@@ -35418,6 +35433,10 @@
                     {
                         "name": "Update",
                         "excluded": false
+                    },
+                    {
+                        "name": "PlusScore",
+                        "excluded": true
                     }
                 ]
             },
@@ -37115,6 +37134,198 @@
                     },
                     {
                         "name": "ToConvert",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.FontData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "defaultFontData#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "font#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "font#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "fontSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "fontSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "fontStyle#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "fontStyle#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "bestFit#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "bestFit#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "minSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "maxSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignment#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "alignment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignByGeometry#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignByGeometry#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "richText#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "richText#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "horizontalOverflow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "horizontalOverflow#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "verticalOverflow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "verticalOverflow#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "lineSpacing#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "lineSpacing#set",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DevAnh.ScoreFillBar",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InitializeFillBar",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddMergePoints",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateScoreText",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnMaxScoreReached",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DevAnh.SpawnWaster",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SpawnContainer",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "MoveObject",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CheckAndGenerateElement",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GenerateNewElement",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetPosition",
                         "excluded": true
                     }
                 ]

@@ -320,7 +320,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
             if (hitSlot != null)
             {
-                print("hit " + hitSlot.name);
+                //print("hit " + hitSlot.name);
                 // if (!hitSlot.Cell.CanSelect)
                 // {
                 //     return;
@@ -604,6 +604,13 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
         isResolving = true;
         Debug.Log("ResloveElements");
+        //canmove
+        LunaManager.ins.canMove = true;
+        //PlusScore
+        LunaManager.ins.PlusScore();
+
+
+
         cell.PlayCompleteAnimation(() =>
         {
             Debug.Log("PlayCompleteAnimation");

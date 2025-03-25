@@ -18,9 +18,31 @@ public class ElementView : MonoBehaviour
     public bool HasElement => instance != null;
 
     public bool Hidden => hidden;
-
+    void Start()
+    {
+        //print(container.name);
+        if (container.name == "PendingElementContainer")
+        {
+            Invoke(nameof(DestroyContainerChildren), 0.02f);
+        }
+    }
+    private void DestroyContainerChildren()
+    {
+        if (container != null)
+        {
+            // Destroy all children in container
+            foreach (Transform child in container)
+            {
+                Destroy(child.gameObject);
+            }
+        }
+    }
     public void TakeElement(ElementItem elementItem, ElementData data, bool resetPosition = true)
     {
+        // First destroy any existing children
+        DestroyContainerChildren();
+
+        // Then proceed with taking new element
         this.instance = elementItem;
         this.data = data;
 
@@ -40,7 +62,8 @@ public class ElementView : MonoBehaviour
 
         if (this.data != data)
         {
-
+            // First destroy any existing children
+            DestroyContainerChildren();
             DestroyModel();
 
             this.data = data;

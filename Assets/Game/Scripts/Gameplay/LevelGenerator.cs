@@ -42,7 +42,7 @@ public class LevelGenerator : MonoBehaviour
         switch (generateSettings.generateType)
         {
             case GenerateType.Standard:
-                UpdateBounds(cells);
+                //UpdateBounds(cells);
                 GenerateLevel(this, cells);
                 LevelHelper.FillElementDataOne(this, cells, layerSettings, generateSettings);
                 break;
@@ -150,7 +150,7 @@ public class LevelGenerator : MonoBehaviour
         switch (generateSettings.generateType)
         {
             case GenerateType.Standard:
-                LevelHelper.FillElementData(this, cells, layerSettings, generateSettings);
+                LevelHelper.FillElementDataOne(this, cells, layerSettings, generateSettings);
                 break;
             case GenerateType.Flat:
                 LevelHelper.FillFlatElementData(this, cells, layerSettings, generateSettings);
@@ -1135,12 +1135,51 @@ public static class LevelHelper
         {
             item.ClearAllLayer();
 
-            if (item.Settings.Length > maxLayer)
-            {
-                maxLayer = item.Settings.Length;
-            }
+            // if (item.Settings.Length > maxLayer)
+            // {
+            //     maxLayer = item.Settings.Length;
+            // }
         }
 
+
+        //--------------------
+        for (int a = 0; a < cells.Count; a++)
+        {
+            if (a == 0)
+            {
+                int[] firstCellLayerData = new int[cells[a].Slots.Length];
+                firstCellLayerData[0] = 901; // First slot
+                firstCellLayerData[1] = 0;   // Middle slot empty
+                firstCellLayerData[2] = 901; // Last slot same as first
+                cells[a].AddLayer(firstCellLayerData);
+            }
+            if (a == 15)
+            {
+                int[] layerData = new int[cells[a].Slots.Length];
+                for (int b = 0; b < layerData.Length; b++)
+                {
+                    layerData[b] = 901;
+                }
+                cells[a].AddLayer(layerData);
+            }
+            // foreach (var cell in cells)
+            // {
+            //     if (cell.Slots.Length >= 20)
+            //     {
+            //         int[] layerData = new int[cell.Slots.Length];
+
+            //         // Set fixed elements in positions 15-20
+            //         for (int i = 15; i <= 20; i++)
+            //         {
+            //             layerData[i] = 901; // Fixed element ID
+            //         }
+
+            //         cell.AddLayer(layerData);
+            //     }
+            // }
+        }
+        // maxLayer = 0;s
+        //--------------
         for (int i = 0; i < maxLayer; i++)
         {
 

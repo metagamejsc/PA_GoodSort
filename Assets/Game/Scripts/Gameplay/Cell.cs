@@ -52,7 +52,14 @@ public class Cell : MonoBehaviour
             return !HasElement;
         }
     }
-
+    [ContextMenu("Create")]
+    public void CreateX()
+    {
+        for (int i = 0; i < layerDatas.Count; i++)
+        {
+            Debug.LogError($"Layer {i}: {string.Join(", ", layerDatas[i])}");
+        }
+    }
     public bool IsEmpty
     {
         get

@@ -1,5 +1,7 @@
 using System;
 using System.Collections;
+using DevAnh;
+using NUnit.Framework;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -18,6 +20,7 @@ public class LunaManager : MonoBehaviour
     public float currentTime = 30;
     public TextMeshProUGUI txtTime;
     public SpriteRenderer backGround;
+    public bool canMove = false;
     private void Awake()
     {
         ins = this;
@@ -26,6 +29,7 @@ public class LunaManager : MonoBehaviour
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
+    public ScoreFillBar scoreFillBar;
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -43,6 +47,7 @@ public class LunaManager : MonoBehaviour
 
     private void Update()
     {
+        if (!canMove) return;
         if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
@@ -52,6 +57,10 @@ public class LunaManager : MonoBehaviour
         {
             txtTime.text = "00:00";
         }
+    }
+    public void PlusScore()
+    {
+        scoreFillBar.AddMergePoints();
     }
 
     public void PauseGameplay()
