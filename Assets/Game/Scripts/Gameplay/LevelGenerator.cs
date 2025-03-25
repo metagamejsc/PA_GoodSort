@@ -500,7 +500,7 @@ public static class LevelHelper {
 
     private static readonly ShuffleBag<int> randomBagAmount1 = new ShuffleBag<int>() { 1, 1 };
     private static readonly ShuffleBag<int> randomBagAmount2 = new ShuffleBag<int>() { 1, 1, 2, 2, 2 };
-    private static readonly ShuffleBag<int> randomBagAmount3 = new ShuffleBag<int>() { 1, 1, 2, 2, 2, 3, 3 };
+    private static readonly ShuffleBag<int> randomBagAmount3 = new ShuffleBag<int>() { 1, 2, 3, 3, 3, 3, 3 };
 
     public static bool GenerateData(LevelGenerator generator, List<Cell> cells, GenerateParamater paramater, out LayerSettings[] layerSettings) {
         layerSettings = null;

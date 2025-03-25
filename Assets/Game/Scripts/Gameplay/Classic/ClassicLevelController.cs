@@ -12,6 +12,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
 
     public List<Cell> cells;
+    public Cell cellSample;
+    public List<int[]> settingCellSample;
     protected Slot draggingSlot;
     protected Slot highlightSlot;
     protected ParticleSystem highlightVFX;
@@ -44,7 +46,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
            
         }
     }
-
     public bool CanStartCountDown
     {
         get
@@ -94,6 +95,14 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     {
         LoadLevelOption levelOption = LoadLevelOption.Create(1,null,null);
         Initilaze(levelOption,null);
+        settingCellSample = cellSample.LayerDatas;
+        /*for (int i = 0; i < settingCellSample.Count; i++)
+        {
+            for (int j = 0; j < settingCellSample[i].Length; j++)
+            {
+                Debug.Log($"({i};{j})-{settingCellSample[i][j]}");
+            }
+        }*/
     }
 [ContextMenu("OnStartLevel")]
     protected override void OnStartLevel()
