@@ -617,7 +617,8 @@ public static class LevelHelper {
         int maxLayer = 0;
 
         foreach (var item in cells) {
-            if (item.Settings.Length > maxLayer) {
+            if (item.Settings.Length > maxLayer)
+            {
                 maxLayer = item.Settings.Length;
             }
         }
@@ -698,6 +699,7 @@ public static class LevelHelper {
             }
         }
 
+        maxLayer = 1;
         List<int> minLayerSets = new List<int>();
 
         for (int layer = 1; layer <= maxLayer; layer++) {

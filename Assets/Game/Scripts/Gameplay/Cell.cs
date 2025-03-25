@@ -228,7 +228,7 @@ public class Cell : MonoBehaviour {
     }
 
     public void FillElements() {
-        if (LayerCount >= 2) {
+        /*if (LayerCount >= 2) {
             int[] currentLayerData = GetLayerOnTop();
             int[] pendingLayerData = GetLayer(1);
 
@@ -236,7 +236,7 @@ public class Cell : MonoBehaviour {
                 slots[i].ChangeElement(currentLayerData[i]);
                 slots[i].ChangePendingElement(pendingLayerData[i]);
             }
-        } else if (LayerCount >= 1) {
+        } else*/ if (LayerCount >= 1) {
             for (int i = 0; i < slots.Length; i++) {
                 int[] currentLayerData = GetLayerOnTop();
                 slots[i].ChangeElement(currentLayerData[i]);
