@@ -12,15 +12,17 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
+    [LunaPlaygroundAsset("Background Texture")] public Texture2D texture2DBG;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
+    public RawImage RawImageBG;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
     public float currentTime=30;
     public TextMeshProUGUI txtTime;
-    public SpriteRenderer backGround;
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        RawImageBG.texture = texture2DBG;
+        RawImageBG.color = BgColor;
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
