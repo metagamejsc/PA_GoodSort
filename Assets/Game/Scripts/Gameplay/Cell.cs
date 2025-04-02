@@ -76,13 +76,18 @@ public class Cell : MonoBehaviour
     {
         get
         {
-            foreach (Slot slot in slots)
-            {
-                if (!slot.IsEmpty) return true;
-            }
-            //emptyObject.SetActive(true);
-            return false;
+            return true;
         }
+
+        // get
+        // {
+        //     foreach (Slot slot in slots)
+        //     {
+        //         if (!slot.IsEmpty) return true;
+        //     }
+        //     emptyObject.SetActive(true);
+        //     return false;
+        // }
     }
 
     public int Count

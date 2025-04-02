@@ -5,7 +5,7 @@ using UnityEngine.UI;
 public class TextZoomTween : MonoBehaviour
 {
     [Header("References")]
-    public Text textToZoom;
+    public Image textToZoom;
 
     [Header("Animation Settings")]
     public float zoomDuration = 1f;

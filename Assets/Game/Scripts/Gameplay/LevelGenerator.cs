@@ -1145,12 +1145,25 @@ public static class LevelHelper
         //--------------------
         for (int a = 0; a < cells.Count; a++)
         {
+            int idSpawn = 0;
+            if (int.Parse(LunaManager.ins.elementGroup) == 1)
+            {
+                idSpawn = 108;
+            }
+            else if (int.Parse(LunaManager.ins.elementGroup) == 4)
+            {
+                idSpawn = 407;
+            }
+            else
+            {
+                idSpawn = 901;
+            }
             if (a == 0)
             {
                 int[] firstCellLayerData = new int[cells[a].Slots.Length];
-                firstCellLayerData[0] = 901; // First slot
+                firstCellLayerData[0] = idSpawn; // First slot
                 firstCellLayerData[1] = 0;   // Middle slot empty
-                firstCellLayerData[2] = 901; // Last slot same as first
+                firstCellLayerData[2] = idSpawn; // Last slot same as first
                 cells[a].AddLayer(firstCellLayerData);
             }
             if (a == 15)
@@ -1158,7 +1171,7 @@ public static class LevelHelper
                 int[] layerData = new int[cells[a].Slots.Length];
                 for (int b = 0; b < layerData.Length; b++)
                 {
-                    layerData[b] = 901;
+                    layerData[b] = idSpawn;
                 }
                 cells[a].AddLayer(layerData);
             }

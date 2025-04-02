@@ -1,11 +1,8 @@
-using System;
-using System.Collections;
+
 using DevAnh;
-using NUnit.Framework;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using Random = UnityEngine.Random;
 
 public class LunaManager : MonoBehaviour
 {
@@ -42,7 +39,7 @@ public class LunaManager : MonoBehaviour
         WinCard.SetActive(false);
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
-        Invoke(nameof(ShowEndCard), timeEndCreative);
+        //Invoke(nameof(ShowEndCard), timeEndCreative);
     }
 
     private void Update()
@@ -56,6 +53,7 @@ public class LunaManager : MonoBehaviour
         else
         {
             txtTime.text = "00:00";
+            ShowEndCard();
         }
     }
     public void PlusScore()
@@ -94,10 +92,10 @@ public class LunaManager : MonoBehaviour
         {
             return;
         }
-
         isCreativeEnd = true;
+        canMove = false;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.lose.audios[0]);
-        //EndCard.SetActive(true);
+        EndCard.SetActive(true);
         Debug.Log("Show end card");
         Luna.Unity.LifeCycle.GameEnded();
     }

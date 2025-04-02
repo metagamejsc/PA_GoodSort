@@ -63,7 +63,7 @@ namespace DevAnh
         {
             if (scoreText != null)
             {
-                scoreText.text = $"Score: {Mathf.RoundToInt(currentScore)}";
+                scoreText.text = Mathf.RoundToInt(currentScore) + "/" + maxScore;
             }
         }
 
