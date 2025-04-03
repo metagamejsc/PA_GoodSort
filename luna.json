@@ -2,7 +2,7 @@
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "Creative_4_ver2",
+    "creativeName": "GMIS_V06_ThamNT_AnhPD",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -472,7 +472,16 @@
                 "Assets/Game/Resources/Games/Elements/Element 4 21.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 14.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 20.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 4 10.prefab"
+                "Assets/Game/Resources/Games/Elements/Element 4 10.prefab",
+                "Assets/Game/Textures/IQ/progressBar_2.png",
+                "Assets/Game/Textures/IQ/90.png",
+                "Assets/Game/Textures/IQ/160.png",
+                "Assets/Game/Textures/IQ/Triangle.png",
+                "Assets/Game/Textures/IQ/Albert Einstein.png",
+                "Assets/Game/Textures/IQ/progressBar_1.png",
+                "Assets/Game/Textures/IQ/line.png",
+                "Assets/Game/Textures/IQ/120.png",
+                "Assets/Game/Textures/IQ/IQ.png"
             ]
         },
         "scenes": [
@@ -6983,10 +6992,6 @@
             },
             {
                 "name": "DG.Tweening.Plugins.DoublePlugin",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.Plugins.FloatPlugin",
                 "excluded": true
             },
             {
@@ -19977,7 +19982,7 @@
                     },
                     {
                         "name": "type#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fillMethod#get",
@@ -20017,7 +20022,7 @@
                     },
                     {
                         "name": "fillAmount#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "preserveAspect#get",
@@ -20995,15 +21000,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -21015,7 +21020,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -29749,7 +29754,7 @@
                     },
                     {
                         "name": "To$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "To$1",
@@ -37116,6 +37121,78 @@
                     {
                         "name": "ToConvert",
                         "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "IQFill",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InitializeFill",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateFillAmount",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ResetFill",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.FloatPlugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
+                        "excluded": false
                     }
                 ]
             }
