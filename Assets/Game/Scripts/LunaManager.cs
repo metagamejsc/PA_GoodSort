@@ -13,11 +13,12 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
-    [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
-    [LunaPlaygroundField("SoldOut")] public int numberSoldOut=5;
-    public float currentTime=30;
+    [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
+    [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    public float currentTime = 30;
     public TextMeshProUGUI txtTime;
     public SpriteRenderer backGround;
+    public IQFill IQFill;
     private void Awake()
     {
         ins = this;
@@ -43,10 +44,10 @@ public class LunaManager : MonoBehaviour
 
     private void Update()
     {
-        if (currentTime>0)
+        if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
-            txtTime.text = "00:"+((int)currentTime).ToString();
+            txtTime.text = "00:" + ((int)currentTime).ToString();
         }
         else
         {
@@ -68,7 +69,7 @@ public class LunaManager : MonoBehaviour
 
     public void HideStartCard()
     {
-        if (Tutorial!=null)
+        if (Tutorial != null)
         {
             Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
@@ -114,5 +115,5 @@ public class LunaManager : MonoBehaviour
         Luna.Unity.Playable.InstallFullGame();
     }
 
-    
+
 }
