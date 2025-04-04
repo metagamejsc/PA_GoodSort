@@ -3,38 +3,43 @@ using DG.Tweening;
 using HAVIGAME.UI;
 using UnityEngine;
 
-public class DragDropTutorial : Tutorial {
+public class DragDropTutorial : Tutorial
+{
     [SerializeField] private TutorialPointer pointer;
-    [SerializeField]private ClassicLevelController classicLevelController;
+    [SerializeField] private ClassicLevelController classicLevelController;
     public override bool Playable => true;
     public override bool IsPlaying => delayTween != null || pointer.IsPlaying;
 
     private Tween delayTween;
 
-    public override void OnLevelStarted() {
+    public override void OnLevelStarted()
+    {
         base.OnLevelStarted();
     }
 
     private void Start()
     {
-       StartTutorial(2f);
+        StartTutorial(0.0125f);
     }
     [ContextMenu("Find")]
     public void Find()
     {
         StartTutorial(2f);
     }
-    
-    public override void StartTutorial(float delay) {
+
+    public override void StartTutorial(float delay)
+    {
         delayTween?.Kill();
         delayTween = null;
 
-        delayTween = DOVirtual.DelayedCall(delay, () => {
-            
+        delayTween = DOVirtual.DelayedCall(delay, () =>
+        {
+
 
             if (classicLevelController == null) return;
 
-            if (LevelHelper.FindHints(classicLevelController.Cells, out Slot from, out Slot to)) {
+            if (LevelHelper.FindHints(classicLevelController.Cells, out Slot from, out Slot to))
+            {
                 pointer.Show(classicLevelController, from.transform.position + new Vector3(0, 0.5f, 0), to.transform.position + new Vector3(0, 0.5f, 0), 1);
             }
 
@@ -47,7 +52,8 @@ public class DragDropTutorial : Tutorial {
         StopTutorial();
     }
 
-    public override void StopTutorial() {
+    public override void StopTutorial()
+    {
         pointer.Stop();
         delayTween?.Kill();
         delayTween = null;
