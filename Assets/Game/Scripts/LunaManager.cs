@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using Spine.Unity;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -13,11 +14,13 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
-    [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
-    [LunaPlaygroundField("SoldOut")] public int numberSoldOut=5;
-    public float currentTime=30;
+    [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
+    [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    [LunaPlaygroundField("IDSprunki")] public int numSprunki = 0;
+    public float currentTime = 30;
     public TextMeshProUGUI txtTime;
     public SpriteRenderer backGround;
+    public SkeletonAnimation skeAnim;
     private void Awake()
     {
         ins = this;
@@ -26,6 +29,13 @@ public class LunaManager : MonoBehaviour
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
+    [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
+    public RawImage imgRawLogoGame;
+
+    void SetLogoGame()
+    {
+        imgRawLogoGame.texture = logoGame;
+    }
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -39,19 +49,25 @@ public class LunaManager : MonoBehaviour
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
         Invoke(nameof(ShowEndCard), timeEndCreative);
+        SetupSprunki();
+        SetLogoGame();
     }
 
     private void Update()
     {
-        if (currentTime>0)
+        if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
-            txtTime.text = "00:"+((int)currentTime).ToString();
+            txtTime.text = "00:" + ((int)currentTime).ToString();
         }
         else
         {
             txtTime.text = "00:00";
         }
+    }
+    void SetupSprunki()
+    {
+        skeAnim.AnimationName = "sprunki" + numSprunki;
     }
 
     public void PauseGameplay()
@@ -68,7 +84,7 @@ public class LunaManager : MonoBehaviour
 
     public void HideStartCard()
     {
-        if (Tutorial!=null)
+        if (Tutorial != null)
         {
             Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
@@ -114,5 +130,5 @@ public class LunaManager : MonoBehaviour
         Luna.Unity.Playable.InstallFullGame();
     }
 
-    
+
 }

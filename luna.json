@@ -2,7 +2,7 @@
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "Creative_4_ver2",
+    "creativeName": "GMIS_V08_NgocNDL_AnhPD",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -958,10 +958,6 @@
                 "excluded": true
             },
             {
-                "name": "System.IO.TextReader",
-                "excluded": true
-            },
-            {
                 "name": "System.IO.StreamReader",
                 "excluded": true
             },
@@ -978,15 +974,7 @@
                 "excluded": true
             },
             {
-                "name": "System.IO.StringReader",
-                "excluded": true
-            },
-            {
                 "name": "System.IO.StringWriter",
-                "excluded": true
-            },
-            {
-                "name": "System.IO.TextReader.NullTextReader",
                 "excluded": true
             },
             {
@@ -1127,10 +1115,6 @@
             },
             {
                 "name": "System.FileNotFoundException",
-                "excluded": true
-            },
-            {
-                "name": "System.IO.Path",
                 "excluded": true
             },
             {
@@ -2659,10 +2643,6 @@
             },
             {
                 "name": "UnityEngine.Joint",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.MeshFilter",
                 "excluded": true
             },
             {
@@ -7318,79 +7298,11 @@
                 "excluded": true
             },
             {
-                "name": "SharpJson.JsonDecoder",
-                "excluded": true
-            },
-            {
-                "name": "SharpJson.Lexer",
-                "excluded": true
-            },
-            {
-                "name": "Sheft",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Timeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Animation",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AnimationState",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AnimationStateData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AtlasPage",
-                "excluded": true
-            },
-            {
-                "name": "Spine.BoneData",
-                "excluded": true
-            },
-            {
                 "name": "Spine.BoneMatrix",
                 "excluded": true
             },
             {
-                "name": "Spine.ConstraintData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Event",
-                "excluded": true
-            },
-            {
-                "name": "Spine.EventData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.EventQueue",
-                "excluded": true
-            },
-            {
-                "name": "Spine.EventQueue.EventQueueEntry",
-                "excluded": true
-            },
-            {
-                "name": "Spine.HashSetExtensions",
-                "excluded": true
-            },
-            {
                 "name": "Spine.IInterpolation",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Json",
-                "excluded": true
-            },
-            {
-                "name": "Spine.MathUtils",
                 "excluded": true
             },
             {
@@ -7402,39 +7314,11 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Skeleton",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SkeletonLoader",
-                "excluded": true
-            },
-            {
                 "name": "Spine.SkeletonBinary.SkeletonInput",
                 "excluded": true
             },
             {
                 "name": "Spine.SkeletonBounds",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SkeletonData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SkeletonLoader.LinkedMesh",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Skin",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Skin.SkinEntry",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SlotData",
                 "excluded": true
             },
             {
@@ -7506,14 +7390,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Unity.MeshRendererBuffers",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.MeshRendererBuffers.SmartMesh",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Unity.OnDemandTextureLoader",
                 "excluded": true
             },
@@ -7547,10 +7423,6 @@
             },
             {
                 "name": "Spine.Unity.SkeletonPartsRenderer",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials",
                 "excluded": true
             },
             {
@@ -7590,10 +7462,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Unity.SpineMesh",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Unity.WaitForSpineAnimation",
                 "excluded": true
             },
@@ -7606,51 +7474,11 @@
                 "excluded": true
             },
             {
-                "name": "Spine.CurveTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AnimationStateData.AnimationPairComparer",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AtlasAttachmentLoader",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AttachmentTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Bone",
-                "excluded": true
-            },
-            {
-                "name": "Spine.VertexAttachment",
-                "excluded": true
-            },
-            {
                 "name": "Spine.DrawOrderTimeline",
                 "excluded": true
             },
             {
                 "name": "Spine.EventTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.IkConstraint",
-                "excluded": true
-            },
-            {
-                "name": "Spine.IkConstraintData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.PathConstraint",
-                "excluded": true
-            },
-            {
-                "name": "Spine.PathConstraintData",
                 "excluded": true
             },
             {
@@ -7662,10 +7490,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.RegionAttachment",
-                "excluded": true
-            },
-            {
                 "name": "Spine.SequenceTimeline",
                 "excluded": true
             },
@@ -7674,27 +7498,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.SkeletonJson",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Skin.SkinKeyComparer",
-                "excluded": true
-            },
-            {
-                "name": "Spine.TransformConstraint",
-                "excluded": true
-            },
-            {
-                "name": "Spine.TransformConstraintData",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Unity.BlendModeMaterialsAsset",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.MaterialsTextureLoader",
                 "excluded": true
             },
             {
@@ -7774,19 +7578,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Atlas",
-                "excluded": true
-            },
-            {
                 "name": "Spine.BoundingBoxAttachment",
-                "excluded": true
-            },
-            {
-                "name": "Spine.ClippingAttachment",
-                "excluded": true
-            },
-            {
-                "name": "Spine.CurveTimeline2",
                 "excluded": true
             },
             {
@@ -7795,10 +7587,6 @@
             },
             {
                 "name": "Spine.IkConstraintTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.MeshAttachment",
                 "excluded": true
             },
             {
@@ -7822,10 +7610,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.RGBATimeline",
-                "excluded": true
-            },
-            {
                 "name": "Spine.RGBTimeline",
                 "excluded": true
             },
@@ -7842,10 +7626,6 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Unity.SkeletonRenderer",
-                "excluded": true
-            },
-            {
                 "name": "Spine.AlphaTimeline",
                 "excluded": true
             },
@@ -7859,10 +7639,6 @@
             },
             {
                 "name": "Spine.RotateTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.ScaleTimeline",
                 "excluded": true
             },
             {
@@ -7886,19 +7662,11 @@
                 "excluded": true
             },
             {
-                "name": "Spine.TranslateTimeline",
-                "excluded": true
-            },
-            {
                 "name": "Spine.TranslateXTimeline",
                 "excluded": true
             },
             {
                 "name": "Spine.TranslateYTimeline",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.SkeletonAnimation",
                 "excluded": true
             },
             {
@@ -7999,51 +7767,51 @@
             },
             {
                 "name": "SharpJson.Lexer.Token",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.ISlotTimeline",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.AttachmentLoader",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.AttachmentType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.BlendMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.IUpdatable",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.EventQueue.EventType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.Format",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.IBoneTimeline",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.IHasTextureRegion",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.MixBlend",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.MixDirection",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.PositionMode",
@@ -8071,19 +7839,19 @@
             },
             {
                 "name": "Spine.TextureFilter",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.TextureLoader",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.TextureWrap",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.TransformMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.Unity.ISpineComponent",
@@ -9643,7 +9411,7 @@
                     },
                     {
                         "name": "isNumber",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "isControl",
@@ -9959,7 +9727,7 @@
                     },
                     {
                         "name": "tryParseFloat",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "parseInt",
@@ -9979,7 +9747,7 @@
                     },
                     {
                         "name": "isInfinite",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "trunc",
@@ -9995,7 +9763,7 @@
                     },
                     {
                         "name": "check",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sxb",
@@ -10011,7 +9779,7 @@
                     },
                     {
                         "name": "clipu8",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "clip16",
@@ -10051,7 +9819,7 @@
                     },
                     {
                         "name": "parseWithProvider",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "tryParseWithProvider",
@@ -10059,19 +9827,19 @@
                     },
                     {
                         "name": "parseAsInMono_3_8",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "checkStyle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "jumpOverWhite",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "findSign",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "findCurrency",
@@ -10087,7 +9855,7 @@
                     },
                     {
                         "name": "validDigit",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getFormatException",
@@ -10101,7 +9869,7 @@
                 "instanceMethods": [
                     {
                         "name": "$is",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getDefaultValue",
@@ -10117,7 +9885,7 @@
                     },
                     {
                         "name": "tryParse4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "format",
@@ -13059,11 +12827,11 @@
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$Generic$ICollection$1$add",
@@ -13115,7 +12883,7 @@
                     },
                     {
                         "name": "unionWith",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "intersectWith",
@@ -17499,7 +17267,7 @@
                 "instanceMethods": [
                     {
                         "name": "text#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "bytes#get",
@@ -17627,7 +17395,7 @@
                     },
                     {
                         "name": "name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#set",
@@ -18759,7 +18527,7 @@
                     },
                     {
                         "name": "sharedMaterials#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localToWorldMatrix#get",
@@ -21511,7 +21279,7 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -21519,7 +21287,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "toString",
@@ -21559,7 +21327,7 @@
                 "instanceMethods": [
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -21617,11 +21385,11 @@
                     },
                     {
                         "name": "Resize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EnsureCapacity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CheckRange",
@@ -21657,7 +21425,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Contains",
@@ -21669,7 +21437,7 @@
                     },
                     {
                         "name": "CopyTo",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CopyTo$1",
@@ -21737,7 +21505,7 @@
                     },
                     {
                         "name": "GetEnumerator",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$Generic$IEnumerable$1$GetEnumerator",
@@ -21849,7 +21617,7 @@
                     },
                     {
                         "name": "ToArray",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TrimExcess",
@@ -21867,11 +21635,11 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Current#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$IEnumerator$Current#get",
@@ -21879,27 +21647,27 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Dispose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "VerifyState",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "moveNext",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$IEnumerator$reset",
@@ -21915,7 +21683,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -21933,11 +21701,11 @@
                     },
                     {
                         "name": "Obtain",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Free",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Clear",
@@ -21945,7 +21713,7 @@
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -21955,15 +21723,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -22165,7 +21933,7 @@
                 "instanceMethods": [
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetCurrent",
@@ -22173,7 +21941,7 @@
                     },
                     {
                         "name": "GetNext",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -22683,19 +22451,19 @@
                 "instanceMethods": [
                     {
                         "name": "packedWidth#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "packedWidth#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "packedHeight#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "packedHeight#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OriginalWidth#get",
@@ -22729,7 +22497,7 @@
                     },
                     {
                         "name": "Loop#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Loop#set",
@@ -22789,7 +22557,7 @@
                     },
                     {
                         "name": "AnimationTime#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TimeScale#get",
@@ -22909,27 +22677,27 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnStart",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnInterrupt",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEnd",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDispose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnComplete",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEvent",
@@ -22937,7 +22705,7 @@
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ResetRotationDirections",
@@ -24215,7 +23983,7 @@
                     },
                     {
                         "name": "name#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "vertices#get",
@@ -24331,7 +24099,7 @@
                     },
                     {
                         "name": "subMeshCount#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "blendShapeCount#get",
@@ -24511,7 +24279,7 @@
                     },
                     {
                         "name": "SetTriangles$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetTriangles",
@@ -26825,7 +26593,7 @@
                     },
                     {
                         "name": "ClipEnd",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClipTriangles",
@@ -26843,11 +26611,11 @@
                 "instanceMethods": [
                     {
                         "name": "Data#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Bone#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Skeleton#get",
@@ -26855,7 +26623,7 @@
                     },
                     {
                         "name": "R#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "R#set",
@@ -26863,7 +26631,7 @@
                     },
                     {
                         "name": "G#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "G#set",
@@ -26871,7 +26639,7 @@
                     },
                     {
                         "name": "B#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "B#set",
@@ -26879,7 +26647,7 @@
                     },
                     {
                         "name": "A#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "A#set",
@@ -26911,7 +26679,7 @@
                     },
                     {
                         "name": "HasSecondColor#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "HasSecondColor#set",
@@ -26919,11 +26687,11 @@
                     },
                     {
                         "name": "Attachment#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Attachment#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SequenceIndex#get",
@@ -26943,11 +26711,11 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -26955,7 +26723,7 @@
                     },
                     {
                         "name": "ClampColor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ClampSecondColor",
@@ -26963,7 +26731,7 @@
                     },
                     {
                         "name": "SetToSetupPose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "toString",
@@ -27007,7 +26775,7 @@
                 "instanceMethods": [
                     {
                         "name": "TextureLoadingMode#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TextureLoadingMode#set",
@@ -27065,7 +26833,7 @@
                     },
                     {
                         "name": "ApplyMaterials",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CloneAtlasRegionWithMaterial",
@@ -27091,7 +26859,7 @@
                     },
                     {
                         "name": "GenerateSkeletonRendererInstruction",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TryReplaceMaterials",
@@ -27135,7 +26903,7 @@
                     },
                     {
                         "name": "Begin",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddSubmesh",
@@ -27147,7 +26915,7 @@
                     },
                     {
                         "name": "BuildMeshWithArrays",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ScaleVertexData",
@@ -27155,7 +26923,7 @@
                     },
                     {
                         "name": "GetMeshBounds",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddAttachmentTintBlack",
@@ -27163,15 +26931,15 @@
                     },
                     {
                         "name": "FillVertexData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillLateVertexData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillTriangles",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EnsureVertexCapacity",
@@ -27231,7 +26999,7 @@
                     },
                     {
                         "name": "ReadSkeletonData$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsLoaded#get",
@@ -27251,23 +27019,23 @@
                     },
                     {
                         "name": "GetAnimationStateData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetSkeletonData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "InitializeWithData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillStateData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetAtlasArray",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27277,7 +27045,7 @@
                 "instanceMethods": [
                     {
                         "name": "GeometryNotEqual",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "init",
@@ -27285,7 +27053,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Dispose",
@@ -27297,7 +27065,7 @@
                     },
                     {
                         "name": "Set",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27357,7 +27125,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27761,7 +27529,7 @@
                     },
                     {
                         "name": "GetAtlas",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GenerateMesh",
@@ -35418,6 +35186,10 @@
                     {
                         "name": "Update",
                         "excluded": false
+                    },
+                    {
+                        "name": "SetupSprunki",
+                        "excluded": false
                     }
                 ]
             },
@@ -37115,6 +36887,3622 @@
                     },
                     {
                         "name": "ToConvert",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.TextReader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Synchronized",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Close",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Peek",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadToEndAsync",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadToEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadBlock",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadLine",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.StringReader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Close",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Peek",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadToEnd",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadLine",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.TextReader.NullTextReader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Read$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadLine",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.Path",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Combine",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetFileNameWithoutExtension",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetDirectoryName",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetExtension",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.MeshFilter",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "mesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "mesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateMeshInHandle",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "SharpJson.JsonDecoder",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "DecodeText",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Decode",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParseObject",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParseArray",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParseValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TriggerError",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvalLexer",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "SharpJson.Lexer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "NextToken",
+                        "excluded": false
+                    },
+                    {
+                        "name": "hasError#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParseString",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetNumberString",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParseFloatNumber",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParseDoubleNumber",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetLastIndexOfNumber",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SkipWhiteSpaces",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LookAhead",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Sheft",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "HasShadow#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Shadow#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ChangeModel",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Destroy$1",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Timeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Search",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Search$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PropertyIds#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Frames#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FrameEntries#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FrameCount#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Duration#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Animation",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Timelines#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Timelines#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Duration#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Duration#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetTimelines",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HasTimeline",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AnimationState",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyRotateTimeline",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TimeScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TimeScale#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Tracks#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnStart",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnInterrupt",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnd",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDispose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnComplete",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AssignEventSubscribersFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddEventSubscribersFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateMixingFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyEventTimelinesOnly",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyMixingFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyMixingFromEventTimelinesOnly",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyAttachmentTimeline",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "QueueEvents",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearTracks",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClearTrack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetCurrent",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAnimation$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetAnimation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddAnimation$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddAnimation",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetEmptyAnimation",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddEmptyAnimation",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetEmptyAnimations",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ExpandToIndex",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewTrackEntry",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearNext",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AnimationsChanged",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ComputeHold",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetCurrent",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClearListenerNotifications",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AnimationStateData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SkeletonData#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DefaultMix#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DefaultMix#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetMix$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMix",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMix",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AtlasPage",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clone",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.BoneData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Index#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Parent#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Length#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Length#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Rotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Rotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SkinRequired#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SkinRequired#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.ConstraintData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Order#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Order#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SkinRequired#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SkinRequired#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Event",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Time#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Int#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Int#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Float#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Float#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "String#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "String#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Volume#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Volume#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Balance#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Balance#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.EventData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.EventQueue",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Interrupt",
+                        "excluded": false
+                    },
+                    {
+                        "name": "End",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Complete",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Event",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Drain",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.EventQueue.EventQueueEntry",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.HashSetExtensions",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AddAll",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Json",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Deserialize",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.MathUtils",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Cos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SinDeg",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CosDeg",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Atan2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clamp",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RandomTriangle",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RandomTriangle$1",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skeleton",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SortReset",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateCacheList#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Slots#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DrawOrder#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "IkConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PathConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skin#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skin#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "R#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "G#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "B#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "A#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleX#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScaleX#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScaleY#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScaleY#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FlipX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RootBone#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateCache",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SortIkConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SortTransformConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SortPathConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SortPathConstraintAttachment$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SortPathConstraintAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SortBone",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWorldTransform",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWorldTransform$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetToSetupPose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetBonesToSetupPose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetSlotsToSetupPose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindBone",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindSlot",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetSkin$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetSkin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAttachment$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindIkConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindTransformConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindPathConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetBounds",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SkeletonLoader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Scale#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Scale#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SkeletonData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Name#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Slots#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Skins#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skins#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DefaultSkin#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DefaultSkin#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Events#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Events#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Animations#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Animations#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IkConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IkConstraints#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformConstraints#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PathConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PathConstraints#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Width#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Width#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Height#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Height#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Version#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Version#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Hash#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Hash#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ImagesPath#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ImagesPath#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AudioPath#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AudioPath#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Fps#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Fps#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindBone",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindSlot",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindSkin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindAnimation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindIkConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindTransformConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindPathConstraint",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SkeletonLoader.LinkedMesh",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attachments#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Constraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AddSkin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CopySkin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RemoveAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetAttachments",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttachAll",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skin.SkinEntry",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SlotIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attachment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SlotData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Index#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Name#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BoneData#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R2#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R2#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G2#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G2#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B2#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B2#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HasSecondColor#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HasSecondColor#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttachmentName#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttachmentName#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BlendMode#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "BlendMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.MeshRendererBuffers",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetUpdatedSharedMaterialsArray",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaterialsChangedInLastUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateSharedMaterials",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetNextMesh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.MeshRendererBuffers.SmartMesh",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AnyMaterialCreated#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SpineMesh",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewSkeletonMesh",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.CurveTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetLinear",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetStepped",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetCurveType",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Shrink",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetBezier",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetBezierValue",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AnimationStateData.AnimationPairComparer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "System$Collections$Generic$IEqualityComparer$1$Spine$AnimationStateData$AnimationPair$equals2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "System$Collections$Generic$IEqualityComparer$1$Spine$AnimationStateData$AnimationPair$getHashCode2",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AtlasAttachmentLoader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LoadSequence",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NewRegionAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewMeshAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewBoundingBoxAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NewPathAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NewPointAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NewClippingAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindRegion",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AttachmentTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SlotIndex#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AttachmentNames#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetAttachment",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Bone",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skeleton#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Parent#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Children#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Active#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "X#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "X#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Rotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Rotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShearY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AppliedRotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AppliedRotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AShearX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AShearX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AShearY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AShearY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "C#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "C#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "D#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "D#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldRotationX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldRotationY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldToLocalRotationX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldToLocalRotationY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateWorldTransform",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateWorldTransform$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetToSetupPose",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAppliedTransform",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldToLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LocalToWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldToLocalRotation",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LocalToWorldRotation",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RotateWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.VertexAttachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Id#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Vertices#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Vertices#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldVerticesLength#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "WorldVerticesLength#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TimelineAttachment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TimelineAttachment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ComputeWorldVertices$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ComputeWorldVertices",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.IkConstraint",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Apply$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Mix#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Mix#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Softness#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Softness#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BendDirection#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BendDirection#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Compress#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Compress#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Stretch#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Stretch#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Active#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.IkConstraintData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Mix#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Mix#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Softness#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Softness#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BendDirection#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "BendDirection#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Compress#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Compress#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Stretch#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Stretch#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Uniform#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Uniform#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.PathConstraint",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ArraysFill",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddBeforePosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddAfterPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddCurvePosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Position#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Position#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Spacing#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Spacing#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixRotate#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixRotate#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Active#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ComputeWorldPositions",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.PathConstraintData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PositionMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PositionMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SpacingMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SpacingMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RotateMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RotateMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetRotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetRotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Position#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Position#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Spacing#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Spacing#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RotateMix#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RotateMix#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.RegionAttachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "X#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "X#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Y#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Y#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Rotation#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Rotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleX#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ScaleY#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Width#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Width#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Height#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Height#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "R#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "G#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "B#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "A#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Region#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Region#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Offset#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UVs#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sequence#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sequence#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateRegion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ComputeWorldVertices",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Copy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SkeletonJson",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ReadSequence",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadTimeline",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadTimeline$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadCurve",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetBezier",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetFloatArray",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetIntArray",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetFloat",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetInt$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetInt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetBoolean",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetString",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ToColor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadSkeletonData",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadSkeletonData$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadVertices",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindSlotIndex",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadAnimation",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skin.SkinKeyComparer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "System$Collections$Generic$IEqualityComparer$1$Spine$Skin$SkinKey$equals2",
+                        "excluded": false
+                    },
+                    {
+                        "name": "System$Collections$Generic$IEqualityComparer$1$Spine$Skin$SkinKey$getHashCode2",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.TransformConstraint",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixRotate#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixRotate#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixShearY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixShearY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Active#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyAbsoluteWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyRelativeWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyAbsoluteLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyRelativeLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.TransformConstraintData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Target#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixRotate#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixRotate#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixShearY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixShearY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetRotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetRotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetScaleX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetScaleX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetScaleY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetScaleY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetShearY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OffsetShearY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Relative#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Relative#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Local#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Local#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.MaterialsTextureLoader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Load",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Unload",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Atlas",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ReadEntry",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Regions#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Pages#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetEnumerator",
+                        "excluded": true
+                    },
+                    {
+                        "name": "System$Collections$IEnumerable$GetEnumerator",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipV",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FindRegion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.ClippingAttachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "EndSlot#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EndSlot#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Copy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.CurveTimeline2",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FrameEntries#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrame",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.MeshAttachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Region#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Region#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "HullLength#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HullLength#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "RegionUVs#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RegionUVs#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UVs#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UVs#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Triangles#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Triangles#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "R#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "G#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "B#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "A#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Path#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Path#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sequence#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sequence#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ParentMesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ParentMesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateRegion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ComputeWorldVertices",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewLinkedMesh",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Copy",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.RGBATimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FrameEntries#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SlotIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrame",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonRenderer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewSpineGameObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddSpineComponent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CustomMaterialOverride#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CustomSlotMaterials#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skeleton#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SkeletonDataAsset#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addGenerateMeshOverride",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeGenerateMeshOverride",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMeshSettings",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClearState",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EnsureMeshGeneratorCapacity",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdateMesh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBecameVisible",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnBecameInvisible",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindAndApplySeparatorSlots$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindAndApplySeparatorSlots",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReapplySeparatorSlotNames",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AssignSpriteMaskMaterials",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InitSpriteMaskMaterialsInsideMask",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitSpriteMaskMaterialsOutsideMask",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitSpriteMaskMaterialsForMaskType",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HandleOnDemandLoading",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetMaterialSettingsToFixDrawOrder",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.ScaleTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "BoneIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.TranslateTimeline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "BoneIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Apply",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetCurveValue",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonAnimation",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AddToGameObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NewSkeletonAnimationGameObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationState#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateTiming#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateTiming#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UnscaledTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UnscaledTime#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationName#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationName#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "addOnAnimationRebuild",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeOnAnimationRebuild",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addBeforeApply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeBeforeApply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addUpdateLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeUpdateLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addUpdateWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeUpdateWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addUpdateComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeUpdateComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClearState",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FixedUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAnimationStatus",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyAnimation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AfterAnimationApplied",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBecameVisible",
                         "excluded": true
                     }
                 ]

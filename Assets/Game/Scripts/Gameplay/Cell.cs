@@ -8,8 +8,9 @@ using DG.Tweening;
 using UnityEditor;
 #endif
 
-public class Cell : MonoBehaviour {
-    
+public class Cell : MonoBehaviour
+{
+
     public static readonly IComparer<Cell> hintsComparer = new CellHintsComparer();
     public static readonly IComparer<Cell> amountComparer = new CellAmountComparer();
     public static readonly IComparer<Cell> slotComparer = new CellSlotComparer();
@@ -17,10 +18,11 @@ public class Cell : MonoBehaviour {
     public static readonly IComparer<Cell> xPositionComparer = new CellXPositionComparer();
 
     public static readonly Vector3 offset = new Vector3(0, 0, 0.5f);
-    
+
     [SerializeField] private Slot[] slots;
     [SerializeField] private CellExtension[] extensions;
     [SerializeField] public GameObject emptyObject;
+    public bool isEmpty = false;
 
     private bool canSelect = true;
     private float targetYPos;
@@ -52,29 +54,42 @@ public class Cell : MonoBehaviour {
         }
     }
 
-    public bool IsEmpty {
-        get {
-            foreach (Slot slot in slots) {
+    public bool IsEmpty
+    {
+        get
+        {
+            foreach (Slot slot in slots)
+            {
                 if (!slot.IsEmpty) return false;
             }
             return true;
         }
     }
 
-    public bool HasElement {
-        get {
-            foreach (Slot slot in slots) {
+    public bool HasElement
+    {
+        get
+        {
+            foreach (Slot slot in slots)
+            {
                 if (!slot.IsEmpty) return true;
             }
-            emptyObject.SetActive(true);
+            if (!isEmpty)
+            {
+                emptyObject.SetActive(true);
+            }
+
             return false;
         }
     }
 
-    public int Count {
-        get {
+    public int Count
+    {
+        get
+        {
             int result = 0;
-            foreach (Slot slot in slots) {
+            foreach (Slot slot in slots)
+            {
                 if (!slot.IsEmpty) result++;
             }
 
@@ -82,29 +97,38 @@ public class Cell : MonoBehaviour {
         }
     }
 
-    public bool IsFull {
-        get {
-            foreach (Slot slot in slots) {
+    public bool IsFull
+    {
+        get
+        {
+            foreach (Slot slot in slots)
+            {
                 if (slot.IsEmpty) return false;
-               
+
             }
 
             return true;
         }
     }
 
-    public bool IsCompleted {
-        get {
-            if (slots.Length == 3) {
+    public bool IsCompleted
+    {
+        get
+        {
+            if (slots.Length == 3)
+            {
                 if (!IsFull) return false;
 
                 ElementData data = slots[0].View.Data;
 
-                for (int i = 1; i < slots.Length; i++) {
+                for (int i = 1; i < slots.Length; i++)
+                {
                     if (slots[i].View.Data != data) return false;
                 }
                 return true;
-            } else {
+            }
+            else
+            {
                 return false;
             }
         }
@@ -137,16 +161,19 @@ public class Cell : MonoBehaviour {
     public int[] Settings => settings;
 
     public Slot[] Slots => slots;
-   
 
-    public virtual void Initialize() {
-        foreach (var item in slots) {
+
+    public virtual void Initialize()
+    {
+        foreach (var item in slots)
+        {
             item.Initialize(this);
         }
 
         layerDatas.Clear();
 
-        foreach (var item in extensions) {
+        foreach (var item in extensions)
+        {
             item.Initialize(this);
         }
 
@@ -160,8 +187,10 @@ public class Cell : MonoBehaviour {
     }
 
     #region ELEMENT MANIPULATE
-    public Slot GetEmptySlot() {
-        foreach (var item in slots) {
+    public Slot GetEmptySlot()
+    {
+        foreach (var item in slots)
+        {
             if (item.IsEmpty) return item;
         }
 
@@ -184,7 +213,7 @@ public class Cell : MonoBehaviour {
 
         return null;
     }
-   
+
     public void TakeElement(Slot slot, ElementItem elementItem, ElementData data, bool resetPosition = true)
     {
         for (int i = 0; i < slots.Length; i++)
@@ -207,75 +236,99 @@ public class Cell : MonoBehaviour {
         }
     }
 
-    public void PushNextElements() {
-        if (LayerCount >= 1) {
+    public void PushNextElements()
+    {
+        if (LayerCount >= 1)
+        {
             RemoveLayerOnTop();
         }
 
-        for (int i = 0; i < slots.Length; i++) {
+        for (int i = 0; i < slots.Length; i++)
+        {
             slots[i].PushPendingElement();
         }
-        if (LayerCount >= 1) {
+        if (LayerCount >= 1)
+        {
 
 
-            if (LayerCount >= 2) {
+            if (LayerCount >= 2)
+            {
                 int[] pendingLayerData = GetLayer(1);
-                for (int i = 0; i < slots.Length; i++) {
+                for (int i = 0; i < slots.Length; i++)
+                {
                     slots[i].ChangePendingElement(pendingLayerData[i]);
                 }
             }
         }
     }
 
-    public void FillElements() {
-        if (LayerCount >= 2) {
+    public void FillElements()
+    {
+        if (LayerCount >= 2)
+        {
             int[] currentLayerData = GetLayerOnTop();
             int[] pendingLayerData = GetLayer(1);
 
-            for (int i = 0; i < slots.Length; i++) {
+            for (int i = 0; i < slots.Length; i++)
+            {
                 slots[i].ChangeElement(currentLayerData[i]);
                 slots[i].ChangePendingElement(pendingLayerData[i]);
             }
-        } else if (LayerCount >= 1) {
-            for (int i = 0; i < slots.Length; i++) {
+        }
+        else if (LayerCount >= 1)
+        {
+            for (int i = 0; i < slots.Length; i++)
+            {
                 int[] currentLayerData = GetLayerOnTop();
                 slots[i].ChangeElement(currentLayerData[i]);
                 slots[i].DestroyPendingElement();
             }
-        } else {
-            for (int i = 0; i < slots.Length; i++) {
+        }
+        else
+        {
+            for (int i = 0; i < slots.Length; i++)
+            {
                 slots[i].DestroyElement();
                 slots[i].DestroyPendingElement();
             }
         }
     }
 
-    public void DestroyElements() {
-        for (int i = 0; i < slots.Length; i++) {
+    public void DestroyElements()
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
             slots[i].DestroyElement();
         }
     }
 
-    public void DestroyPendingElements() {
-        for (int i = 0; i < slots.Length; i++) {
+    public void DestroyPendingElements()
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
             slots[i].DestroyPendingElement();
         }
     }
 
-    public void DestroyAllElements() {
-        for (int i = 0; i < slots.Length; i++) {
+    public void DestroyAllElements()
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
             slots[i].DestroyElement();
             slots[i].DestroyPendingElement();
         }
     }
 
-    public void CompletedElements(int combo) {
-        for (int i = 0; i < slots.Length; i++) {
+    public void CompletedElements(int combo)
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
             slots[i].CompletedElement(combo);
         }
     }
 
-    public void PlayCompleteAnimation(Action onCompleted = null) {
+    public void PlayCompleteAnimation(Action onCompleted = null)
+    {
         canSelect = false;
         slots[0].PlayCompleteAnimation(() =>
         {
@@ -283,7 +336,8 @@ public class Cell : MonoBehaviour {
             onCompleted?.Invoke();
         });
 
-        for (int i = 1; i < slots.Length; i++) {
+        for (int i = 1; i < slots.Length; i++)
+        {
             slots[i].PlayCompleteAnimation();
         }
     }
@@ -291,16 +345,20 @@ public class Cell : MonoBehaviour {
     Sequence moveSequence;
     Tween moveDown;
     public static readonly float speed = 5;
-   
 
-    public void Destroy() {
-        for (int i = 0; i < slots.Length; i++) {
-            if (slots[i] != null) {
+
+    public void Destroy()
+    {
+        for (int i = 0; i < slots.Length; i++)
+        {
+            if (slots[i] != null)
+            {
                 slots[i].Destroy();
             }
         }
 
-        foreach (var item in extensions) {
+        foreach (var item in extensions)
+        {
             item.Destroy();
         }
 
@@ -309,26 +367,32 @@ public class Cell : MonoBehaviour {
     #endregion
 
     #region LAYER
-    public virtual void AddLayer(int[] layerData) {
+    public virtual void AddLayer(int[] layerData)
+    {
         layerDatas.Add(layerData);
 
         UpdateExtension();
     }
 
-    public int[] GetLayerOnTop() {
+    public int[] GetLayerOnTop()
+    {
         int[] result = layerDatas[0];
         return result;
     }
 
-    public int[] GetLayer(int index) {
+    public int[] GetLayer(int index)
+    {
         int[] result = layerDatas[index];
         return result;
     }
 
-    public int GetElementCountInLayer(int index) {
+    public int GetElementCountInLayer(int index)
+    {
         int result = 0;
-        foreach (var item in layerDatas[index]) {
-            if (item != 0) {
+        foreach (var item in layerDatas[index])
+        {
+            if (item != 0)
+            {
                 result++;
             }
         }
@@ -336,56 +400,67 @@ public class Cell : MonoBehaviour {
         return result;
     }
 
-    public virtual void RemoveLayerOnTop() {
+    public virtual void RemoveLayerOnTop()
+    {
         layerDatas.RemoveAt(0);
 
         UpdateExtension();
     }
 
-    public virtual void ClearAllLayer() {
+    public virtual void ClearAllLayer()
+    {
         layerDatas.Clear();
 
         UpdateExtension();
     }
     #endregion
 
-    public virtual void SetupSettings(int[] settings) {
+    public virtual void SetupSettings(int[] settings)
+    {
         this.settings = settings;
 
         UpdateExtension();
     }
 
-    public virtual void UpdateExtension() {
-        foreach (var item in extensions) {
+    public virtual void UpdateExtension()
+    {
+        foreach (var item in extensions)
+        {
             item.OnUpdate();
         }
     }
 
-    private void OnDrawGizmos() {
+    private void OnDrawGizmos()
+    {
         Gizmos.color = Color.green;
         Gizmos.DrawCube(transform.position, new Vector3(0.25f, 0.25f, 0.25f));
 
         Gizmos.color = Color.red;
-        foreach (var item in slots) {
+        foreach (var item in slots)
+        {
             Gizmos.DrawCube(item.transform.position, new Vector3(0.25f, 0.25f, 0.25f));
         }
     }
 
 #if UNITY_EDITOR
     [CustomEditor(typeof(Cell))]
-    private class CellEditor : Editor {
+    private class CellEditor : Editor
+    {
         private Cell cell;
 
-        private void OnEnable() {
+        private void OnEnable()
+        {
             cell = (Cell)target;
         }
 
-        public override void OnInspectorGUI() {
+        public override void OnInspectorGUI()
+        {
             base.OnInspectorGUI();
 
             int total = 0;
 
-            foreach (var item in cell.Settings) {
+            foreach (var item in cell.Settings)
+            {
                 total += item;
             }
 
@@ -397,52 +472,82 @@ public class Cell : MonoBehaviour {
 #endif
 
     #region COMPARER
-    private class CellHintsComparer : IComparer<Cell> {
-        public int Compare(Cell x, Cell y) {
+    private class CellHintsComparer : IComparer<Cell>
+    {
+        public int Compare(Cell x, Cell y)
+        {
             bool xFull = x.IsFull;
             bool yFull = y.IsFull;
 
-            if (xFull && yFull) {
+            if (xFull && yFull)
+            {
                 return 0;
-            } else if (xFull) {
+            }
+            else if (xFull)
+            {
                 return 1;
-            } else if (yFull) {
+            }
+            else if (yFull)
+            {
                 return -1;
-            } else {
+            }
+            else
+            {
                 bool xEmpty = x.IsEmpty;
                 bool yEmpty = y.IsEmpty;
 
-                if (xEmpty && yEmpty) {
+                if (xEmpty && yEmpty)
+                {
                     return 0;
-                } else if (xEmpty) {
+                }
+                else if (xEmpty)
+                {
                     return 1;
-                } else if (yEmpty) {
+                }
+                else if (yEmpty)
+                {
                     return -1;
-                } else {
+                }
+                else
+                {
                     bool xHasDuplicate = HasDuplicate(x);
                     bool yHasDuplicate = HasDuplicate(y);
 
-                    if (xHasDuplicate && yHasDuplicate) {
+                    if (xHasDuplicate && yHasDuplicate)
+                    {
                         return 0;
-                    } else if (xHasDuplicate) {
+                    }
+                    else if (xHasDuplicate)
+                    {
                         return -1;
-                    } else if (yHasDuplicate) {
+                    }
+                    else if (yHasDuplicate)
+                    {
                         return 1;
-                    } else {
+                    }
+                    else
+                    {
                         int xLayerCount = x.LayerCount;
                         int yLayerCount = y.LayerCount;
 
-                        if (xLayerCount >= 2 && yLayerCount >= 2) {
+                        if (xLayerCount >= 2 && yLayerCount >= 2)
+                        {
                             int xCount = x.Count;
                             int yCount = y.Count;
 
                             return xCount.CompareTo(yCount);
 
-                        } else if (xLayerCount >= 2) {
+                        }
+                        else if (xLayerCount >= 2)
+                        {
                             return 1;
-                        } else if (yLayerCount >= 2) {
+                        }
+                        else if (yLayerCount >= 2)
+                        {
                             return -1;
-                        } else {
+                        }
+                        else
+                        {
                             int xCount = x.Count;
                             int yCount = y.Count;
 
@@ -453,15 +558,22 @@ public class Cell : MonoBehaviour {
             }
         }
 
-        private bool HasDuplicate(Cell cell) {
-            if (cell.LayerCount > 0) {
+        private bool HasDuplicate(Cell cell)
+        {
+            if (cell.LayerCount > 0)
+            {
                 int id = 0;
                 var layerData = cell.layerDatas[0];
-                for (int i = 0; i < layerData.Length; i++) {
-                    if (layerData[i] != 0) {
-                        if (id == 0) {
+                for (int i = 0; i < layerData.Length; i++)
+                {
+                    if (layerData[i] != 0)
+                    {
+                        if (id == 0)
+                        {
                             id = layerData[i];
-                        } else if (id == layerData[i]) {
+                        }
+                        else if (id == layerData[i])
+                        {
                             return true;
                         }
                     }
@@ -471,21 +583,30 @@ public class Cell : MonoBehaviour {
         }
     }
 
-    private class CellAmountComparer : IComparer<Cell> {
-        public int Compare(Cell x, Cell y) {
+    private class CellAmountComparer : IComparer<Cell>
+    {
+        public int Compare(Cell x, Cell y)
+        {
             int xLayerCount = x.LayerCount;
             int yLayerCount = y.LayerCount;
 
-            if (xLayerCount >= 2 && yLayerCount >= 2) {
+            if (xLayerCount >= 2 && yLayerCount >= 2)
+            {
                 int xCount = x.Count;
                 int yCount = y.Count;
 
                 return yCount.CompareTo(xCount);
-            } else if (xLayerCount >= 2) {
+            }
+            else if (xLayerCount >= 2)
+            {
                 return 1;
-            } else if (yLayerCount >= 2) {
+            }
+            else if (yLayerCount >= 2)
+            {
                 return -1;
-            } else {
+            }
+            else
+            {
                 int xCount = x.Count;
                 int yCount = y.Count;
 
@@ -494,8 +615,10 @@ public class Cell : MonoBehaviour {
         }
     }
 
-    private class CellSlotComparer : IComparer<Cell> {
-        public int Compare(Cell x, Cell y) {
+    private class CellSlotComparer : IComparer<Cell>
+    {
+        public int Compare(Cell x, Cell y)
+        {
             int xSlotCount = x.Slots.Length;
             int ySlotCount = y.Slots.Length;
 
@@ -514,8 +637,10 @@ public class Cell : MonoBehaviour {
         }
     }
 
-    private class CellYPositionComparer : IComparer<Cell> {
-        public int Compare(Cell x, Cell y) {
+    private class CellYPositionComparer : IComparer<Cell>
+    {
+        public int Compare(Cell x, Cell y)
+        {
             int xPosition = (int)x.transform.position.y;
             int yPosition = (int)y.transform.position.y;
 
@@ -525,12 +650,14 @@ public class Cell : MonoBehaviour {
     #endregion
 }
 
-public abstract class CellExtension : MonoBehaviour {
+public abstract class CellExtension : MonoBehaviour
+{
     private Cell cell;
 
     public Cell Cell => cell;
 
-    public virtual void Initialize(Cell cell) {
+    public virtual void Initialize(Cell cell)
+    {
         this.cell = cell;
     }
 
