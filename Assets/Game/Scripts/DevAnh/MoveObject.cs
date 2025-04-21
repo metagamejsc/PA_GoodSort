@@ -19,7 +19,7 @@ public class MoveObject : MonoBehaviour
     }
     void Update()
     {
-        if (!LunaManager.ins.canMove) return;
+        //if (!LunaManager.ins.canMove) return;
 
         //CheckAndGenerateElement();
 

@@ -2,7 +2,7 @@
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "GMIS_V03_ThamNT_AnhPD",
+    "creativeName": "GMIS_V09_NgocNDL_AnhPD",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -9489,7 +9489,7 @@
                     },
                     {
                         "name": "parseInt",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "tryParseInt",
@@ -19207,7 +19207,7 @@
                     },
                     {
                         "name": "material#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -19701,11 +19701,11 @@
                     },
                     {
                         "name": "texture#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "uvRect#get",
@@ -19725,7 +19725,7 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -19733,11 +19733,11 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDidApplyAnimationProperties",
@@ -19745,7 +19745,7 @@
                     },
                     {
                         "name": "ConfigureForEntity",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -34503,6 +34503,10 @@
                     },
                     {
                         "name": "PlusScore",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetLogoGame",
                         "excluded": false
                     }
                 ]

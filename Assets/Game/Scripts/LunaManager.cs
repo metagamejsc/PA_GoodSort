@@ -14,14 +14,22 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
     [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
+    public RawImage imgRawLogoGame;
+
+    void SetLogoGame()
+    {
+        imgRawLogoGame.texture = logoGame;
+    }
     public float currentTime = 30;
     public TextMeshProUGUI txtTime;
     public SpriteRenderer backGround;
-    public bool canMove = false;
+    //public bool canMove = false;
     private void Awake()
     {
         ins = this;
         backGround.color = BgColor;
+        SetLogoGame();
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
@@ -44,7 +52,7 @@ public class LunaManager : MonoBehaviour
 
     private void Update()
     {
-        if (!canMove) return;
+        //if (!canMove) return;
         if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
@@ -93,7 +101,7 @@ public class LunaManager : MonoBehaviour
             return;
         }
         isCreativeEnd = true;
-        canMove = false;
+        //canMove = false;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.lose.audios[0]);
         EndCard.SetActive(true);
         Debug.Log("Show end card");

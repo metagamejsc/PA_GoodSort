@@ -86,12 +86,13 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     private void Awake()
     {
-        /*foreach (Cell cell in cells) {
-            cell.Initialize();
-        }
-        generator.Generate(cells);
+        // foreach (Cell cell in cells)
+        // {
+        //     cell.Initialize();
+        // }
+        // generator.Generate(cells);
 
-        CameraController.Instance.UpdateCamera(generator.Bounds);*/
+        // CameraController.Instance.UpdateCamera(generator.Bounds);
     }
 
     private void Start()
@@ -605,7 +606,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         isResolving = true;
         Debug.Log("ResloveElements");
         //canmove
-        LunaManager.ins.canMove = true;
+        //LunaManager.ins.canMove = true;
         //PlusScore
         LunaManager.ins.PlusScore();
 
@@ -664,22 +665,23 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     protected bool IsAllCellEmpty()
     {
-        // int countSoldOut = 0;
-        // foreach (var item in cells)
-        // {
-        //     if (!item.HasElement)
-        //     {
-        //         countSoldOut++;
-        //         Debug.Log("countSoldOut: "+countSoldOut);
-        //         if (countSoldOut>=LunaManager.ins.numberSoldOut)
-        //         {
-        //             LunaManager.ins.ShowEndCard();
-        //         }
-        //     }
-        // }
-        // foreach (var item in cells) {
-        //     if (item.HasElement) return false;
-        // }
+        int countSoldOut = 0;
+        foreach (var item in cells)
+        {
+            if (!item.HasElement)
+            {
+                countSoldOut++;
+                Debug.Log("countSoldOut: " + countSoldOut);
+                if (countSoldOut >= LunaManager.ins.numberSoldOut)
+                {
+                    LunaManager.ins.ShowEndCard();
+                }
+            }
+        }
+        foreach (var item in cells)
+        {
+            if (item.HasElement) return false;
+        }
         return true;
     }
 
