@@ -1146,18 +1146,58 @@ public static class LevelHelper
         for (int a = 0; a < cells.Count; a++)
         {
             int idSpawn = 0;
-            if (int.Parse(LunaManager.ins.elementGroup) == 1)
+
+            // if (int.Parse(LunaManager.ins.elementGroup) == 1)
+            // {
+            //     idSpawn = 108;
+            // }
+            // else if (int.Parse(LunaManager.ins.elementGroup) == 4)
+            // {
+            //     idSpawn = 407;
+            // }
+            // else if (int.Parse(LunaManager.ins.elementGroup) == 9)
+            // {
+            //     idSpawn = 901;
+            // }
+            // else
+            // {
+            //     idSpawn = 416;
+            // }
+
+
+            string[] groups = LunaManager.ins.elementGroup.Split(',');
+            if (groups.Length > 0)
             {
-                idSpawn = 108;
-            }
-            else if (int.Parse(LunaManager.ins.elementGroup) == 4)
-            {
-                idSpawn = 407;
+                // Parse first group number
+                if (int.TryParse(groups[0].Trim(), out int firstGroup))
+                {
+                    switch (firstGroup)
+                    {
+                        case 1:
+                            idSpawn = 108;
+                            break;
+                        case 4:
+                            idSpawn = 407;
+                            break;
+                        case 9:
+                            idSpawn = 901;
+                            break;
+                        default:
+                            idSpawn = 416;
+                            break;
+                    }
+                }
+                else
+                {
+                    idSpawn = 416; // Default if parsing fails
+                }
             }
             else
             {
-                idSpawn = 901;
+                idSpawn = 416; // Default if no groups
             }
+
+
             if (a == 0)
             {
                 int[] firstCellLayerData = new int[cells[a].Slots.Length];
@@ -1175,22 +1215,25 @@ public static class LevelHelper
                 }
                 cells[a].AddLayer(layerData);
             }
-            // foreach (var cell in cells)
-            // {
-            //     if (cell.Slots.Length >= 20)
-            //     {
-            //         int[] layerData = new int[cell.Slots.Length];
-
-            //         // Set fixed elements in positions 15-20
-            //         for (int i = 15; i <= 20; i++)
-            //         {
-            //             layerData[i] = 901; // Fixed element ID
-            //         }
-
-            //         cell.AddLayer(layerData);
-            //     }
-            // }
         }
+        //---------------------------------------------
+
+        // foreach (var cell in cells)
+        // {
+        //     if (cell.Slots.Length >= 20)
+        //     {
+        //         int[] layerData = new int[cell.Slots.Length];
+
+        //         // Set fixed elements in positions 15-20
+        //         for (int i = 15; i <= 20; i++)
+        //         {
+        //             layerData[i] = 901; // Fixed element ID
+        //         }
+
+        //         cell.AddLayer(layerData);
+        //     }
+        // }
+
         // maxLayer = 0;s
         //--------------
         for (int i = 0; i < maxLayer; i++)
