@@ -31,40 +31,44 @@ public class DragDropTutorial : Tutorial
 
     public override void StartTutorial(float delay)
     {
-        // delayTween?.Kill();
-        // delayTween = null;
-
-        // delayTween = DOVirtual.DelayedCall(delay, () =>
-        // {
-
-        //     Slot sourceSlot = sourceSlot = classicLevelController.Cells[15].Slots[1];
-        //     if (classicLevelController == null) return;
-
-        //     if (LevelHelper.FindHints(classicLevelController.Cells, out sourceSlot, out Slot to))
-        //     {
-        //         pointer.Show(classicLevelController, sourceSlot.transform.position + new Vector3(0, 0.5f, 0), to.transform.position + new Vector3(0, 0.5f, 0), 1);
-        //     }
-
-        //     delayTween = null;
-        // });
         delayTween?.Kill();
         delayTween = null;
 
         delayTween = DOVirtual.DelayedCall(delay, () =>
         {
+
+
             if (classicLevelController == null) return;
 
-            // Use predefined positions instead of finding slots
-            pointer.Show(
-                classicLevelController,
-                startTransform.position + new Vector3(0, 0.5f, 0),
-                endTransform.position + new Vector3(0, 0.5f, 0),
-                1
-            );
+            if (LevelHelper.FindHints(classicLevelController.Cells, out Slot from, out Slot to))
+            {
+                pointer.Show(classicLevelController, from.transform.position + new Vector3(0, 0.5f, 0), to.transform.position + new Vector3(0, 0.5f, 0), 1);
+            }
 
             delayTween = null;
         });
+
+        //fix2
+        // delayTween?.Kill();
+        // delayTween = null;
+
+        // delayTween = DOVirtual.DelayedCall(delay, () =>
+        // {
+        //     if (classicLevelController == null) return;
+
+        //     // Use predefined positions instead of finding slots
+        //     pointer.Show(
+        //         classicLevelController,
+        //         startTransform.position + new Vector3(0, 0.5f, 0),
+        //         endTransform.position + new Vector3(0, 0.5f, 0),
+        //         1
+        //     );
+
+        //     delayTween = null;
+        // });
     }
+
+
     //----------------------------------------------
     // public override void StartTutorial(float delay)
     // {

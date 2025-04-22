@@ -1135,87 +1135,70 @@ public static class LevelHelper
         {
             item.ClearAllLayer();
 
-            // if (item.Settings.Length > maxLayer)
-            // {
-            //     maxLayer = item.Settings.Length;
-            // }
+            if (item.Settings.Length > maxLayer)
+            {
+                maxLayer = item.Settings.Length;
+            }
         }
 
 
         //--------------------
-        for (int a = 0; a < cells.Count; a++)
-        {
-            int idSpawn = 0;
-
-            // if (int.Parse(LunaManager.ins.elementGroup) == 1)
-            // {
-            //     idSpawn = 108;
-            // }
-            // else if (int.Parse(LunaManager.ins.elementGroup) == 4)
-            // {
-            //     idSpawn = 407;
-            // }
-            // else if (int.Parse(LunaManager.ins.elementGroup) == 9)
-            // {
-            //     idSpawn = 901;
-            // }
-            // else
-            // {
-            //     idSpawn = 416;
-            // }
+        // for (int a = 0; a < cells.Count; a++)
+        // {
+        //     int idSpawn = 0;
 
 
-            string[] groups = LunaManager.ins.elementGroup.Split(',');
-            if (groups.Length > 0)
-            {
-                // Parse first group number
-                if (int.TryParse(groups[0].Trim(), out int firstGroup))
-                {
-                    switch (firstGroup)
-                    {
-                        case 1:
-                            idSpawn = 108;
-                            break;
-                        case 4:
-                            idSpawn = 407;
-                            break;
-                        case 9:
-                            idSpawn = 901;
-                            break;
-                        default:
-                            idSpawn = 416;
-                            break;
-                    }
-                }
-                else
-                {
-                    idSpawn = 416; // Default if parsing fails
-                }
-            }
-            else
-            {
-                idSpawn = 416; // Default if no groups
-            }
+        //     string[] groups = LunaManager.ins.elementGroup.Split(',');
+        //     if (groups.Length > 0)
+        //     {
+        //         // Parse first group number
+        //         if (int.TryParse(groups[0].Trim(), out int firstGroup))
+        //         {
+        //             switch (firstGroup)
+        //             {
+        //                 case 1:
+        //                     idSpawn = 108;
+        //                     break;
+        //                 case 4:
+        //                     idSpawn = 407;
+        //                     break;
+        //                 case 9:
+        //                     idSpawn = 901;
+        //                     break;
+        //                 default:
+        //                     idSpawn = 416;
+        //                     break;
+        //             }
+        //         }
+        //         else
+        //         {
+        //             idSpawn = 416; // Default if parsing fails
+        //         }
+        //     }
+        //     else
+        //     {
+        //         idSpawn = 416; // Default if no groups
+        //     }
 
 
-            if (a == 0)
-            {
-                int[] firstCellLayerData = new int[cells[a].Slots.Length];
-                firstCellLayerData[0] = idSpawn; // First slot
-                firstCellLayerData[1] = 0;   // Middle slot empty
-                firstCellLayerData[2] = idSpawn; // Last slot same as first
-                cells[a].AddLayer(firstCellLayerData);
-            }
-            if (a == 15)
-            {
-                int[] layerData = new int[cells[a].Slots.Length];
-                for (int b = 0; b < layerData.Length; b++)
-                {
-                    layerData[b] = idSpawn;
-                }
-                cells[a].AddLayer(layerData);
-            }
-        }
+        //     if (a == 0)
+        //     {
+        //         int[] firstCellLayerData = new int[cells[a].Slots.Length];
+        //         firstCellLayerData[0] = idSpawn; // First slot
+        //         firstCellLayerData[1] = 0;   // Middle slot empty
+        //         firstCellLayerData[2] = idSpawn; // Last slot same as first
+        //         cells[a].AddLayer(firstCellLayerData);
+        //     }
+        //     if (a == 15)
+        //     {
+        //         int[] layerData = new int[cells[a].Slots.Length];
+        //         for (int b = 0; b < layerData.Length; b++)
+        //         {
+        //             layerData[b] = idSpawn;
+        //         }
+        //         cells[a].AddLayer(layerData);
+        //     }
+        // }
         //---------------------------------------------
 
         // foreach (var cell in cells)

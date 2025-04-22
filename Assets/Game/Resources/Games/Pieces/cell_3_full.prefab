@@ -505,6 +505,10 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 8496551738623894247, guid: 60347583d544a474d9336395d6a2f0e5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 1550655273731664451, guid: 60347583d544a474d9336395d6a2f0e5, type: 3}
     m_RemovedGameObjects: []
@@ -817,6 +821,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: slot 0
       objectReference: {fileID: 0}
+    - target: {fileID: 738622010738011534, guid: 73220ececfe3b164e9d1b73ed027c4df, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1290215691717153229, guid: 73220ececfe3b164e9d1b73ed027c4df, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.925
@@ -889,6 +897,10 @@ PrefabInstance:
     - target: {fileID: 2176392089502357439, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       propertyPath: m_Name
       value: box_3x2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176392089502357439, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 4328175573542902684, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       propertyPath: m_LocalPosition.z
