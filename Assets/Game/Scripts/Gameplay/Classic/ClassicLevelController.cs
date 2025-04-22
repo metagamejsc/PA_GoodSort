@@ -190,7 +190,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     public override void WinLevel(bool isWinBySkip = false)
     {
         base.WinLevel();
-        //LunaManager.ins.ShowWinCard();
+        LunaManager.ins.ShowWinCard();
     }
 
     protected override void OnWinLevel(bool isWinBySkip = false)
