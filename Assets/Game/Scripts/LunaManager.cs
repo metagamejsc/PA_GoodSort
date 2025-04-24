@@ -11,7 +11,10 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
-    [LunaPlaygroundField("Background Color")] public Color BgColor;
+    [LunaPlaygroundField("ColorBG")] public Color colorBG;
+    [LunaPlaygroundAsset("BG")] public Texture2D texture2D;
+    public RawImage rawImageBG;
+
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
     [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
     [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
@@ -28,7 +31,8 @@ public class LunaManager : MonoBehaviour
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        rawImageBG.texture = texture2D;
+        rawImageBG.color = colorBG;
         SetLogoGame();
     }
     public Button[] lstBtnInstall;
