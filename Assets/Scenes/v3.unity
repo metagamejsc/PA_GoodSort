@@ -1901,7 +1901,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 0}
+  m_Texture: {fileID: 2800000, guid: 21b271bac453cc042a4675463b6ce8a4, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -3796,7 +3796,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1664103085}
-  m_Enabled: 0
+  m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: dc42784cf147c0c48a680349fa168899, type: 3}
   m_Name: 
@@ -3850,7 +3850,7 @@ Canvas:
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
   m_SortingLayerID: 0
-  m_SortingOrder: -2
+  m_SortingOrder: -5
   m_TargetDisplay: 0
 --- !u!1 &1672294699
 GameObject:
@@ -4600,7 +4600,7 @@ MonoBehaviour:
   elementGroup: 1,9
   elementSets: 48
   colorBG: {r: 1, g: 1, b: 1, a: 1}
-  texture2D: {fileID: 2800000, guid: 3fdd1a701897bfc47b27a5ecb33c9f23, type: 3}
+  texture2D: {fileID: 2800000, guid: 21b271bac453cc042a4675463b6ce8a4, type: 3}
   rawImageBG: {fileID: 907349942}
   timeEndCreative: 60
   numberSoldOut: 15
