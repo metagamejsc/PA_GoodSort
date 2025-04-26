@@ -6,7 +6,8 @@ using System.Linq;
 using HAVIGAME;
 using UnityEngine;
 
-public class ClassicLevelController : LevelController, IPlayerInputListener {
+public class ClassicLevelController : LevelController, IPlayerInputListener
+{
     [SerializeField] protected LevelGenerator generator;
     [SerializeField] protected Raycaster raycaster;
 
@@ -24,7 +25,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     protected bool isWon = false;
     protected Dictionary<int, int> dictBooster;
     public PlayerInputHandler playerInputHandler;
-    public int countMoveCurrent=0;
+    public int countMoveCurrent = 0;
 
     public LevelInfomation Infomation => infomation;
 
@@ -41,7 +42,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         set
         {
             totalMove = value;
-           
+
         }
     }
 
@@ -53,16 +54,18 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         }
     }
     #region OVERRIDE
-    public override void Initilaze(LoadLevelOption option, LevelController parent) {
+    public override void Initilaze(LoadLevelOption option, LevelController parent)
+    {
         base.Initilaze(option, parent);
 
         this.isResolving = false;
-        
+
         dictBooster = new Dictionary<int, int>();
 
         //cells = generator.CellTilemap.GetComponentsInChildren<Cell>().ToList();
 
-        foreach (Cell cell in cells) {
+        foreach (Cell cell in cells)
+        {
             cell.Initialize();
         }
         generator.Generate(cells);
@@ -71,12 +74,13 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         OnStartLevel();
     }
-[ContextMenu("UpdateCamera")]
+    [ContextMenu("UpdateCamera")]
     public void UpdateCamera()
     {
         CameraController.Instance.UpdateCamera(generator.Bounds);
     }
-    public override void StartLevel() {
+    public override void StartLevel()
+    {
         base.StartLevel();
     }
 
@@ -92,35 +96,35 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
     private void Start()
     {
-        LoadLevelOption levelOption = LoadLevelOption.Create(1,null,null);
-        Initilaze(levelOption,null);
+        LoadLevelOption levelOption = LoadLevelOption.Create(1, null, null);
+        Initilaze(levelOption, null);
     }
-[ContextMenu("OnStartLevel")]
+    [ContextMenu("OnStartLevel")]
     protected override void OnStartLevel()
     {
         base.OnStartLevel();
         startedTime = Time.time;
         TotalMove = 0;
-        
+
         //infomation.OnStarted();
-      
+
         //bagColllector = new BagColllector(gamePanel.ElementSpecialView);
-       
+
 
         SetInputSource(playerInputHandler);
 
         FillElements();
-        
+
 
         int seconds = generator.Duration;
-    
+
         StartCountdown(seconds);
         PauseCountdown(false);
 
 
     }
 
- 
+
 
     public void SetInputSource(PlayerInputHandler playerInputHandler)
     {
@@ -128,21 +132,26 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         playerInputHandler.active = true;
     }
 
-    private void StatUsingBoosterStart() {
+    private void StatUsingBoosterStart()
+    {
         List<int> boosters = Option.StartupBoosters;
-        if (boosters.Count > 0) {
+        if (boosters.Count > 0)
+        {
             List<Booster> startupBoosters = new List<Booster>(boosters.Count);
 
-           
+
             startupBoosters.Sort(Booster.comparer);
             StartCoroutine(IEUseStartupBoosters(startupBoosters, HandleLevelStart));
-        } else {
+        }
+        else
+        {
             HandleLevelStart();
         }
     }
 
-    private void HandleLevelStart() {
-        
+    private void HandleLevelStart()
+    {
+
         /*switch (GameData.Classic.LevelUnlocked) {
             case 1:
                 CheckShowTutorial(0.25f);
@@ -177,7 +186,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
     }
 
-    public override void WinLevel(bool isWinBySkip = false) {
+    public override void WinLevel(bool isWinBySkip = false)
+    {
         base.WinLevel();
         LunaManager.ins.ShowWinCard();
     }
@@ -185,10 +195,11 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     protected override void OnWinLevel(bool isWinBySkip = false)
     {
         base.OnWinLevel(isWinBySkip);
-      
+
     }
 
-    public override void LoseLevel() {
+    public override void LoseLevel()
+    {
         base.LoseLevel();
         LunaManager.ins.ShowEndCard();
     }
@@ -196,24 +207,26 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     protected override void OnLoseLevel()
     {
         base.OnLoseLevel();
-        
+
     }
 
-    public int GetBoosterUsed(int boosterId) {
+    public int GetBoosterUsed(int boosterId)
+    {
         if (!dictBooster.ContainsKey(boosterId))
             return 0;
         return dictBooster[boosterId];
     }
 
-    public override void DestroyLevel() {
+    public override void DestroyLevel()
+    {
         base.DestroyLevel();
-        
+
     }
 
     protected override void OnDestroyLevel()
     {
         base.OnDestroyLevel();
-        
+
 
         foreach (var item in cells)
         {
@@ -226,20 +239,22 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             highlightVFX = null;
         }
         CheckHideTutorial();
-        
+
 
         Time.timeScale = 1;
 
-    
+
     }
     #endregion
 
     #region TUTORIAL CHECK
-    private void CheckShowTutorial(float delay = 1) {
-    
+    private void CheckShowTutorial(float delay = 1)
+    {
+
     }
 
-    private void CheckHideTutorial() {
+    private void CheckHideTutorial()
+    {
         /*if (tutorial != null) {
             tutorial.StopTutorial();
 
@@ -261,24 +276,30 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     #endregion
 
     #region INPUT
-    public void OnPointerDown(Vector3 screenPoint) {
+    public void OnPointerDown(Vector3 screenPoint)
+    {
         MouseDown(screenPoint, InputSource.Player);
     }
 
-    public void OnPointerMove(Vector3 screenPoint) {
+    public void OnPointerMove(Vector3 screenPoint)
+    {
         MouseMove(screenPoint, InputSource.Player);
     }
 
-    public void OnPointerUp(Vector3 screenPoint) {
+    public void OnPointerUp(Vector3 screenPoint)
+    {
         MouseUp(screenPoint, InputSource.Player);
     }
 
-    public void OnPointerClick(Vector3 screenPoint) {
+    public void OnPointerClick(Vector3 screenPoint)
+    {
 
     }
 
-    public void MouseDown(Vector3 screenPoint, InputSource inputSource) {
-        switch (inputSource) {
+    public void MouseDown(Vector3 screenPoint, InputSource inputSource)
+    {
+        switch (inputSource)
+        {
             case InputSource.Player:
                 CheckHideTutorial();
                 break;
@@ -293,21 +314,28 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         if (draggingSlot != null) return;
 
-        if (raycaster.ScreenRaycast(screenPoint, out RaycastHit hit)) {
+        if (raycaster.ScreenRaycast(screenPoint, out RaycastHit hit))
+        {
             Slot hitSlot = hit.collider.GetComponent<Slot>();
 
-            if (hitSlot != null) {
-                if(!hitSlot.Cell.CanSelect)
+            if (hitSlot != null)
+            {
+                if (!hitSlot.Cell.CanSelect)
                 {
                     return;
                 }
-                if (hitSlot.Cell.IsLocked) {
+                if (hitSlot.Cell.IsLocked)
+                {
                     /*OnCellLockClick(() => {
                         hitSlot.Cell.CellLock.Break(true);
                     });*/
-                } else if (hitSlot.IsEmpty) {
+                }
+                else if (hitSlot.IsEmpty)
+                {
 
-                } else if (!hitSlot.IsEmpty && !hitSlot.Cell.IsLocked) {
+                }
+                else if (!hitSlot.IsEmpty && !hitSlot.Cell.IsLocked)
+                {
                     draggingSlot = hitSlot;
                     highlightSlot = draggingSlot;
 
@@ -317,32 +345,42 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                     draggingSlot.BeginMove(hitPoint);
                     ConfigDatabase.Instance.AudioConfig.pickElement.Play();
                 }
-            } else {
+            }
+            else
+            {
                 highlightSlot = null;
             }
-        } else {
+        }
+        else
+        {
             highlightSlot = null;
         }
 
-        if (highlightSlot != null) {
+        if (highlightSlot != null)
+        {
             if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, 0.05f, 0));
             else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, 0.05f, 0);
 
             highlightVFX.transform.SetParent(highlightSlot.transform, true);
 
-        } else {
-            if (highlightVFX != null) {
+        }
+        else
+        {
+            if (highlightVFX != null)
+            {
                 highlightVFX.Recycle();
                 highlightVFX = null;
             }
         }
 
-        if (draggingSlot == null) {
+        if (draggingSlot == null)
+        {
             CheckShowTutorial();
         }
     }
 
-    public void MouseMove(Vector3 screenPoint, InputSource inputSource) {
+    public void MouseMove(Vector3 screenPoint, InputSource inputSource)
+    {
         if (draggingSlot == null) return;
 
         Vector3 hitPoint = draggingSlot.DragTarget.position;
@@ -353,36 +391,53 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         Slot cacheHighlightSlot = highlightSlot;
 
-        if (raycaster.WorldRaycast(hitPoint, out RaycastHit hit)) {
+        if (raycaster.WorldRaycast(hitPoint, out RaycastHit hit))
+        {
             Slot hitSlot = hit.collider.GetComponent<Slot>();
 
-            if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement) {
-                if (hitSlot.IsEmpty) {
+            if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement)
+            {
+                if (hitSlot.IsEmpty)
+                {
                     highlightSlot = hitSlot;
-                } else {
+                }
+                else
+                {
                     Slot anyEmptySlot = hitSlot.Cell.GetEmptySlot();
 
-                    if (anyEmptySlot != null) {
+                    if (anyEmptySlot != null)
+                    {
                         highlightSlot = anyEmptySlot;
-                    } else {
+                    }
+                    else
+                    {
                         highlightSlot = draggingSlot;
                     }
                 }
-            } else {
+            }
+            else
+            {
                 highlightSlot = draggingSlot;
             }
-        } else {
+        }
+        else
+        {
             highlightSlot = draggingSlot;
         }
 
-        if (cacheHighlightSlot != highlightSlot) {
-            if (highlightSlot != null) {
+        if (cacheHighlightSlot != highlightSlot)
+        {
+            if (highlightSlot != null)
+            {
                 if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, 0.05f, 0));
                 else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, 0.05f, 0);
 
                 highlightVFX.transform.SetParent(highlightSlot.transform, true);
-            } else {
-                if (highlightVFX != null) {
+            }
+            else
+            {
+                if (highlightVFX != null)
+                {
                     highlightVFX.Recycle();
                     highlightVFX = null;
                 }
@@ -390,10 +445,12 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         }
     }
 
-    public void MouseUp(Vector3 screenPoint, InputSource inputSource) {
-       if (draggingSlot == null) return;
+    public void MouseUp(Vector3 screenPoint, InputSource inputSource)
+    {
+        if (draggingSlot == null) return;
 
-        switch (inputSource) {
+        switch (inputSource)
+        {
             case InputSource.Player:
                 CheckShowTutorial();
                 break;
@@ -402,7 +459,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
                 GiveBackElement(draggingSlot);
 
-                if (highlightVFX != null) {
+                if (highlightVFX != null)
+                {
                     highlightVFX.Recycle();
                     highlightVFX = null;
                 }
@@ -423,38 +481,51 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         Vector3 worldPoint = draggingSlot.DragTarget.position + new Vector3(0, 0.75f, 0);
 
-        if (raycaster.WorldRaycast(hitPoint, out RaycastHit hit)) {
+        if (raycaster.WorldRaycast(hitPoint, out RaycastHit hit))
+        {
             Slot hitSlot = hit.collider.GetComponent<Slot>();
 
-            if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement) {
-                if (hitSlot.IsEmpty) {
+            if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement)
+            {
+                if (hitSlot.IsEmpty)
+                {
                     draggingSlot.ResetPositions();
                     SwitchElement(draggingSlot, hitSlot);
-                } else {
+                }
+                else
+                {
                     Slot anyEmptySlot = hitSlot.Cell.GetEmptySlot();
 
-                    if (anyEmptySlot != null) {
+                    if (anyEmptySlot != null)
+                    {
                         draggingSlot.ResetPositions();
                         SwitchElement(draggingSlot, anyEmptySlot);
-                    } else {
+                    }
+                    else
+                    {
                         GiveBackElement(draggingSlot);
                     }
                 }
-            } else {
+            }
+            else
+            {
                 GiveBackElement(draggingSlot);
             }
-        } else {
+        }
+        else
+        {
             GiveBackElement(draggingSlot);
         }
 
-        if (highlightVFX != null) {
+        if (highlightVFX != null)
+        {
             highlightVFX.Recycle();
             highlightVFX = null;
         }
 
         highlightSlot = null;
         draggingSlot = null;
-        if (countMoveCurrent>=LunaManager.ins.countMove)
+        if (countMoveCurrent >= LunaManager.ins.countMove)
         {
             LunaManager.ins.ShowEndCard();
         }
@@ -462,48 +533,60 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     #endregion
 
     #region CHEAT
-    #if UNITY_EDITOR
-    private void Update() {
-        if (Input.GetKeyDown(KeyCode.W)) {
+#if UNITY_EDITOR
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.W))
+        {
             WinLevel();
-        } else if (Input.GetKeyDown(KeyCode.L)) {
+        }
+        else if (Input.GetKeyDown(KeyCode.L))
+        {
             LoseLevel();
         }
     }
-    #endif
+#endif
     #endregion
 
-    private void StartCountdown(int seconds) {
-    
-       
+    private void StartCountdown(int seconds)
+    {
+
+
     }
 
-    protected virtual void SwitchElement(Slot from, Slot to) {
+    protected virtual void SwitchElement(Slot from, Slot to)
+    {
         TotalMove++;
         ElementData data = from.View.Data;
         ElementItem elementItem = from.Cell.GiveUpElement(from);
 
         to.Cell.TakeElement(to, elementItem, data, true);
 
-        if (from.Cell.IsEmpty) {
+        if (from.Cell.IsEmpty)
+        {
             from.Cell.PushNextElements();
         }
 
-        if (to.Cell.IsCompleted) {
+        if (to.Cell.IsCompleted)
+        {
             ResloveElements(to.Cell);
-        } else {
+        }
+        else
+        {
             CheckWinLose();
         }
     }
 
-    protected virtual void GiveBackElement(Slot slot) {
-        if (slot.Cell.IsCompleted) {
+    protected virtual void GiveBackElement(Slot slot)
+    {
+        if (slot.Cell.IsCompleted)
+        {
             TotalMove++;
             ResloveElements(slot.Cell);
         }
         else
         {
-            if(slot != null && slot.View != null && slot.View.Instance != null)
+            if (slot != null && slot.View != null && slot.View.Instance != null)
             {
                 slot.View.Instance.PlayBounce(new Vector3(1.125f, 0.875f, 1), 0.125f, 0.1f, Ease.Linear, false, () =>
             {
@@ -513,12 +596,14 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         }
     }
 
-    protected virtual void ResloveElements(Cell cell, Action onCompleteAnimReslove = null) {
+    protected virtual void ResloveElements(Cell cell, Action onCompleteAnimReslove = null)
+    {
         //ConfigDatabase.Instance.AudioConfig.mergeElement.Play();
 
         isResolving = true;
         Debug.Log("ResloveElements");
-        cell.PlayCompleteAnimation(() => {
+        cell.PlayCompleteAnimation(() =>
+        {
             Debug.Log("PlayCompleteAnimation");
             //infomation.OnResolved(cell.Slots);
 
@@ -532,28 +617,36 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         });
     }
 
-    protected virtual void CollectSpecialElement(Slot slot) {
+    protected virtual void CollectSpecialElement(Slot slot)
+    {
         slot.Cell.GiveUpElement(slot);
-        if (slot.Cell.IsEmpty) {
+        if (slot.Cell.IsEmpty)
+        {
             slot.Cell.PushNextElements();
         }
         CheckWinLose();
     }
 
-    protected virtual void CheckWinLose() {
+    protected virtual void CheckWinLose()
+    {
         if (IsResolving) return;
 
-        if (IsAllCellEmpty()) {
+        if (IsAllCellEmpty())
+        {
 
             WinLevel();
-        } else if (IsAllCellFull()) {
-           
+        }
+        else if (IsAllCellFull())
+        {
+
             LoseLevel();
         }
     }
 
-    protected bool IsAllCellFull() {
-        foreach (var item in cells) {
+    protected bool IsAllCellFull()
+    {
+        foreach (var item in cells)
+        {
             if (item.IsLocked) continue;
             if (!item.IsFull) return false;
         }
@@ -561,19 +654,41 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         return true;
     }
 
-    protected bool IsAllCellEmpty() {
-        foreach (var item in cells) {
+    protected bool IsAllCellEmpty()
+    {
+        // foreach (var item in cells) {
+        //     if (item.HasElement) return false;
+        // }
+        // return true;
+        int countSoldOut = 0;
+        foreach (var item in cells)
+        {
+            if (!item.HasElement)
+            {
+                countSoldOut++;
+                if (countSoldOut >= LunaManager.ins.numberSoldOut)
+                {
+
+                    LunaManager.ins.ShowEndCard();
+                }
+            }
+        }
+        foreach (var item in cells)
+        {
             if (item.HasElement) return false;
         }
         return true;
     }
 
-    public void OnFocus(bool isFocus) {
-        if (!isFocus && draggingSlot != null) {
+    public void OnFocus(bool isFocus)
+    {
+        if (!isFocus && draggingSlot != null)
+        {
 
             draggingSlot.EndMove(draggingSlot.DragTarget.position);
 
-            if (highlightVFX != null) {
+            if (highlightVFX != null)
+            {
                 highlightVFX.Recycle();
                 highlightVFX = null;
             }
@@ -582,45 +697,59 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             draggingSlot = null;
 
             CheckHideTutorial();
-        } else {
+        }
+        else
+        {
             CheckShowTutorial();
         }
 
-        if (isFocus) {
+        if (isFocus)
+        {
             ResumeCountdown(false);
-        } else {
+        }
+        else
+        {
             PauseCountdown(false);
         }
     }
 
-    public void FillElements() {
-        foreach (var item in cells) {
+    public void FillElements()
+    {
+        foreach (var item in cells)
+        {
             item.FillElements();
         }
     }
 
-    protected virtual void SetUpSpecialElements(bool isActive = false) {
-        if (isActive) {
+    protected virtual void SetUpSpecialElements(bool isActive = false)
+    {
+        if (isActive)
+        {
             FillSpecialElements();
         }
     }
 
-    protected virtual void FillSpecialElements() {
+    protected virtual void FillSpecialElements()
+    {
         List<ElementView> emptyElementView = new List<ElementView>();
         List<ElementView> emptyPendingElementView = new List<ElementView>();
-        foreach (var cell in cells) {
-            foreach (Slot slot in cell.Slots) {
-                if (!slot.View.HasElement) {
+        foreach (var cell in cells)
+        {
+            foreach (Slot slot in cell.Slots)
+            {
+                if (!slot.View.HasElement)
+                {
                     emptyElementView.Add(slot.View);
                 }
 
-                if (!slot.PendingView.HasElement) {
+                if (!slot.PendingView.HasElement)
+                {
                     emptyPendingElementView.Add(slot.PendingView);
                 }
             }
         }
 
-        
+
         int specialElementCount = Mathf.Min(3, emptyElementView.Count + emptyPendingElementView.Count);
 
         int indexFront = 0;
@@ -656,20 +785,25 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         }*/
     }
 
-    protected void DestroyElements() {
-        foreach (var item in cells) {
+    protected void DestroyElements()
+    {
+        foreach (var item in cells)
+        {
             item.DestroyAllElements();
         }
     }
 
-    public List<ElementPosition> GetCompleteElementSets(int setCount) {
+    public List<ElementPosition> GetCompleteElementSets(int setCount)
+    {
         return generator.GetCompleteElementSets(cells, setCount);
     }
 
-    public Slot[] CompleteElementSets(List<ElementPosition> elementPositions) {
+    public Slot[] CompleteElementSets(List<ElementPosition> elementPositions)
+    {
         Slot[] removeSlots = generator.CompleteElementSets(cells, elementPositions);
 
-        if (removeSlots != null && removeSlots.Length > 0) {
+        if (removeSlots != null && removeSlots.Length > 0)
+        {
             infomation.OnResolved(removeSlots);
             CheckWinLose();
         }
@@ -677,48 +811,60 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     }
 
     #region BOOSTER
-    private IEnumerator IEUseStartupBoosters(List<Booster> startupBoosters, Action onCompleted = null) {
+    private IEnumerator IEUseStartupBoosters(List<Booster> startupBoosters, Action onCompleted = null)
+    {
         yield return null;
         UseStartupBoosters(startupBoosters, onCompleted);
     }
 
-    private void UseStartupBoosters(List<Booster> startupBoosters, Action onCompleted) {
-        if (startupBoosters.Count > 0) {
+    private void UseStartupBoosters(List<Booster> startupBoosters, Action onCompleted)
+    {
+        if (startupBoosters.Count > 0)
+        {
             Booster booster = startupBoosters[0];
             startupBoosters.RemoveAt(0);
 
-            booster.Use(result => {
+            booster.Use(result =>
+            {
                 //GameData.Inventory.Remove(new ItemStack(booster.Id, 1), "startup");
                 UseStartupBoosters(startupBoosters, onCompleted);
             });
-        } else {
+        }
+        else
+        {
 
 
             onCompleted?.Invoke();
         }
     }
-    public void OnBeginBooster(int boosterId) {
+    public void OnBeginBooster(int boosterId)
+    {
         boosterUsed++;
         isUsingBooster = true;
-        
+
         CheckHideTutorial();
 
-        if (!dictBooster.ContainsKey(boosterId)) {
+        if (!dictBooster.ContainsKey(boosterId))
+        {
             dictBooster.Add(boosterId, 1);
-        } else {
+        }
+        else
+        {
             dictBooster[boosterId]++;
         }
 
         // Extend
-        
+
     }
 
-    public void OnEndBooster() {
-        
+    public void OnEndBooster()
+    {
+
     }
 
     [ContextMenu("Shuffle")]
-    public virtual void Shuffle() {
+    public virtual void Shuffle()
+    {
         DestroyElements();
 
         generator.Shuffle(cells);
@@ -727,10 +873,12 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     }
 
     [ContextMenu("Remove 1 element set")]
-    public virtual Slot[] CompleteElementSets() {
+    public virtual Slot[] CompleteElementSets()
+    {
         Slot[] removeSlots = generator.CompleteElementSets(cells, 1);
 
-        if (removeSlots != null && removeSlots.Length > 0) {
+        if (removeSlots != null && removeSlots.Length > 0)
+        {
             //infomation.OnResolved(removeSlots);
             CheckWinLose();
         }
@@ -738,64 +886,75 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
     }
 
     [ContextMenu("Remove 3 element set")]
-    public virtual Slot[] CompleteTripleElementSets() {
+    public virtual Slot[] CompleteTripleElementSets()
+    {
         Slot[] removedSlots = generator.CompleteElementSets(cells, 3);
 
-        if (removedSlots != null && removedSlots.Length > 0) {
+        if (removedSlots != null && removedSlots.Length > 0)
+        {
             //infomation.OnResolved(removedSlots);
             CheckWinLose();
         }
         return removedSlots;
     }
 
-    public List<ElementPosition> GetReplaceElementSets(int setCount, out int replaceElementId) {
+    public List<ElementPosition> GetReplaceElementSets(int setCount, out int replaceElementId)
+    {
         return generator.GetReplaceElementSets(cells, setCount, out replaceElementId);
     }
 
-    public Slot[] ReplaceTElementSets(List<ElementPosition> elementPositions, int replaceElementId) {
+    public Slot[] ReplaceTElementSets(List<ElementPosition> elementPositions, int replaceElementId)
+    {
         Slot[] replacedSlots = generator.ReplaceElementSets(cells, elementPositions, replaceElementId);
 
         return replacedSlots;
     }
 
     [ContextMenu("Replace 3 element set")]
-    public virtual Slot[] ReplaceTripleElementSets() {
+    public virtual Slot[] ReplaceTripleElementSets()
+    {
         Slot[] replacedSlots = generator.ReplaceElementSets(cells, 3);
 
         return replacedSlots;
     }
 
     [ContextMenu("Pause Countdown")]
-    public virtual void PauseCountdown(bool nofity = true) {
-      
-        
+    public virtual void PauseCountdown(bool nofity = true)
+    {
+
+
     }
 
 
     [ContextMenu("Resume Countdown")]
-    public virtual void ResumeCountdown(bool nofity = true) {
-       
+    public virtual void ResumeCountdown(bool nofity = true)
+    {
+
     }
 
 
     [ContextMenu("Add 60s")]
-    public virtual void Add60Seconds() {
-       
+    public virtual void Add60Seconds()
+    {
+
     }
 
-    public virtual void AddMoreSeconds(int amount) {
-        
+    public virtual void AddMoreSeconds(int amount)
+    {
+
     }
 
 
     [ContextMenu("Double Stars")]
-    public virtual void DoubleStars() {
+    public virtual void DoubleStars()
+    {
         infomation.OnDoubleStar();
     }
     #endregion
 
     [System.Serializable]
-    public class LevelInfomation {
+    public class LevelInfomation
+    {
         private float startTime;
         private float finishTime;
         private int reslovedElements;
@@ -818,7 +977,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
         public bool DoubleStarEnabled => doubleStarEnabled;
         public bool DoubleAllEnabled => doubleAllEnabled;
 
-        public LevelInfomation() {
+        public LevelInfomation()
+        {
             startTime = 0;
             finishTime = 0;
             reslovedElements = 0;
@@ -829,32 +989,41 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             doubleStarEnabled = false;
         }
 
-        public LevelInfomation(bool hasDoubleAllBooster) : this() {
+        public LevelInfomation(bool hasDoubleAllBooster) : this()
+        {
             this.doubleAllEnabled = hasDoubleAllBooster;
         }
 
-        public void OnDoubleStar() {
+        public void OnDoubleStar()
+        {
             doubleStarEnabled = true;
 
-          
+
         }
 
-        public void OnStarted() {
+        public void OnStarted()
+        {
             startTime = Time.unscaledTime;
         }
 
-        public void OnFinished() {
+        public void OnFinished()
+        {
             finishTime = Time.unscaledTime;
         }
 
-        public void OnResolved(Slot[] slots) {
-            if (IsCombing) {
+        public void OnResolved(Slot[] slots)
+        {
+            if (IsCombing)
+            {
                 currentCombo++;
-            } else {
+            }
+            else
+            {
                 currentCombo = 1;
             }
 
-            if (currentCombo > highestCombo) {
+            if (currentCombo > highestCombo)
+            {
                 highestCombo = currentCombo;
             }
 
@@ -866,10 +1035,11 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
             lastTimeResloved = Time.unscaledTime;
 
-            
+
         }
 
-        public void ResetCombo() {
+        public void ResetCombo()
+        {
             currentCombo = 0;
             lastTimeResloved = 0;
         }
@@ -900,19 +1070,22 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                 case 14:
                 case 15:
                     return 3;
-                case 16: case 17:
+                case 16:
+                case 17:
                     return 2;
                 default:
                     return 1;
             }
         }
 
-        private int GetBonus(int combo) {
+        private int GetBonus(int combo)
+        {
             return 1 + combo / 3;
         }
     }
 
-    public enum InputSource {
+    public enum InputSource
+    {
         Player,
         Tutorial,
     }

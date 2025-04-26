@@ -50,8 +50,8 @@ public class Cell : MonoBehaviour
         get
         {
 
-
-            return false;
+            return !HasElement;
+            //return false;
         }
     }
 
@@ -70,14 +70,26 @@ public class Cell : MonoBehaviour
 
     public bool HasElement
     {
+        // get
+        // {
+        //     foreach (Slot slot in slots)
+        //     {
+        //         if (!slot.IsEmpty) return true;
+        //     }
+        //     //soldOut.SetActive(true);
+        //     //gameObject.SetActive(false);
+        //     return false;
+        // }
         get
         {
+            if (slots.Length == 1) return true;
+
             foreach (Slot slot in slots)
             {
                 if (!slot.IsEmpty) return true;
             }
             soldOut.SetActive(true);
-            gameObject.SetActive(false);
+            //gameObject.SetActive(false);
             return false;
         }
     }

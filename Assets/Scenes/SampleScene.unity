@@ -730,8 +730,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 1}
-  m_AnchoredPosition: {x: -288, y: 0}
-  m_SizeDelta: {x: 350, y: -20}
+  m_AnchoredPosition: {x: -288, y: -5}
+  m_SizeDelta: {x: 270, y: -10}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &353071256
 CanvasRenderer:
@@ -761,7 +761,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Texture: {fileID: 2800000, guid: 4598c90003991c44198aab36aefdac7b, type: 3}
+  m_Texture: {fileID: 2800000, guid: f16513e330e437e419941ab985f79840, type: 3}
   m_UVRect:
     serializedVersion: 2
     x: 0
@@ -3461,9 +3461,10 @@ MonoBehaviour:
   BgColor: {r: 1, g: 1, b: 1, a: 1}
   RawImageBG: {fileID: 1315193223}
   timeEndCreative: 30
-  logoGame: {fileID: 2800000, guid: 4598c90003991c44198aab36aefdac7b, type: 3}
+  logoGame: {fileID: 2800000, guid: f16513e330e437e419941ab985f79840, type: 3}
   imgRawLogoGame: {fileID: 353071257}
   currentTime: 30
+  numberSoldOut: 5
   txtTime: {fileID: 204007292}
   lstBtnInstall:
   - {fileID: 280437159}
