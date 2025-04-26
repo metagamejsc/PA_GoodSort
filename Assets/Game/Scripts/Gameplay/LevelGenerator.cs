@@ -114,10 +114,10 @@ public class LevelGenerator : MonoBehaviour
     public static void GenerateLevel(LevelGenerator generator, List<Cell> cells)
     {
         int[] difficult = new int[1] { 0 };
-        int[] groups = GetElementGroupLayer("0");
-        int elementSets = 0;
-        // int[] groups = GetElementGroupLayer(LunaManager.ins.elementGroup);
-        // int elementSets = LunaManager.ins.elementSets;
+        //int[] groups = GetElementGroupLayer("0");
+        //int elementSets = 0;
+        int[] groups = GetElementGroupLayer(LunaManager.ins.elementGroup);
+        int elementSets = LunaManager.ins.elementSets;
         //int[] groups = new int[2] { 1,2 };
         LevelHelper.GenerateParamater generateParamater = new LevelHelper.GenerateParamater(GenerateType.Standard, elementSets, difficult, groups, 0, 0.5f);
 
@@ -1151,168 +1151,168 @@ public static class LevelHelper
         {
             item.ClearAllLayer();
 
-            // if (item.Settings.Length > maxLayer)
-            // {
-            //     maxLayer = item.Settings.Length;
-            // }
+            if (item.Settings.Length > maxLayer)
+            {
+                maxLayer = item.Settings.Length;
+            }
         }
 
 
         //--------------------
-        for (int a = 0; a < cells.Count; a++)
-        {
-            ///-------------------------
-            int idSpawn = 0;
-
-            if (a <= 7)
-            {
-
-                int[] layerData = new int[cells[a].Slots.Length];
-                for (int b = 0; b < layerData.Length; b++)
-                {
-                    idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray1);
-                    layerData[b] = idSpawn;
-                }
-                cells[a].AddLayer(layerData);
-                // int[] firstCellLayerData = new int[cells[a].Slots.Length];
-                // firstCellLayerData[0] = idSpawn; // First slot
-                // firstCellLayerData[1] = 0;   // Middle slot empty
-                // firstCellLayerData[2] = idSpawn; // Last slot same as first
-                // cells[a].AddLayer(firstCellLayerData);
-            }
-            else if (a <= 15)
-            {
-
-                if (a == 12)
-                {
-                    idSpawn = 403;
-                    int[] firstCellLayerData = new int[cells[a].Slots.Length];
-                    firstCellLayerData[0] = idSpawn;
-                    firstCellLayerData[1] = 0;
-                    firstCellLayerData[2] = idSpawn;
-                    cells[a].AddLayer(firstCellLayerData);
-                }
-                else
-                {
-                    int[] layerData = new int[cells[a].Slots.Length];
-                    for (int b = 0; b < layerData.Length; b++)
-                    {
-                        idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray2);
-                        layerData[b] = idSpawn;
-                    }
-                    cells[a].AddLayer(layerData);
-                }
-
-            }
-            else if (a <= 23)
-            {
-                int[] layerData = new int[cells[a].Slots.Length];
-                for (int b = 0; b < layerData.Length; b++)
-                {
-
-                    idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray3);
-                    layerData[b] = idSpawn;
-                }
-                cells[a].AddLayer(layerData);
-            }
-            else
-            {
-                int[] layerData = new int[cells[a].Slots.Length];
-                for (int b = 0; b < layerData.Length; b++)
-                {
-                    idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray4);
-                    layerData[b] = idSpawn;
-                }
-                cells[a].AddLayer(layerData);
-            }
-
-        }
-        // maxLayer = 0;s
-        //--------------
-        // for (int i = 0; i < maxLayer; i++)
+        // for (int a = 0; a < cells.Count; a++)
         // {
+        //     ///-------------------------
+        //     int idSpawn = 0;
 
-        //     if (i < layerSettings.Length)
+        //     if (a <= 7)
         //     {
-        //         LayerSettings layerSetting = layerSettings[i];
 
-        //         foreach (int sets in layerSetting.Sets)
+        //         int[] layerData = new int[cells[a].Slots.Length];
+        //         for (int b = 0; b < layerData.Length; b++)
         //         {
-        //             if (randomBagElements.ContainsKey(sets))
-        //             {
-        //                 randomBagElements[sets] += 3;
-        //             }
-        //             else
-        //             {
-        //                 randomBagElements.Add(sets, 3);
-        //             }
+        //             idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray1);
+        //             layerData[b] = idSpawn;
         //         }
+        //         cells[a].AddLayer(layerData);
+        //         // int[] firstCellLayerData = new int[cells[a].Slots.Length];
+        //         // firstCellLayerData[0] = idSpawn; // First slot
+        //         // firstCellLayerData[1] = 0;   // Middle slot empty
+        //         // firstCellLayerData[2] = idSpawn; // Last slot same as first
+        //         // cells[a].AddLayer(firstCellLayerData);
+        //     }
+        //     else if (a <= 15)
+        //     {
+
+        //         if (a == 12)
+        //         {
+        //             idSpawn = 403;
+        //             int[] firstCellLayerData = new int[cells[a].Slots.Length];
+        //             firstCellLayerData[0] = idSpawn;
+        //             firstCellLayerData[1] = 0;
+        //             firstCellLayerData[2] = idSpawn;
+        //             cells[a].AddLayer(firstCellLayerData);
+        //         }
+        //         else
+        //         {
+        //             int[] layerData = new int[cells[a].Slots.Length];
+        //             for (int b = 0; b < layerData.Length; b++)
+        //             {
+        //                 idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray2);
+        //                 layerData[b] = idSpawn;
+        //             }
+        //             cells[a].AddLayer(layerData);
+        //         }
+
+        //     }
+        //     else if (a <= 23)
+        //     {
+        //         int[] layerData = new int[cells[a].Slots.Length];
+        //         for (int b = 0; b < layerData.Length; b++)
+        //         {
+
+        //             idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray3);
+        //             layerData[b] = idSpawn;
+        //         }
+        //         cells[a].AddLayer(layerData);
+        //     }
+        //     else
+        //     {
+        //         int[] layerData = new int[cells[a].Slots.Length];
+        //         for (int b = 0; b < layerData.Length; b++)
+        //         {
+        //             idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray4);
+        //             layerData[b] = idSpawn;
+        //         }
+        //         cells[a].AddLayer(layerData);
         //     }
 
-        //     order.Clear();
-
-        //     foreach (var cell in cells)
-        //     {
-        //         if (i < cell.Settings.Length)
-        //         {
-        //             order.Add(cell);
-        //         }
-        //     }
-
-        //     order.Sort((b, a) =>
-        //     {
-        //         return a.Settings[i].CompareTo(b.Settings[i]);
-        //     });
-
-        //     foreach (var cell in order)
-        //     {
-        //         int amount = cell.Settings[i];
-
-        //         randomBagIndexs.Clear();
-
-        //         for (int j = 0; j < cell.Slots.Length; j++)
-        //         {
-        //             randomBagIndexs.Add(j);
-        //         }
-
-        //         if (amount <= cell.Slots.Length)
-        //         {
-
-        //             int[] layerData = new int[cell.Slots.Length];
-
-        //             for (int k = 0; k < amount; k++)
-        //             {
-        //                 int index = GetRandom(randomBagIndexs);
-
-        //                 int element = 0;
-
-        //                 switch (k)
-        //                 {
-        //                     case 1:
-        //                         if (generateSettings.duplicateChance >= UnityEngine.Random.Range(0f, 1f))
-        //                         {
-        //                             element = GetRandomWithDuplicate(randomBagElements, layerData);
-        //                         }
-        //                         else
-        //                         {
-        //                             element = GetRandomWithIgnore(randomBagElements, layerData);
-        //                         }
-        //                         break;
-        //                     case 2:
-        //                         element = GetRandomWithIgnore(randomBagElements, layerData);
-        //                         break;
-        //                     default:
-        //                         element = GetRandom(randomBagElements, 2, 3);
-        //                         break;
-        //                 }
-
-        //                 layerData[index] = element;
-        //             }
-
-        //             cell.AddLayer(layerData);
-        //         }
-        //     }
         // }
+        //maxLayer = 0;
+        //--------------
+        for (int i = 0; i < maxLayer; i++)
+        {
+
+            if (i < layerSettings.Length)
+            {
+                LayerSettings layerSetting = layerSettings[i];
+
+                foreach (int sets in layerSetting.Sets)
+                {
+                    if (randomBagElements.ContainsKey(sets))
+                    {
+                        randomBagElements[sets] += 3;
+                    }
+                    else
+                    {
+                        randomBagElements.Add(sets, 3);
+                    }
+                }
+            }
+
+            order.Clear();
+
+            foreach (var cell in cells)
+            {
+                if (i < cell.Settings.Length)
+                {
+                    order.Add(cell);
+                }
+            }
+
+            order.Sort((b, a) =>
+            {
+                return a.Settings[i].CompareTo(b.Settings[i]);
+            });
+
+            foreach (var cell in order)
+            {
+                int amount = cell.Settings[i];
+
+                randomBagIndexs.Clear();
+
+                for (int j = 0; j < cell.Slots.Length; j++)
+                {
+                    randomBagIndexs.Add(j);
+                }
+
+                if (amount <= cell.Slots.Length)
+                {
+
+                    int[] layerData = new int[cell.Slots.Length];
+
+                    for (int k = 0; k < amount; k++)
+                    {
+                        int index = GetRandom(randomBagIndexs);
+
+                        int element = 0;
+
+                        switch (k)
+                        {
+                            case 1:
+                                if (generateSettings.duplicateChance >= UnityEngine.Random.Range(0f, 1f))
+                                {
+                                    element = GetRandomWithDuplicate(randomBagElements, layerData);
+                                }
+                                else
+                                {
+                                    element = GetRandomWithIgnore(randomBagElements, layerData);
+                                }
+                                break;
+                            case 2:
+                                element = GetRandomWithIgnore(randomBagElements, layerData);
+                                break;
+                            default:
+                                element = GetRandom(randomBagElements, 2, 3);
+                                break;
+                        }
+
+                        layerData[index] = element;
+                    }
+
+                    cell.AddLayer(layerData);
+                }
+            }
+        }
     }
 
 

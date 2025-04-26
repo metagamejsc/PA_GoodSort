@@ -11,33 +11,46 @@ public class LunaManager : MonoBehaviour
     public bool isCreativeEnd = false;
 
     [LunaPlaygroundField("Move")] public int countMove;
-    //[LunaPlaygroundField("Element Group")] public string elementGroup;
-    //[LunaPlaygroundField("Element Sets")] public int elementSets;
-    [LunaPlaygroundField("Background Color")] public Color BgColor;
+    [LunaPlaygroundField("Element Group")] public string elementGroup;
+    [LunaPlaygroundField("Element Sets")] public int elementSets;
+    //[LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
     [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    [LunaPlaygroundField("ColorBG")] public Color colorBG;
+    [LunaPlaygroundAsset("BG")] public Texture2D texture2D;
+    public RawImage rawImageBG;
+    [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
+    public RawImage imgRawLogoGame;
 
-    [LunaPlaygroundField("Collum 1")] public string collum1;
-    [LunaPlaygroundField("Collum 2")] public string collum2;
-    [LunaPlaygroundField("Collum 3")] public string collum3;
-    [LunaPlaygroundField("Collum 4")] public string collum4;
-    public int[] numArray1 = { 402, 409, 420, 421, 415, 419 };
-    public int[] numArray2 = { 408, 410, 411 };
-    public int[] numArray3 = { 403, 404, 405, 412, 406 };
-    public int[] numArray4 = { 413, 414, 416, 401, 417 };
+    // [LunaPlaygroundField("Collum 1")] public string collum1;
+    // [LunaPlaygroundField("Collum 2")] public string collum2;
+    // [LunaPlaygroundField("Collum 3")] public string collum3;
+    // [LunaPlaygroundField("Collum 4")] public string collum4;
+    // public int[] numArray1 = { 402, 409, 420, 421, 415, 419 };
+    // public int[] numArray2 = { 408, 410, 411 };
+    // public int[] numArray3 = { 403, 404, 405, 412, 406 };
+    // public int[] numArray4 = { 413, 414, 416, 401, 417 };
     public float currentTime = 30;
     public TextMeshProUGUI txtTime;
-    public SpriteRenderer backGround;
+    //public SpriteRenderer backGround;
     public IQFill IQFill;
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        // backGround.color = BgColor;
 
-        SetArray(collum1, ref numArray1);
-        SetArray(collum2, ref numArray2);
-        SetArray(collum3, ref numArray3);
-        SetArray(collum4, ref numArray4);
+        // SetArray(collum1, ref numArray1);
+        // SetArray(collum2, ref numArray2);
+        // SetArray(collum3, ref numArray3);
+        // SetArray(collum4, ref numArray4);
+    }
+    public void SetupField()
+    {
+        rawImageBG.texture = texture2D;
+        rawImageBG.color = colorBG;
+        // rawImageTable.texture = textureTable;
+        //rawImageTable.color = colorTable;
+        imgRawLogoGame.texture = logoGame;
     }
     void SetArray(string strElement, ref int[] targetArray)
     {
@@ -70,6 +83,7 @@ public class LunaManager : MonoBehaviour
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
         Invoke(nameof(ShowEndCard), timeEndCreative);
+        SetupField();
     }
 
     private void Update()

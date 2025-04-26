@@ -89,8 +89,6 @@ TilemapRenderer:
   m_ReflectionProbeUsage: 0
   m_RayTracingMode: 0
   m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
@@ -176,8 +174,20 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 7098330000856180413}
     m_Modifications:
+    - target: {fileID: 1057721052651249366, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3136017496692656571, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
       propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3597744578376184376, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4713380115741974745, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_DynamicOccludee
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4895693287094105722, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
@@ -228,13 +238,29 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7256471520762027795, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7350975587610154315, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7380323448659968341, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_Layer
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8363607100501678427, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
       propertyPath: m_Layer
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8689422748471975712, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
       propertyPath: m_Name
       value: cell_3_full
+      objectReference: {fileID: 0}
+    - target: {fileID: 9142963803153350786, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+      propertyPath: m_DynamicOccludee
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -246,7 +272,7 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 5496584530948508667, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
   m_PrefabInstance: {fileID: 1212235851747755271}
   m_PrefabAsset: {fileID: 0}
---- !u!114 &5204988580449228186
+--- !u!114 &6729959703327623439
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
