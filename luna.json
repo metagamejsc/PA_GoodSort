@@ -2,7 +2,7 @@
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "GMIS_V04_NgocDNL_ToiNV",
+    "creativeName": "GMIS_V12_NgocDNL_AnhPD",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -80,8 +80,8 @@
             "externalSources": [],
             "externalJSLibraries": [],
             "scriptingDefines": [],
-            "msbuildVersion": "17.12",
-            "monoVersion": "8.0.10",
+            "msbuildVersion": "17.13",
+            "monoVersion": "9.0.3",
             "dotnetVersion": ""
         },
         "assets": {
@@ -315,81 +315,7 @@
                 "Assets/Game/Data/Elements/Element 8 24.asset",
                 "Assets/Game/Data/Elements/Element 8 30.asset",
                 "Assets/Game/Data/Elements/Element 8 23.asset",
-                "Assets/Game/Data/Elements/Element 8 31.asset"
-            ],
-            "includes": [
-                "Assets/Resources/DOTweenSettings.asset",
-                "Assets/TextMesh Pro/Resources/TMP Settings.asset",
-                "Assets/Game/Resources/ElementDatabase.asset",
-                "Assets/Game/Prefabs/VFX/BasicZoneGreen.prefab",
-                "Assets/Game/Resources/ConfigDatabase.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 22.prefab",
-                "Assets/Game/Data/Elements/Element 9 3.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 29.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 7.prefab",
-                "Assets/Game/Data/Elements/Element 9 17.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 1.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 11.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 2.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 12.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 13.prefab",
-                "Assets/Game/Data/Elements/Element 9 19.asset",
-                "Assets/Game/Data/Elements/Element 9 18.asset",
-                "Assets/Game/Data/Elements/Element 9 26.asset",
-                "Assets/Game/Data/Elements/Element 9 23.asset",
-                "Assets/Game/Data/Elements/Element 9 25.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 19.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 10.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 21.prefab",
-                "Assets/Game/Data/Elements/Element 9 20.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 24.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 14.prefab",
-                "Assets/Game/Data/Elements/Element 9 14.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 33.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 15.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 25.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 4.prefab",
-                "Assets/Game/Data/Elements/Element 9 16.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 23.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 18.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 24.prefab",
-                "Assets/Game/Data/Elements/Element 9 15.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 6.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 20.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 9.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 16.prefab",
-                "Assets/Game/Data/Elements/Element 9 21.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 32.prefab",
-                "Assets/Game/Data/Elements/Element 9 12.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 17.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 8.prefab",
-                "Assets/Game/Data/Elements/Element 9 8.asset",
-                "Assets/Game/Data/Elements/Element 9 10.asset",
-                "Assets/Game/Data/Elements/Element 9 2.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 26.prefab",
-                "Assets/Game/Data/Elements/Element 9 24.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 21.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 8 35.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 22.prefab",
-                "Assets/Game/Data/Elements/Element 9 11.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 34.prefab",
-                "Assets/Game/Data/Elements/Element 9 6.asset",
-                "Assets/Game/Data/Elements/Element 9 9.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 23.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 8 25.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 9 3.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 8 31.prefab",
-                "Assets/Game/Data/Elements/Element 9 22.asset",
-                "Assets/Game/Resources/Games/Elements/Element 9 5.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 8 28.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 8 26.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 8 30.prefab",
-                "Assets/Game/Data/Elements/Element 9 4.asset",
-                "Assets/Game/Resources/Games/Elements/Element 8 27.prefab",
-                "Assets/Game/Data/Elements/Element 9 1.asset",
-                "Assets/Game/Data/Elements/Element 9 7.asset",
-                "Assets/Game/Data/Elements/Element 9 13.asset",
-                "Assets/Game/Data/Elements/Element 9 5.asset",
+                "Assets/Game/Data/Elements/Element 8 31.asset",
                 "Assets/Game/Resources/Games/Elements/Element 1 6.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 17.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 15.prefab",
@@ -410,6 +336,47 @@
                 "Assets/Game/Resources/Games/Elements/Element 1 4.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 20.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 22.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 7.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 9.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 32.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 16.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 8.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 22.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 1.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 11.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 2.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 12.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 26.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 21.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 13.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 35.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 17.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 34.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 23.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 10.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 21.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 25.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 24.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 31.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 14.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 3.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 33.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 5.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 28.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 15.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 26.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 30.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 25.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 27.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 4.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 23.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 18.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 24.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 6.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 9 20.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 8 29.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 16.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 4.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 2.prefab",
@@ -432,6 +399,26 @@
                 "Assets/Game/Resources/Games/Elements/Element 4 14.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 20.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 4 10.prefab",
+                "Assets/Game/Data/Elements/Element 1 5.asset",
+                "Assets/Game/Data/Elements/Element 1 1.asset",
+                "Assets/Game/Data/Elements/Element 1 17.asset",
+                "Assets/Game/Data/Elements/Element 1 14.asset",
+                "Assets/Game/Data/Elements/Element 1 12.asset",
+                "Assets/Game/Data/Elements/Element 1 3.asset",
+                "Assets/Game/Data/Elements/Element 1 2.asset",
+                "Assets/Game/Data/Elements/Element 1 15.asset",
+                "Assets/Game/Data/Elements/Element 1 13.asset",
+                "Assets/Game/Data/Elements/Element 1 20.asset",
+                "Assets/Game/Data/Elements/Element 1 6.asset",
+                "Assets/Game/Data/Elements/Element 1 11.asset",
+                "Assets/Game/Data/Elements/Element 1 9.asset",
+                "Assets/Game/Data/Elements/Element 1 16.asset",
+                "Assets/Game/Data/Elements/Element 1 4.asset",
+                "Assets/Game/Data/Elements/Element 1 7.asset",
+                "Assets/Game/Data/Elements/Element 1 10.asset",
+                "Assets/Game/Data/Elements/Element 1 19.asset",
+                "Assets/Game/Data/Elements/Element 1 8.asset",
+                "Assets/Game/Data/Elements/Element 1 18.asset",
                 "Assets/Game/Data/Elements/Element 4 11.asset",
                 "Assets/Game/Data/Elements/Element 4 15.asset",
                 "Assets/Game/Data/Elements/Element 4 20.asset",
@@ -454,26 +441,139 @@
                 "Assets/Game/Data/Elements/Element 4 22.asset",
                 "Assets/Game/Data/Elements/Element 4 16.asset",
                 "Assets/Game/Data/Elements/Element 4 3.asset",
-                "Assets/Game/Data/Elements/Element 1 5.asset",
-                "Assets/Game/Data/Elements/Element 1 1.asset",
-                "Assets/Game/Data/Elements/Element 1 17.asset",
-                "Assets/Game/Data/Elements/Element 1 14.asset",
-                "Assets/Game/Data/Elements/Element 1 12.asset",
-                "Assets/Game/Data/Elements/Element 1 3.asset",
-                "Assets/Game/Data/Elements/Element 1 2.asset",
-                "Assets/Game/Data/Elements/Element 1 15.asset",
-                "Assets/Game/Data/Elements/Element 1 13.asset",
-                "Assets/Game/Data/Elements/Element 1 20.asset",
-                "Assets/Game/Data/Elements/Element 1 6.asset",
-                "Assets/Game/Data/Elements/Element 1 11.asset",
-                "Assets/Game/Data/Elements/Element 1 9.asset",
-                "Assets/Game/Data/Elements/Element 1 16.asset",
-                "Assets/Game/Data/Elements/Element 1 4.asset",
-                "Assets/Game/Data/Elements/Element 1 7.asset",
-                "Assets/Game/Data/Elements/Element 1 10.asset",
-                "Assets/Game/Data/Elements/Element 1 19.asset",
-                "Assets/Game/Data/Elements/Element 1 8.asset",
-                "Assets/Game/Data/Elements/Element 1 18.asset"
+                "Assets/Game/Data/Elements/Element 9 3.asset",
+                "Assets/Game/Data/Elements/Element 9 21.asset",
+                "Assets/Game/Data/Elements/Element 9 12.asset",
+                "Assets/Game/Data/Elements/Element 9 17.asset",
+                "Assets/Game/Data/Elements/Element 9 8.asset",
+                "Assets/Game/Data/Elements/Element 9 10.asset",
+                "Assets/Game/Data/Elements/Element 9 2.asset",
+                "Assets/Game/Data/Elements/Element 9 24.asset",
+                "Assets/Game/Data/Elements/Element 9 19.asset",
+                "Assets/Game/Data/Elements/Element 9 18.asset",
+                "Assets/Game/Data/Elements/Element 9 26.asset",
+                "Assets/Game/Data/Elements/Element 9 11.asset",
+                "Assets/Game/Data/Elements/Element 9 23.asset",
+                "Assets/Game/Data/Elements/Element 9 25.asset",
+                "Assets/Game/Data/Elements/Element 9 6.asset",
+                "Assets/Game/Data/Elements/Element 9 9.asset",
+                "Assets/Game/Data/Elements/Element 9 20.asset",
+                "Assets/Game/Data/Elements/Element 9 14.asset",
+                "Assets/Game/Data/Elements/Element 9 22.asset",
+                "Assets/Game/Data/Elements/Element 9 4.asset",
+                "Assets/Game/Data/Elements/Element 9 1.asset",
+                "Assets/Game/Data/Elements/Element 9 16.asset",
+                "Assets/Game/Data/Elements/Element 9 7.asset",
+                "Assets/Game/Data/Elements/Element 9 13.asset",
+                "Assets/Game/Data/Elements/Element 9 15.asset",
+                "Assets/Game/Data/Elements/Element 9 5.asset"
+            ],
+            "includes": [
+                "Assets/Resources/DOTweenSettings.asset",
+                "Assets/TextMesh Pro/Resources/TMP Settings.asset",
+                "Assets/Game/Resources/ElementDatabase.asset",
+                "Assets/Game/Prefabs/VFX/BasicZoneGreen.prefab",
+                "Assets/Game/Resources/ConfigDatabase.asset",
+                "Assets/Game/Resources/Games/Elements/Element 12 2.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 16.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 18.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 8.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 7.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 12.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 18.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 14.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 3.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 3.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 11.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 20.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 17.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 4.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 9.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 8.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 5.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 17.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 16.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 11.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 13.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 1.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 15.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 11.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 10.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 2.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 17.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 3.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 20.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 10.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 15.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 8.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 5.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 16.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 6.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 14.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 4.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 15.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 4.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 1.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 20.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 12.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 1.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 12.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 9.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 7.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 7.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 6.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 14.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 6.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 2.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 18.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 19.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 9.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 12 10.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 13.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 11 13.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 13 5.prefab",
+                "Assets/Game/Data/Elements/Element 13 1.asset",
+                "Assets/Game/Data/Elements/Element 12 11.asset",
+                "Assets/Game/Data/Elements/Element 12 6.asset",
+                "Assets/Game/Data/Elements/Element 12 5.asset",
+                "Assets/Game/Data/Elements/Element 13 9.asset",
+                "Assets/Game/Data/Elements/Element 12 16.asset",
+                "Assets/Game/Data/Elements/Element 12 13.asset",
+                "Assets/Game/Data/Elements/Element 12 14.asset",
+                "Assets/Game/Data/Elements/Element 13 10.asset",
+                "Assets/Game/Data/Elements/Element 13 2.asset",
+                "Assets/Game/Data/Elements/Element 13 15.asset",
+                "Assets/Game/Data/Elements/Element 13 3.asset",
+                "Assets/Game/Data/Elements/Element 13 16.asset",
+                "Assets/Game/Data/Elements/Element 12 12.asset",
+                "Assets/Game/Data/Elements/Element 12 1.asset",
+                "Assets/Game/Data/Elements/Element 12 4.asset",
+                "Assets/Game/Data/Elements/Element 13 7.asset",
+                "Assets/Game/Data/Elements/Element 13 18.asset",
+                "Assets/Game/Data/Elements/Element 12 18.asset",
+                "Assets/Game/Data/Elements/Element 13 8.asset",
+                "Assets/Game/Data/Elements/Element 12 2.asset",
+                "Assets/Game/Data/Elements/Element 13 14.asset",
+                "Assets/Game/Data/Elements/Element 12 15.asset",
+                "Assets/Game/Data/Elements/Element 12 20.asset",
+                "Assets/Game/Data/Elements/Element 13 12.asset",
+                "Assets/Game/Data/Elements/Element 13 17.asset",
+                "Assets/Game/Data/Elements/Element 12 19.asset",
+                "Assets/Game/Data/Elements/Element 13 11.asset",
+                "Assets/Game/Data/Elements/Element 13 6.asset",
+                "Assets/Game/Data/Elements/Element 13 13.asset",
+                "Assets/Game/Data/Elements/Element 12 7.asset",
+                "Assets/Game/Data/Elements/Element 12 10.asset",
+                "Assets/Game/Data/Elements/Element 12 3.asset",
+                "Assets/Game/Data/Elements/Element 13 5.asset",
+                "Assets/Game/Data/Elements/Element 12 9.asset",
+                "Assets/Game/Data/Elements/Element 13 19.asset",
+                "Assets/Game/Data/Elements/Element 12 17.asset",
+                "Assets/Game/Data/Elements/Element 13 4.asset",
+                "Assets/Game/Data/Elements/Element 13 20.asset",
+                "Assets/Game/Data/Elements/Element 12 8.asset"
             ]
         },
         "scenes": [
@@ -4084,7 +4184,7 @@
             },
             {
                 "name": "UnityEngine.FontStyle",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.ForceMode",
@@ -4140,7 +4240,7 @@
             },
             {
                 "name": "UnityEngine.HorizontalWrapMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.HumanBodyBones",
@@ -5368,7 +5468,7 @@
             },
             {
                 "name": "UnityEngine.TextAnchor",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.TextClipping",
@@ -5900,7 +6000,7 @@
             },
             {
                 "name": "UnityEngine.VerticalWrapMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.VFX.VFXCameraBufferTypes",
@@ -6491,10 +6591,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.FontData",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.LayoutUtility",
                 "excluded": true
             },
@@ -6516,10 +6612,6 @@
             },
             {
                 "name": "UnityEngine.UI.AspectRatioFitter",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.UI.BaseMeshEffect",
                 "excluded": true
             },
             {
@@ -6555,10 +6647,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.Shadow",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.EventSystems.Physics2DRaycaster",
                 "excluded": true
             },
@@ -6572,10 +6660,6 @@
             },
             {
                 "name": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.UI.Outline",
                 "excluded": true
             },
             {
@@ -6620,7 +6704,7 @@
             },
             {
                 "name": "UnityEngine.UI.IMeshModifier",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.Button.ButtonClickedEvent",
@@ -20198,7 +20282,7 @@
                 "instanceMethods": [
                     {
                         "name": "material#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -20206,7 +20290,7 @@
                     },
                     {
                         "name": "fontData#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fontData#set",
@@ -20214,7 +20298,7 @@
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "alignment#get",
@@ -20230,7 +20314,7 @@
                     },
                     {
                         "name": "text#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "font#get",
@@ -20346,7 +20430,7 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -20354,19 +20438,19 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ConfigureForEntity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnEnable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDisable",
@@ -20374,7 +20458,7 @@
                     },
                     {
                         "name": "ApplyFontDataChanges",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CalculateLayoutInputHorizontal",
@@ -24676,7 +24760,7 @@
                 "instanceMethods": [
                     {
                         "name": "materialCount#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "materialCount#set",
@@ -25572,11 +25656,11 @@
                     },
                     {
                         "name": "FillMesh",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FromMesh",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -36924,6 +37008,202 @@
                 "instanceMethods": [
                     {
                         "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.FontData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "defaultFontData#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "font#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "font#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "fontSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "fontSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "fontStyle#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "fontStyle#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "bestFit#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "bestFit#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "minSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxSize#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "maxSize#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignment#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "alignment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignByGeometry#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "alignByGeometry#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "richText#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "richText#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "horizontalOverflow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "horizontalOverflow#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "verticalOverflow#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "verticalOverflow#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "lineSpacing#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "lineSpacing#set",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.BaseMeshEffect",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "graphic#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDidApplyAnimationProperties",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ModifyMesh",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.Shadow",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "effectColor#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "effectColor#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "effectDistance#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "effectDistance#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "useGraphicAlpha#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "useGraphicAlpha#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyShadowZeroAlloc",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyShadow",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ModifyMesh$1",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.Outline",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ModifyMesh$1",
                         "excluded": false
                     }
                 ]

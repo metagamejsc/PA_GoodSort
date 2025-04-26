@@ -1,9 +1,5 @@
-using System;
-using System.Collections;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
-using Random = UnityEngine.Random;
 
 public class LunaManager : MonoBehaviour
 {
@@ -15,14 +11,17 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundAsset("Background Texture")] public Texture2D texture2DBG;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
     public RawImage RawImageBG;
-    [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
-    public float currentTime=30;
-    public TextMeshProUGUI txtTime;
+    [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
+    [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
+    public RawImage imgRawLogoGame;
+    public float currentTime = 30;
+    public Text txtTime;
     private void Awake()
     {
         ins = this;
         RawImageBG.texture = texture2DBG;
         RawImageBG.color = BgColor;
+        imgRawLogoGame.texture = logoGame;
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
@@ -44,10 +43,10 @@ public class LunaManager : MonoBehaviour
 
     private void Update()
     {
-        if (currentTime>0)
+        if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
-            txtTime.text = "00:"+((int)currentTime).ToString();
+            txtTime.text = "00:" + ((int)currentTime).ToString();
         }
         else
         {
@@ -69,7 +68,7 @@ public class LunaManager : MonoBehaviour
 
     public void HideStartCard()
     {
-        if (Tutorial!=null)
+        if (Tutorial != null)
         {
             Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
@@ -115,5 +114,5 @@ public class LunaManager : MonoBehaviour
         Luna.Unity.Playable.InstallFullGame();
     }
 
-    
+
 }
