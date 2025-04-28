@@ -62,7 +62,7 @@ public class DragDropTutorial : Tutorial
                 1
             );
 
-            delayTween = null;
+            // delayTween = null;
         });
     }
     //----------------------------------------------
