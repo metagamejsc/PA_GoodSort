@@ -1,6 +1,5 @@
 
 using DevAnh;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -25,7 +24,7 @@ public class LunaManager : MonoBehaviour
         imgRawLogoGame.texture = logoGame;
     }
     public float currentTime = 30;
-    public TextMeshProUGUI txtTime;
+    public Text txtTime;
     public SpriteRenderer backGround;
     //public bool canMove = false;
     private void Awake()
