@@ -313,7 +313,9 @@
                 "Assets/Game/Textures/Elements/items_size/Toy_Store_1.png",
                 "Assets/Game/Textures/Elements/items_size/Cute_Animal_8.png",
                 "Assets/Game/Textures/Elements/items_size/Beauty_1.png",
-                "Assets/Game/Textures/Elements/items_size/Cute_Animal_7.png"
+                "Assets/Game/Textures/Elements/items_size/Cute_Animal_7.png",
+                "Assets/Game/Audios/Music/SFX_UI_BGM_new.ogg",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -321,7 +323,6 @@
                 "Assets/Game/Resources/ElementDatabase.asset",
                 "Assets/Game/Prefabs/VFX/BasicZoneGreen.prefab",
                 "Assets/Game/Resources/ConfigDatabase.asset",
-                "Assets/Game/Audios/Music/SFX_UI_BGM_new.ogg",
                 "Assets/Game/Resources/Games/Elements/Element 8 22.prefab",
                 "Assets/Game/Data/Elements/Element 9 3.asset",
                 "Assets/Game/Resources/Games/Elements/Element 8 29.prefab",
@@ -434,7 +435,24 @@
                 "Assets/Game/Data/Elements/Element 4 22.asset",
                 "Assets/Game/Data/Elements/Element 4 16.asset",
                 "Assets/Game/Data/Elements/Element 4 3.asset",
-                "Assets/Game/Resources/Games/Elements/Element 3 22.prefab"
+                "Assets/Game/Resources/Games/Elements/Element 3 22.prefab",
+                "Assets/Game/Audios/Music/SFX_UI_BGM_CUT.ogg",
+                "Assets/Audio_use/lose.wav",
+                "Assets/Audio_use/unbili.mp3",
+                "Assets/Audio_use/Amazing.mp3",
+                "Assets/Audio_use/tap.wav",
+                "Assets/Audio_use/Pretty.mp3",
+                "Assets/Audio_use/awsome.mp3",
+                "Assets/Audio_use/pick.wav",
+                "Assets/Audio_use/SFX_UI_BGM_CUT.ogg",
+                "Assets/Audio_use/Bravo.mp3",
+                "Assets/Audio_use/good.mp3",
+                "Assets/Audio_use/Great.mp3",
+                "Assets/Audio_use/cool.mp3",
+                "Assets/Audio_use/merge.wav",
+                "Assets/Audio_use/SFX_Ingame_PutDownGood.wav",
+                "Assets/Audio_use/Wao.mp3",
+                "Assets/Audio_use/perfect.mp3"
             ]
         },
         "scenes": [
@@ -463,12 +481,12 @@
             "logo": ""
         },
         "enableRealtimeShadows": false,
-        "enableLunaCompilerV2": false,
+        "enableLunaCompilerV2": true,
         "optimiseShaderVariantsExport": true,
         "enableMecanimWASM": true,
         "minify": true,
         "forceUncompressed": false,
-        "forceBase64": true,
+        "forceBase64": false,
         "genericCheck": true,
         "disableAntiAliasing": true,
         "preferWebGl2": false,
@@ -8996,20 +9014,428 @@
                 "excluded": true
             },
             {
-                "name": "Spine.AnimationStateAdapter",
+                "name": "HAVIGAME.ButtonFieldAttribute",
                 "excluded": true
             },
             {
-                "name": "Spine.UnityColor",
+                "name": "HAVIGAME.CategoryMenuAttribute",
                 "excluded": true
             },
             {
-                "name": "Spine.IHasRendererObject",
+                "name": "HAVIGAME.ConditionAttribute",
                 "excluded": true
             },
             {
-                "name": "IAmAnEmptyScriptJustToMakeCodelessProjectsCompileProperty",
+                "name": "HAVIGAME.DataFieldAttribute",
                 "excluded": true
+            },
+            {
+                "name": "HAVIGAME.DefineConditionAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.DefineSymbolsAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.FilePathAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.IndentAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.MaxFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.MinFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.PopupAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.RangeFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.SettingMenuAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.TextureFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "SharpJson.JsonDecoder",
+                "excluded": true
+            },
+            {
+                "name": "SharpJson.Lexer",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Timeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.AnimationStateData",
+                "excluded": true
+            },
+            {
+                "name": "Spine.BoneData",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ConstraintData",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Event",
+                "excluded": true
+            },
+            {
+                "name": "Spine.EventData",
+                "excluded": true
+            },
+            {
+                "name": "Spine.EventQueue",
+                "excluded": true
+            },
+            {
+                "name": "Spine.EventQueue.EventQueueEntry",
+                "excluded": true
+            },
+            {
+                "name": "Spine.HashSetExtensions",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Json",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Polygon",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Sequence",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SkeletonLoader",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SkeletonBinary.SkeletonInput",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SkeletonBounds",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SkeletonLoader.LinkedMesh",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Skin.SkinEntry",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.FollowLocationRigidbody",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.FollowLocationRigidbody2D",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.FollowSkeletonUtilityRootRotation",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.MathUtilities",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.WaitForSpineAnimation",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.WaitForSpineTrackEntryEnd",
+                "excluded": true
+            },
+            {
+                "name": "Spine.CurveTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.AnimationStateData.AnimationPairComparer",
+                "excluded": true
+            },
+            {
+                "name": "Spine.AttachmentTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.VertexAttachment",
+                "excluded": true
+            },
+            {
+                "name": "Spine.DrawOrderTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.EventTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.IkConstraint",
+                "excluded": true
+            },
+            {
+                "name": "Spine.IkConstraintData",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PathConstraint",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PathConstraintData",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SequenceTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Skin.SkinKeyComparer",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.WaitForSpineAnimationComplete",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.WaitForSpineAnimationEnd",
+                "excluded": true
+            },
+            {
+                "name": "Spine.CurveTimeline1",
+                "excluded": true
+            },
+            {
+                "name": "Spine.BoundingBoxAttachment",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ClippingAttachment",
+                "excluded": true
+            },
+            {
+                "name": "Spine.CurveTimeline2",
+                "excluded": true
+            },
+            {
+                "name": "Spine.DeformTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.IkConstraintTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PathAttachment",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PathConstraintMixTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.RGB2Timeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.RGBA2Timeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.RGBATimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.RGBTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TransformConstraintTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.AlphaTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PathConstraintPositionTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PathConstraintSpacingTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.RotateTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ScaleTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ScaleXTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ScaleYTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ShearTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ShearXTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.ShearYTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TranslateTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TranslateXTimeline",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TranslateYTimeline",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.EnumFlagsFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.FolderPathAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.IndentAttribute.IndentMode",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.InlineAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.LayerFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.ReadOnlyAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.SceneFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.SubclassAttribute",
+                "excluded": true
+            },
+            {
+                "name": "HAVIGAME.TagFieldAttribute",
+                "excluded": true
+            },
+            {
+                "name": "SharpJson.Lexer.Token",
+                "excluded": true
+            },
+            {
+                "name": "Spine.AttachmentType",
+                "excluded": true
+            },
+            {
+                "name": "Spine.BlendMode",
+                "excluded": true
+            },
+            {
+                "name": "Spine.EventQueue.EventType",
+                "excluded": true
+            },
+            {
+                "name": "Spine.MixBlend",
+                "excluded": true
+            },
+            {
+                "name": "Spine.MixDirection",
+                "excluded": true
+            },
+            {
+                "name": "Spine.PositionMode",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Property",
+                "excluded": true
+            },
+            {
+                "name": "Spine.RotateMode",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SequenceMode",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SkeletonBinary.Vertices",
+                "excluded": true
+            },
+            {
+                "name": "Spine.SpacingMode",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TextureFilter",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TextureWrap",
+                "excluded": true
+            },
+            {
+                "name": "Spine.TransformMode",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.SettingsTriState",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Unity.WaitForSpineAnimation.AnimationEventTypes",
+                "excluded": true
+            },
+            {
+                "name": "Spine.Pool$1.IPoolable",
+                "excluded": false
             }
         ],
         "unusedMethods": [
@@ -21322,18 +21748,6 @@
                     {
                         "name": "TrueForAll",
                         "excluded": true
-                    },
-                    {
-                        "name": "Wrap",
-                        "excluded": true
-                    },
-                    {
-                        "name": "Items#get",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Items#set",
-                        "excluded": false
                     }
                 ]
             },
@@ -22102,7 +22516,27 @@
                         "excluded": true
                     },
                     {
-                        "name": "ctor",
+                        "name": "packedWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "packedWidth#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "packedHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "packedHeight#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OriginalWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OriginalHeight#get",
                         "excluded": true
                     }
                 ]
@@ -22116,59 +22550,235 @@
                         "excluded": true
                     },
                     {
-                        "name": "ctor",
+                        "name": "inherits",
+                        "excluded": false
+                    },
+                    {
+                        "name": "TrackIndex#get",
                         "excluded": true
                     },
                     {
-                        "name": "addEvent",
+                        "name": "Animation#get",
                         "excluded": true
                     },
                     {
-                        "name": "removeEvent",
+                        "name": "Loop#get",
                         "excluded": true
                     },
                     {
-                        "name": "addStart",
+                        "name": "Loop#set",
                         "excluded": true
                     },
                     {
-                        "name": "removeStart",
+                        "name": "Delay#get",
                         "excluded": true
                     },
                     {
-                        "name": "addInterrupt",
+                        "name": "Delay#set",
                         "excluded": true
                     },
                     {
-                        "name": "removeInterrupt",
+                        "name": "TrackTime#get",
                         "excluded": true
                     },
                     {
-                        "name": "addEnd",
+                        "name": "TrackTime#set",
                         "excluded": true
                     },
                     {
-                        "name": "removeEnd",
+                        "name": "TrackEnd#get",
                         "excluded": true
                     },
                     {
-                        "name": "addDispose",
+                        "name": "TrackEnd#set",
                         "excluded": true
                     },
                     {
-                        "name": "removeDispose",
+                        "name": "TrackComplete#get",
                         "excluded": true
                     },
                     {
-                        "name": "addComplete",
+                        "name": "AnimationStart#get",
                         "excluded": true
                     },
                     {
-                        "name": "removeComplete",
+                        "name": "AnimationStart#set",
                         "excluded": true
                     },
                     {
-                        "name": "GetListener",
+                        "name": "AnimationEnd#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationEnd#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationLast#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationLast#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TimeScale#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TimeScale#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Alpha#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Alpha#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InterruptAlpha#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EventThreshold#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EventThreshold#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttachmentThreshold#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AttachmentThreshold#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DrawOrderThreshold#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DrawOrderThreshold#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Next#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Previous#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsComplete#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixTime#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixDuration#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixDuration#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixBlend#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixBlend#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixingFrom#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MixingTo#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HoldPrevious#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HoldPrevious#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Reverse#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Reverse#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShortestRotation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ShortestRotation#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsEmptyAnimation#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnStart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnInterrupt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ResetRotationDirections",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AllowImmediateQueue",
                         "excluded": true
                     }
                 ]
@@ -26036,8 +26646,32 @@
                         "excluded": true
                     },
                     {
-                        "name": "ctor",
+                        "name": "MakeClockwise",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IsClipping#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
                         "excluded": false
+                    },
+                    {
+                        "name": "ClipStart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClipEnd$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClipEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clip",
+                        "excluded": true
                     }
                 ]
             },
@@ -26075,6 +26709,102 @@
                     },
                     {
                         "name": "toString",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Data#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bone#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skeleton#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "A#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R2#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "R2#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G2#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "G2#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B2#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "B2#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HasSecondColor#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attachment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attachment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SequenceIndex#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SequenceIndex#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetToSetupPose",
                         "excluded": true
                     }
                 ]
@@ -36668,27 +37398,157 @@
                 ]
             },
             {
-                "className": "Spine.Ref$1",
+                "className": "Spine.AnimationStateData.AnimationPair",
                 "staticMethods": [],
                 "instanceMethods": [
                     {
-                        "name": "Value#get",
+                        "name": "getDefaultValue",
                         "excluded": true
                     },
                     {
-                        "name": "Value#set",
-                        "excluded": true
-                    },
-                    {
-                        "name": "v#get",
-                        "excluded": true
-                    },
-                    {
-                        "name": "v#set",
+                        "name": "$ctor1",
                         "excluded": true
                     },
                     {
                         "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.TextureRegion",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "OriginalWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OriginalHeight#get",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Attachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Pool$1",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Count#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Obtain",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Free",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Reset",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skin.SkinKey",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Triangulator",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "IsConcave",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PositiveArea",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Winding",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Triangulate",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Decompose",
                         "excluded": true
                     }
                 ]
@@ -36710,10 +37570,10 @@
         "rules": {
             "texture": {
                 "default": {
-                    "maxWidth": 512,
-                    "maxHeight": 512,
+                    "maxWidth": 256,
+                    "maxHeight": 256,
                     "format": "png32",
-                    "compression": "quantQuality",
+                    "compression": "quantSize",
                     "quality": 65,
                     "script": "",
                     "ext": ""
@@ -36920,8 +37780,8 @@
                         "name": "Assets/Game/Textures/Elements/items_size/Fast_Food_5.png"
                     },
                     {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
+                        "maxWidth": 256,
+                        "maxHeight": 256,
                         "format": "png32",
                         "compression": "none",
                         "quality": 65,
@@ -36930,24 +37790,14 @@
                         "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset"
                     },
                     {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
+                        "maxWidth": 256,
+                        "maxHeight": 256,
                         "format": "png32",
                         "compression": "none",
                         "quality": 65,
                         "script": "",
                         "ext": "",
                         "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
-                    },
-                    {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
-                        "format": "png32",
-                        "compression": "quantSize",
-                        "quality": 65,
-                        "script": "",
-                        "ext": "",
-                        "name": "Assets/Game/"
                     },
                     {
                         "maxWidth": 256,
@@ -38183,11 +39033,11 @@
                         "maxWidth": 512,
                         "maxHeight": 512,
                         "format": "png32",
-                        "compression": "quantQuality",
+                        "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/soldOUT.png"
+                        "name": "Assets/Game/Textures/Elements/Endless/"
                     },
                     {
                         "maxWidth": 128,
@@ -38293,11 +39143,11 @@
                         "maxWidth": 512,
                         "maxHeight": 512,
                         "format": "png32",
-                        "compression": "quantQuality",
+                        "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/frame.png"
+                        "name": "Assets/Game/Textures/Elements/Endless/Group 95.png"
                     },
                     {
                         "maxWidth": 128,
@@ -38480,14 +39330,14 @@
                         "name": "Assets/Game/Textures/VFX/TextCombo/pretty_stroke.png"
                     },
                     {
-                        "maxWidth": 256,
-                        "maxHeight": 256,
+                        "maxWidth": 512,
+                        "maxHeight": 512,
                         "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/button.png"
+                        "name": "Assets/Game/Textures/Elements/Endless/icon_tick 1.png"
                     },
                     {
                         "maxWidth": 256,
@@ -38537,7 +39387,7 @@
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/light1.png"
+                        "name": "Assets/Game/Textures/Elements/Endless/Group 96.png"
                     },
                     {
                         "maxWidth": 512,
@@ -38557,7 +39407,7 @@
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/Textures/light2.png"
+                        "name": "Assets/Game/Textures/Elements/Endless/fr_TimeEndless 1.png"
                     },
                     {
                         "maxWidth": 256,
@@ -38568,6 +39418,46 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Textures/assets_playbleads/icon_game.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Textures/"
+                    },
+                    {
+                        "maxWidth": 64,
+                        "maxHeight": 64,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/Endless/light 1.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/"
                     }
                 ]
             },
@@ -38771,6 +39661,66 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Audios/SoundFX/Gameplay/cool.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 16,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/Music/SFX_UI_BGM_CUT.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 32,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Audio_use/SFX_UI_BGM_CUT.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 64,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Audio_use/lose.wav"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 64,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Audio_use/merge.wav"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 64,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Audio_use/unbili.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 64,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Audio_use/Amazing.mp3"
                     }
                 ]
             },
