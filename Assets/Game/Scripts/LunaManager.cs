@@ -10,12 +10,27 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
-    [LunaPlaygroundField("Background Color")] public Color BgColor;
-    public SpriteRenderer backGround;
+    //[LunaPlaygroundField("Background Color")] public Color BgColor;
+    //public SpriteRenderer backGround;
+    //---------------------------------
+    [LunaPlaygroundField("TimeDrop")] public float timeDropFinal;
+    [LunaPlaygroundField("ColorBG")] public Color colorBG;
+    [LunaPlaygroundAsset("BG")] public Texture2D texture2D;
+    public RawImage rawImageBG;
+    //---------------------------------
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        // backGround.color = BgColor;
+        SetupField();
+    }
+    public void SetupField()
+    {
+        rawImageBG.texture = texture2D;
+        rawImageBG.color = colorBG;
+        // rawImageTable.texture = textureTable;
+        // rawImageTable.color = colorTable;
+        // imgRawLogoGame.texture = logoGame;
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
@@ -31,7 +46,7 @@ public class LunaManager : MonoBehaviour
         EndCard.SetActive(false);
         WinCard.SetActive(false);
         StartCard.SetActive(true);
-        Invoke(nameof(ShowEndCard), 30f);
+        Invoke(nameof(ShowEndCard), timeDropFinal);
     }
 
     public void PauseGameplay()
@@ -48,7 +63,7 @@ public class LunaManager : MonoBehaviour
 
     public void HideStartCard()
     {
-        if (Tutorial!=null)
+        if (Tutorial != null)
         {
             Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
@@ -94,5 +109,5 @@ public class LunaManager : MonoBehaviour
         Luna.Unity.Playable.InstallFullGame();
     }
 
-    
+
 }
