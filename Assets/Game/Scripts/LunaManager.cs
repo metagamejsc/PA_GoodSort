@@ -10,6 +10,7 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
+    [LunaPlaygroundField("Number Sold Out")] public int numberSoldOut;
     //[LunaPlaygroundField("Background Color")] public Color BgColor;
     //public SpriteRenderer backGround;
     //---------------------------------

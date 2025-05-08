@@ -1179,6 +1179,10 @@ PrefabInstance:
       propertyPath: bounds.m_Extent.y
       value: 7.05
       objectReference: {fileID: 0}
+    - target: {fileID: 3025498326170856538, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4302588366896773032, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: m_Name
       value: Level_2
@@ -2423,8 +2427,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   isCreativeEnd: 0
   countMove: 15
-  elementGroup: 1,9
+  elementGroup: 11,12
   elementSets: 32
+  numberSoldOut: 10
   timeDropFinal: 30
   colorBG: {r: 1, g: 1, b: 1, a: 1}
   texture2D: {fileID: 2800000, guid: b2c26b2b7690e9049806aca0908a159d, type: 3}
