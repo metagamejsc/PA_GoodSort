@@ -1,6 +1,5 @@
 
 using DevAnh;
-using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -15,7 +14,8 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
     [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
     public float currentTime = 30;
-    public TextMeshProUGUI txtTime;
+    //public TextMeshProUGUI txtTime;
+    public Text txtTime;
     public SpriteRenderer backGround;
     public bool canMove = false;
     private void Awake()

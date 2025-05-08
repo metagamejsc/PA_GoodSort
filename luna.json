@@ -313,7 +313,8 @@
                 "Assets/Game/Textures/Elements/items_size/Toy_Store_1.png",
                 "Assets/Game/Textures/Elements/items_size/Cute_Animal_8.png",
                 "Assets/Game/Textures/Elements/items_size/Beauty_1.png",
-                "Assets/Game/Textures/Elements/items_size/Cute_Animal_7.png"
+                "Assets/Game/Textures/Elements/items_size/Cute_Animal_7.png",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -9489,7 +9490,7 @@
                     },
                     {
                         "name": "parseInt",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "tryParseInt",
@@ -36709,7 +36710,7 @@
                     "maxWidth": 512,
                     "maxHeight": 512,
                     "format": "png32",
-                    "compression": "quantQuality",
+                    "compression": "quantSize",
                     "quality": 65,
                     "script": "",
                     "ext": ""
@@ -36936,14 +36937,14 @@
                         "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
                     },
                     {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
+                        "maxWidth": 256,
+                        "maxHeight": 256,
                         "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/"
+                        "name": "Assets/Game/Textures/"
                     },
                     {
                         "maxWidth": 256,
@@ -38767,6 +38768,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Audios/SoundFX/Gameplay/cool.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 32,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/Music/SFX_UI_BGM_CUT.ogg"
                     }
                 ]
             },
