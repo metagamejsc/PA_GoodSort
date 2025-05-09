@@ -369,8 +369,8 @@
                 "Assets/Game/Data/Elements/Element 8 30.asset",
                 "Assets/Game/Data/Elements/Element 8 23.asset",
                 "Assets/Game/Data/Elements/Element 8 31.asset",
-                "Assets/Game/Audios/Music/SFX_UI_BGM_new.ogg",
-                "Assets/Game/Spines/UI/InGame/CellLock/lock.png"
+                "Assets/Game/Spines/UI/InGame/CellLock/lock.png",
+                "Assets/Game/Audios/Music/SFX_UI_BGM_new.ogg"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -378,7 +378,6 @@
                 "Assets/Game/Resources/ElementDatabase.asset",
                 "Assets/Game/Prefabs/VFX/BasicZoneGreen.prefab",
                 "Assets/Game/Resources/ConfigDatabase.asset",
-                "Assets/Game/Audios/Music/SFX_UI_BGM_new.ogg",
                 "Assets/Game/Resources/Games/Elements/Element 9 7.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 9 1.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 9 11.prefab",
@@ -19725,7 +19724,7 @@
                     },
                     {
                         "name": "material#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -19745,7 +19744,7 @@
                     },
                     {
                         "name": "color#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
@@ -20219,11 +20218,11 @@
                     },
                     {
                         "name": "texture#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "uvRect#get",
@@ -20243,7 +20242,7 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -20251,11 +20250,11 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDidApplyAnimationProperties",
@@ -20263,7 +20262,7 @@
                     },
                     {
                         "name": "ConfigureForEntity",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -35474,6 +35473,10 @@
                     {
                         "name": "SetArray",
                         "excluded": false
+                    },
+                    {
+                        "name": "SetupField",
+                        "excluded": false
                     }
                 ]
             },
@@ -37568,14 +37571,14 @@
                         "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
                     },
                     {
-                        "maxWidth": 512,
-                        "maxHeight": 512,
+                        "maxWidth": 256,
+                        "maxHeight": 256,
                         "format": "png32",
                         "compression": "quantSize",
                         "quality": 65,
                         "script": "",
                         "ext": "",
-                        "name": "Assets/Game/"
+                        "name": "Assets/Game/Textures/Elements/"
                     },
                     {
                         "maxWidth": 256,
@@ -37879,6 +37882,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Audios/SoundFX/Gameplay/perfect.mp3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 32,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Audio/Sound ingame.MP3"
                     }
                 ]
             },
