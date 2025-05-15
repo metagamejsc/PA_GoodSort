@@ -439,7 +439,11 @@
                 "Assets/Game/Resources/Games/Elements/Element 12 10.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 13 13.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 11 13.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 13 5.prefab"
+                "Assets/Game/Resources/Games/Elements/Element 13 5.prefab",
+                "Assets/Game/Spines/UI/InGame/CellLock/lock.png",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+                "Assets/Game/Textures/UI/clock_box/0.Demo.png",
+                "Assets/Game/Audios/SoundFX/Gameplay/SFX_Ingame_Confetti.ogg"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -582,7 +586,23 @@
                 "Assets/Game/Resources/Games/Elements/Element 1 5.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 4.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 20.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 1 19.prefab"
+                "Assets/Game/Resources/Games/Elements/Element 1 19.prefab",
+                "Assets/Audio/lose.wav",
+                "Assets/Audio/unbili.mp3",
+                "Assets/Audio/Amazing.mp3",
+                "Assets/Audio/tap.wav",
+                "Assets/Audio/Pretty.mp3",
+                "Assets/Audio/awsome.mp3",
+                "Assets/Audio/pick.wav",
+                "Assets/Audio/Bravo.mp3",
+                "Assets/Audio/good.mp3",
+                "Assets/Audio/Great.mp3",
+                "Assets/Audio/cool.mp3",
+                "Assets/Audio/merge.wav",
+                "Assets/Audio/SFX_Ingame_PutDownGood.wav",
+                "Assets/Audio/Wao.mp3",
+                "Assets/Audio/Sound ingame.MP3",
+                "Assets/Audio/perfect.mp3"
             ]
         },
         "scenes": [
@@ -37486,6 +37506,186 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_18.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_20.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_9.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_4.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_15.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/VFX/Fx/Glow.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_19.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_16.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_21.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_21.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_19.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_2.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_17.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_4.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_25.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/items_size/Convenience_8.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_22.png"
+                    },
+                    {
+                        "maxWidth": 256,
+                        "maxHeight": 256,
+                        "format": "png32",
+                        "compression": "quantSize",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Elements/new_item/Easter_3.png"
                     }
                 ]
             },
@@ -37525,7 +37725,7 @@
                         "startTime": "00:00.000",
                         "endTime": "00:30.000",
                         "lengthInSeconds": 30.0,
-                        "bitrate": 128,
+                        "bitrate": 32,
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Audios/SoundFX/Gameplay/SFX_Ingame_Confetti.ogg"
@@ -37545,10 +37745,20 @@
                         "startTime": "00:00.000",
                         "endTime": "00:30.000",
                         "lengthInSeconds": 30.0,
-                        "bitrate": 64,
+                        "bitrate": 32,
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Audios/Sound ingame.MP3"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:00.000",
+                        "endTime": "00:30.000",
+                        "lengthInSeconds": 0.0,
+                        "bitrate": 128,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/SoundFX/Gameplay/merge.wav"
                     }
                 ]
             },
