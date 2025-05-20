@@ -116,18 +116,6 @@ MonoBehaviour:
     - UNITY_UI_CLIP_RECT
     - OUTLINE_ON
     - UNDERLAY_ON
-  - shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 2
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
   - shader: {fileID: 4800000, guid: 1e8a610c9e01c3648bac42585e5fc676, type: 3}
     passType: 0
     passId: 0
@@ -174,6 +162,18 @@ MonoBehaviour:
     upToDate: 1
     keywords:
     - PIXELSNAP_ON
+  - shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 1
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 2
+    passId: 1
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
   - shader: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
     passId: 0
@@ -356,7 +356,7 @@ MonoBehaviour:
     - OUTLINE_ON
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 2690
+  version: 2766
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0
