@@ -1017,7 +1017,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8689422748471975712, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8772698725683154466, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
       propertyPath: m_Mass
@@ -3252,6 +3252,17 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 4}
   m_SizeDelta: {x: 100, y: 100}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1557420999 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 1735092597081597693, guid: 09a3db909d4044c429906cc2a6d0ed4f, type: 3}
+  m_PrefabInstance: {fileID: 592045804}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89b739b8442508f47a9a2da6bd9de85e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1597664578
 GameObject:
   m_ObjectHideFlags: 0
@@ -4406,7 +4417,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   mainCamera: {fileID: 519420031}
   widthRange: {x: -0.1, y: 1.1}
-  heightRange: {x: 0.03, y: 1.13}
+  heightRange: {x: 0.06, y: 1}
   center: {x: -3, y: 1.51, z: 0.5}
   extent: {x: 7.1, y: 4.11, z: 2}
 --- !u!1 &2124961568
@@ -43991,6 +44002,7 @@ MonoBehaviour:
   - {fileID: 2953647839031912152}
   - {fileID: 337641623431058825}
   - {fileID: 7235094153611883187}
+  - {fileID: 1557420999}
   - {fileID: 5251579026975252846}
   - {fileID: 7157602954115365189}
   - {fileID: 6751092147615703502}
