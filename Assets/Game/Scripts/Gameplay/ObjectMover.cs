@@ -11,6 +11,10 @@ public class ObjectMover : MonoBehaviour
     [SerializeField] private float startPositionDown = -10f;
     [SerializeField] private float endPositionDown = 10f;
 
+    void Start()
+    {
+        moveSpeed = LunaManager.ins.speedMoveRow;
+    }
     private void Update()
     {
         // Move up objects
