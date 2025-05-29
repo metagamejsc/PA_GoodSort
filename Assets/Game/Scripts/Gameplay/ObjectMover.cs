@@ -19,7 +19,7 @@ public class ObjectMover : MonoBehaviour
             if (obj != null)
             {
                 obj.transform.Translate(Vector3.up * moveSpeed * Time.deltaTime);
-                if (obj.transform.position.y <= endPositionUp)
+                if (obj.transform.position.y >= endPositionUp)
                 {
                     Vector3 pos = obj.transform.position;
                     pos.y = startPositionUp;
@@ -34,7 +34,7 @@ public class ObjectMover : MonoBehaviour
             if (obj != null)
             {
                 obj.transform.Translate(Vector3.down * moveSpeed * Time.deltaTime);
-                if (obj.transform.position.y >= endPositionDown)
+                if (obj.transform.position.y <= endPositionDown)
                 {
                     Vector3 pos = obj.transform.position;
                     pos.y = startPositionDown;
