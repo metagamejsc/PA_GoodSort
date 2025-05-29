@@ -4238,8 +4238,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   mainCamera: {fileID: 519420031}
-  widthRange: {x: 0, y: 1}
-  heightRange: {x: 0, y: 1.1}
+  widthRange: {x: -0.01, y: 1.33}
+  heightRange: {x: 0, y: 1}
   center: {x: -3, y: 1.51, z: 0.5}
   extent: {x: 7.1, y: 4.11, z: 2}
 --- !u!1 &9210372293714106
@@ -5263,7 +5263,7 @@ MonoBehaviour:
   - {fileID: 2281405540400239596}
   extensions: []
   soldOut: {fileID: 8793041685873523075}
-  settings: 02000000
+  settings: 0100000001000000
 --- !u!4 &338614085311082789
 Transform:
   m_ObjectHideFlags: 0
@@ -7527,10 +7527,7 @@ MonoBehaviour:
     m_Center: {x: 1.5, y: 10.5, z: 0.5}
     m_Extent: {x: 6.05, y: 10.049999, z: 1}
   layerSettings:
-  - sets: a2010000a50100009d010000a30100009801000093010000a60100009c010000960100009a010000940100009b0100009f010000a1010000a001000092010000
-  - sets: 99010000910100009e0100009701000095010000a40100009f0100009601000093010000
-  - sets: a2010000a10100009a010000a4010000
-  - sets: 97010000
+  - sets: 950100009a0100009d010000a6010000a1010000940100009b010000970100009e010000a30100009101000096010000a2010000930100009c010000a5010000a0010000a401000099010000
 --- !u!4 &1055707233927478485
 Transform:
   m_ObjectHideFlags: 0
@@ -8969,7 +8966,7 @@ MonoBehaviour:
   - {fileID: 1069576309576246847}
   extensions: []
   soldOut: {fileID: 7744471102636444752}
-  settings: 0300000001000000
+  settings: 02000000
 --- !u!1 &1588766709818776019
 GameObject:
   m_ObjectHideFlags: 0
@@ -10920,7 +10917,7 @@ MonoBehaviour:
   - {fileID: 383395800648747604}
   extensions: []
   soldOut: {fileID: 6988494669320609851}
-  settings: 0200000003000000
+  settings: 020000000100000001000000
 --- !u!224 &2186733329016192253
 RectTransform:
   m_ObjectHideFlags: 0
@@ -12463,7 +12460,7 @@ MonoBehaviour:
   - {fileID: 4484392388998434503}
   extensions: []
   soldOut: {fileID: 6599398039942390952}
-  settings: 0100000002000000
+  settings: 0200000001000000
 --- !u!224 &2683486356621860974
 RectTransform:
   m_ObjectHideFlags: 0
@@ -13035,7 +13032,7 @@ MonoBehaviour:
   - {fileID: 3732463982072524371}
   extensions: []
   soldOut: {fileID: 6224650490911917116}
-  settings: 0300000001000000
+  settings: 02000000
 --- !u!4 &2943016321221938330
 Transform:
   m_ObjectHideFlags: 0
@@ -13115,7 +13112,7 @@ MonoBehaviour:
   - {fileID: 3745818462271594685}
   extensions: []
   soldOut: {fileID: 6221112212154944210}
-  settings: 010000000300000002000000
+  settings: 0100000002000000
 --- !u!4 &2964057010213582836
 Transform:
   m_ObjectHideFlags: 0
@@ -14397,7 +14394,7 @@ MonoBehaviour:
   - {fileID: 3836484777993681350}
   extensions: []
   soldOut: {fileID: 5806239462297621417}
-  settings: 02000000
+  settings: 01000000
 --- !u!1 &3339102525396235952
 GameObject:
   m_ObjectHideFlags: 0
@@ -14449,7 +14446,7 @@ MonoBehaviour:
   - {fileID: 3866583437150512963}
   extensions: []
   soldOut: {fileID: 5766537945013587244}
-  settings: 01000000010000000200000003000000
+  settings: 0200000001000000
 --- !u!4 &3365047440225912202
 Transform:
   m_ObjectHideFlags: 0
@@ -18688,7 +18685,7 @@ MonoBehaviour:
   - {fileID: 6474974673181186709}
   extensions: []
   soldOut: {fileID: 4356596828645814522}
-  settings: 0100000001000000
+  settings: 0200000001000000
 --- !u!65 &4829808567128426269
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -22006,7 +22003,7 @@ MonoBehaviour:
   - {fileID: 5424093251204067063}
   extensions: []
   soldOut: {fileID: 3380029044082328728}
-  settings: 0100000003000000
+  settings: 0200000002000000
 --- !u!1 &5783518041474156732
 GameObject:
   m_ObjectHideFlags: 0
@@ -25200,7 +25197,7 @@ MonoBehaviour:
   - {fileID: 4954047890122465781}
   extensions: []
   soldOut: {fileID: 2408958362149358490}
-  settings: 030000000100000001000000
+  settings: 0300000001000000
 --- !u!114 &6901776325530330207
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -27017,7 +27014,7 @@ MonoBehaviour:
   - {fileID: 8945570287898701507}
   extensions: []
   soldOut: {fileID: 1840576232746828972}
-  settings: 0200000001000000
+  settings: 02000000
 --- !u!4 &7432221913105382523
 Transform:
   m_ObjectHideFlags: 0
@@ -28185,7 +28182,7 @@ MonoBehaviour:
   - {fileID: 8646707514858842451}
   extensions: []
   soldOut: {fileID: 1319906805765620540}
-  settings: 0100000001000000
+  settings: 01000000
 --- !u!4 &7855452847643617804
 Transform:
   m_ObjectHideFlags: 0
@@ -31736,7 +31733,7 @@ MonoBehaviour:
   - {fileID: 7383462633172847648}
   extensions: []
   soldOut: {fileID: 277343794959492687}
-  settings: 01000000
+  settings: 03000000
 --- !u!33 &9063614416287882681
 MeshFilter:
   m_ObjectHideFlags: 0
