@@ -86,6 +86,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     private void Awake()
     {
+
         /*foreach (Cell cell in cells) {
             cell.Initialize();
         }
@@ -93,7 +94,80 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
         CameraController.Instance.UpdateCamera(generator.Bounds);*/
     }
+    Sequence sequence;
+    public void ButtonHammer()
+    {
+        //animate hammer
+        //LunaManager.ins.AnimationBooster();
+        List<ElementPosition> result = LevelHelper.FindCompleteRandomSets(cells, 1);
+        sequence = DOTween.Sequence();
+        //sequence.AppendInterval(2f);
+        // Add scale animation for each element in result
+        foreach (var elementPos in result)
+        {
+            Cell cell = elementPos.Cell;
+            int layer = elementPos.Layer;
+            int index = elementPos.Index;
+            int element = elementPos.Element;
+            Slot slot = cell.Slots[elementPos.Index];
+            float timeTween = 0.5f;
 
+
+            if (layer == 0)
+            {
+                Vector3 originalPosition = slot.transform.position;
+                Vector3 originalScale = slot.transform.localScale;
+                sequence.Join(
+                              DOTween.Sequence()
+                                  .Join(slot.View.Container.DOScale(new Vector3(1.2f, 1.2f, 1.2f), timeTween).SetEase(Ease.OutBack))
+                                  .Join(slot.View.Container.DOMoveY(slot.View.Container.position.y - 1f, timeTween).SetEase(Ease.InBack))
+                                  .Join(slot.View.Container.DOMoveZ(slot.View.Container.position.z - 4f, timeTween).SetEase(Ease.InBack))
+                                  .AppendCallback(() =>
+                                                      {
+                                                          // Reset position and scale
+                                                          slot.View.Container.position = originalPosition;
+                                                          slot.View.Container.localScale = originalScale;
+                                                      })
+                               );
+            }
+            else
+            {
+                Vector3 originalPosition = slot.transform.position;
+                Vector3 originalScale = slot.transform.localScale;
+                sequence.Join(
+                              DOTween.Sequence()
+                                  .Join(slot.PendingView.Container.DOScale(new Vector3(1.2f, 1.2f, 1.2f), timeTween).SetEase(Ease.OutBack))
+                                  .Join(slot.PendingView.Container.DOMoveY(slot.PendingView.Container.position.y - 1f, timeTween).SetEase(Ease.InBack))
+                                  .Join(slot.PendingView.Container.DOMoveZ(slot.PendingView.Container.position.z - 4f, timeTween).SetEase(Ease.InBack))
+                                  .AppendCallback(() =>
+                                                      {
+                                                          // Reset position and scale
+                                                          slot.PendingView.Container.position = originalPosition;
+                                                          slot.PendingView.Container.localScale = originalScale;
+                                                      })
+                                              );
+            }
+
+        }
+
+        sequence.OnComplete(() =>
+        {
+            LunaManager.ins.skeHammer.gameObject.SetActive(false);
+
+            LevelHelper.RemoveElements(cells, result).ToArray();
+        });
+
+
+
+    }
+    void OnDestroy()
+    {
+        if (sequence != null)
+        {
+            DOTween.Kill(sequence);
+        }
+
+    }
     private void Start()
     {
         LoadLevelOption levelOption = LoadLevelOption.Create(1, null, null);
@@ -613,6 +687,9 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
             isResolving = false;
 
             onCompleteAnimReslove?.Invoke();
+            //Add Score
+            ScoreManager.instance.AddScore(1, cell.transform);
+            //print("trans" + cell.transform.localPosition);
             CheckWinLose();
         });
     }

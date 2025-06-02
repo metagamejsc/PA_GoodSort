@@ -1,4 +1,5 @@
 using System.Collections;
+using Spine.Unity;
 using UnityEngine;
 using UnityEngine.UI;
 using Random = UnityEngine.Random;
@@ -17,6 +18,8 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("ColorBG")] public Color colorBG;
     [LunaPlaygroundAsset("BG")] public Texture2D texture2D;
     public RawImage rawImageBG;
+    public SkeletonGraphic skeHammer;
+    public ClassicLevelController classicLevelController;
     //---------------------------------
     private void Awake()
     {
@@ -107,6 +110,23 @@ public class LunaManager : MonoBehaviour
     {
         Debug.Log("Click end card");
         Luna.Unity.Playable.InstallFullGame();
+    }
+    public void HammerBooster()
+    {
+        skeHammer.transform.gameObject.SetActive(true);
+        skeHammer.AnimationState.SetAnimation(0, "hammer_pink", false);
+        Invoke(nameof(DelayButtonHammer), 1f);
+        // skeHammer.pla ("hammer_pink", false, () =>
+        //         {
+        //             //skeHammer.PlayAnimation("Idle", true);
+        //         });
+    }
+    void DelayButtonHammer()
+    {
+        if (classicLevelController != null)
+        {
+            classicLevelController.ButtonHammer();
+        }
     }
 
 
