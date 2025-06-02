@@ -14,6 +14,7 @@ using UnityEditor;
 
 public class LevelGenerator : MonoBehaviour {
     [SerializeField] private Tilemap cellTilemap;
+    [SerializeField] public float Ymax, Xmax;
     [SerializeField] private Transform elementsContainer;
     [SerializeField] private Transform background;
     [Header("[Difficulty]")]
@@ -83,6 +84,8 @@ public class LevelGenerator : MonoBehaviour {
 
             Vector3 center;
             Vector3 size;
+            Ymax = yMax;
+            Xmax = xMax;
             switch (generateSettings.generateType)
             {
                 case GenerateType.Standard:

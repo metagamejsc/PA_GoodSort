@@ -9,10 +9,11 @@ public class ElementItem : MonoBehaviour {
     public static readonly int baseColorHash = Shader.PropertyToID("_BaseColor");
 
     [SerializeField] private MeshRenderer meshRenderer;
-    [SerializeField] private SpriteRenderer spriteRenderer;
+    [SerializeField] public SpriteRenderer spriteRenderer;
     [SerializeField] private SpriteRenderer shader;
     [SerializeField] bool is3D = false;
 
+    
     private Tween scaleTween;
     private Tween moveTween;
 
