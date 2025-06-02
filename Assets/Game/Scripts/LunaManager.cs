@@ -16,7 +16,7 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
     public RawImage imgRawLogoGame;
     public float currentTime = 30;
-    public int numberSoldOut = 5;
+    [LunaPlaygroundField("Num Sold Out")] public int numberSoldOut = 5;
     public Text txtTime;
     private void Awake()
     {
