@@ -155,6 +155,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
             LunaManager.ins.skeHammer.gameObject.SetActive(false);
 
             LevelHelper.RemoveElements(cells, result).ToArray();
+            LunaManager.ins.Tutorial.gameObject.SetActive(true);
         });
 
 
