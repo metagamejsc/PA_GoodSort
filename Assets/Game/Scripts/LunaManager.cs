@@ -126,6 +126,8 @@ public class LunaManager : MonoBehaviour
         if (classicLevelController != null)
         {
             classicLevelController.ButtonHammer();
+            //vfx
+            AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.Hammer.audios[0]);
         }
     }
 

@@ -19,10 +19,11 @@ public class ConfigDatabase : Database<ConfigDatabase>
         [Header("[Music]")]
         public GameAudio victory;
         public GameAudio lose;
+        public GameAudio Hammer;
 
         [Header("UI")]
         public GameAudio buttonPress;
-        
+
         [Header("Ingame")]
         public GameAudio pickElement;
         public GameAudio dropElement;
@@ -116,5 +117,5 @@ public class ConfigDatabase : Database<ConfigDatabase>
             }
         }
     }
-    
+
 }
