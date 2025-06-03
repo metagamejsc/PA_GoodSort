@@ -111,11 +111,20 @@ public class LunaManager : MonoBehaviour
         Debug.Log("Click end card");
         Luna.Unity.Playable.InstallFullGame();
     }
+    bool isHammer = false;
     public void HammerBooster()
     {
+        if (isHammer)
+        {
+            return;
+        }
+        isHammer = true;
         skeHammer.transform.gameObject.SetActive(true);
         skeHammer.AnimationState.SetAnimation(0, "hammer_pink", false);
+        //vfx
+        AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.Hammer.audios[0]);
         Invoke(nameof(DelayButtonHammer), 1f);
+        Invoke(nameof(DelayIsHammer), 5f);
         // skeHammer.pla ("hammer_pink", false, () =>
         //         {
         //             //skeHammer.PlayAnimation("Idle", true);
@@ -127,8 +136,12 @@ public class LunaManager : MonoBehaviour
         {
             classicLevelController.ButtonHammer();
             //vfx
-            AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.Hammer.audios[0]);
+            //AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.Hammer.audios[0]);
         }
+    }
+    void DelayIsHammer()
+    {
+        isHammer = false;
     }
 
 
