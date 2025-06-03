@@ -85,7 +85,16 @@ public class Slot : DragItem {
             onCompleted?.Invoke();
         }
     }
-
+    public void PlayCompleteMoveAnimation(Vector3 pos,Action onCompleted = null) {
+        if (view != null && view.Instance != null) {
+            view.Instance.Move(pos, 0.5f, 0.1f, Ease.Linear, false, () =>
+            {
+                onCompleted?.Invoke();
+            });
+        } else {
+            onCompleted?.Invoke();
+        }
+    }
     public void CompletedElement(int combo) {
         ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position + offsetVfx, Quaternion.identity);
         //ConfigDatabase.Instance.VfxConfig.merge.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);

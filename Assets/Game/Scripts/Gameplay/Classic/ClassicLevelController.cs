@@ -317,9 +317,17 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                 } else if (hitSlot.IsEmpty) {
 
                 } else if (!hitSlot.IsEmpty && !hitSlot.Cell.IsLocked) {
-                    if (AvatarTaskManager.Instance.CheckFillTarget(hitSlot.View.Data.Id))
+                    ConfigDatabase.Instance.AudioConfig.pickElement.Play();
+                    if (AvatarTaskManager.Instance.CheckFillTarget(hitSlot.View.Data.Id,out AvatarTask avatarTask))
                     {
-                        hitSlot.DestroyElement();
+                        hitSlot.View.Instance.spriteRenderer.sortingOrder = 5;
+                        
+                        hitSlot.transform.DOMove(avatarTask.transform.position, 0.3f).OnComplete(() =>
+                        {
+                            ConfigDatabase.Instance.AudioConfig.dropElement.Play();
+                            hitSlot.DestroyElement();
+                            avatarTask.RemoveTaskData();
+                        });
                     }
                     /*draggingSlot = hitSlot;
                     highlightSlot = draggingSlot;

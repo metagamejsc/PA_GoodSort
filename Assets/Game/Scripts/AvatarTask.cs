@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using DG.Tweening;
 using HAVIGAME;
 using TMPro;
 using UnityEngine;
@@ -10,6 +11,7 @@ public class AvatarTask : MonoBehaviour
     public List<TaskData> taskDataList=new List<TaskData>();
     public List<Image> lstImage;
     public List<TextMeshProUGUI> lstQlt;
+    public List<GameObject> tickObjects;
     public void Init()
     {
         for (int i = 0; i < taskDataList.Count; i++)
@@ -23,7 +25,7 @@ public class AvatarTask : MonoBehaviour
         }
     }
 
-    public bool FillItem(int id)
+    public bool FillItem(int id,float timeDelay=0)
     {
         for (int i = 0; i < taskDataList.Count; i++)
         {
@@ -33,7 +35,10 @@ public class AvatarTask : MonoBehaviour
                 UpdateText();
                 if (taskDataList[i].qlt <= 0)
                 {
-                    RemoveTaskData(i);
+                    tickObjects[i].SetActive(true);
+                    taskDataList.RemoveAt(i);
+                    lstImage.RemoveAt(i);
+                    lstQlt.RemoveAt(i);
                 }
                 return true;
             }
@@ -49,22 +54,22 @@ public class AvatarTask : MonoBehaviour
         }
     }
 
-    public void RemoveTaskData(int i)
+    public void RemoveTaskData()
     {
-        taskDataList.RemoveAt(i);
-        lstImage.RemoveAt(i);
-        lstQlt.RemoveAt(i);
         if (taskDataList.Count == 0)
-        {
-            TaskComplete();
-            AvatarTaskManager.Instance.avatarTasks.RemoveAt(this.transform.GetSiblingIndex());
-            Destroy(gameObject);
-        }
+            {
+                TaskComplete();
+            }
     }
 
     public void TaskComplete()
     {
-        
+        AvatarTaskManager.Instance.avatarTasks.RemoveAt(this.transform.GetSiblingIndex());
+        ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position, Quaternion.identity);
+        transform.DOScale(Vector3.zero, 0.3f).OnComplete(() =>
+        {
+            Destroy(gameObject);
+        });
     }
 }
 [System.Serializable]

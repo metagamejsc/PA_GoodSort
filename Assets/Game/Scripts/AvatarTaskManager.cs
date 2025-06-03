@@ -22,10 +22,11 @@ public class AvatarTaskManager : MonoBehaviour
     public Transform transSpawnAvatarTask;
     public Transform posSpawnAvatarTask;
     public Dictionary<int,int> taskDataListLayer;
-    
-    private Utility.Random.ShuffleBag<ElementData> bag;
-    
+
     public List<AvatarTask> avatarTasks;
+    public RectTransform posLineUpAvatarTask;
+    private RectTransform canvasRect;
+    public Canvas canvas;
     
     public void InitTask()
     {
@@ -56,33 +57,27 @@ public class AvatarTaskManager : MonoBehaviour
             Debug.Log($"Group: {VARIABLE.Key}, Count: {VARIABLE.Value}");
         }
         
-        bag = new Utility.Random.ShuffleBag<ElementData>(ElementDatabase.Instance.GetCount());
-        foreach (var item in ElementDatabase.Instance.GetAll()) {
-            int itemGroup = item.Id / 100;
-
-            if (System.Array.FindIndex(group, group => group == itemGroup) != -1) {
-                bag.Add(item);
-            }
-        }
+        
     }
 
     private void Start()
     {
-        
+        canvasRect = canvas.GetComponent<RectTransform>();
         StartCoroutine(SpawnAvatarTask());
     }
 
-    public bool CheckFillTarget(int id)
+    public bool CheckFillTarget(int id,out AvatarTask avatarTask)
     {
         Debug.LogWarning(id);
         for (int i = 0; i < avatarTasks.Count; i++)
         {
             if (avatarTasks[i].FillItem(id))
             {
+                avatarTask= avatarTasks[i];
                 return true;
             }
         }
-
+        avatarTask = null;
         return false;
     }
     public IEnumerator IeSpawmAvatarTask()
@@ -129,12 +124,28 @@ public class AvatarTaskManager : MonoBehaviour
     IEnumerator SpawnAvatarTask()
     {
         yield return new WaitForSeconds(1);
+        
+        Vector3 worldObject = new Vector3(classicLevelController.Generator.Bounds.center.x, classicLevelController.Generator.Ymax, 0);
+        if (worldObject != null && posLineUpAvatarTask != null)
+        {
+            Vector2 screenPos = Camera.main.WorldToScreenPoint(worldObject);
+            Vector2 anchoredPos;
 
+            // Chuyển từ screen space sang local position của canvas
+            RectTransformUtility.ScreenPointToLocalPointInRectangle(
+                canvasRect,
+                screenPos,
+                canvas.worldCamera,
+                out anchoredPos);
+
+            // Gán trực tiếp vào anchoredPosition
+            posLineUpAvatarTask.anchoredPosition = anchoredPos;
+        }
+        
         InitTask();
+        
         while (HasAvailableTasks(taskDataListLayer))
         {
-            yield return new WaitForSeconds(timeSpawn);
-
             AvatarTask avatarTask = Instantiate(avatarTaskPrefab, posSpawnAvatarTask.position,Quaternion.identity,transSpawnAvatarTask);
             int amountToTake = Random.Range(1, 4); // Muốn lấy 1–3 nhiệm vụ mỗi lần
 
@@ -153,6 +164,7 @@ public class AvatarTaskManager : MonoBehaviour
 
             avatarTask.Init();
             avatarTasks.Add(avatarTask);
+            yield return new WaitForSeconds(timeSpawn);
         }
 
         Debug.Log("Không còn nhiệm vụ khả dụng.");
