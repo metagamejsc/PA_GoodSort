@@ -9,7 +9,9 @@ public class LunaManager : MonoBehaviour
 {
     public static LunaManager ins;
     public bool isCreativeEnd = false;
+    public int currentMove = 0;
     [LunaPlaygroundField("Move")] public int countMove;
+    [LunaPlaygroundField("Speed LineMoving")]public float speedLineMoving;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     [LunaPlaygroundField("Background Color")] public Color BgColor;
@@ -26,6 +28,8 @@ public class LunaManager : MonoBehaviour
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
+    
+
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -54,6 +58,14 @@ public class LunaManager : MonoBehaviour
         }
     }
 
+    public void ClickToShowEndCard()
+    {
+        currentMove++;
+        if (currentMove>=countMove)
+        {
+            ShowEndCard();
+        }
+    }
     public void PauseGameplay()
     {
         Debug.Log("Pause game");

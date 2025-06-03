@@ -354,9 +354,16 @@ MonoBehaviour:
     keywords:
     - UNITY_UI_ALPHACLIP
     - OUTLINE_ON
+  - shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - OUTLINE_ON
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 2263
+  version: 2565
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0
@@ -4867,8 +4874,8 @@ MonoBehaviour:
     PointLightCount: 0
     SpotLightCount: 0
     DirectionalLightCount: 0
-    LightmapOn: 0
-    DirlightmapCombined: 0
+    LightmapOn: 1
+    DirlightmapCombined: 1
     DirectionalCookieExists: 0
     PointCookieExists: 0
     SpotCookieExists: 0

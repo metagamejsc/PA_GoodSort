@@ -9,6 +9,7 @@ using UnityEngine.UI;
 public class AvatarTask : MonoBehaviour
 {
     public List<TaskData> taskDataList=new List<TaskData>();
+    public Image avatarImage;
     public List<Image> lstImage;
     public List<TextMeshProUGUI> lstQlt;
     public List<GameObject> tickObjects;

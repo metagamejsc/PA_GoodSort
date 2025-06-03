@@ -17,12 +17,12 @@ public class DragDropTutorial : Tutorial {
 
     private void Start()
     {
-       StartTutorial(2f);
+       Invoke(nameof(StartTutorial2),1.1f);
     }
     [ContextMenu("Find")]
     public void Find()
     {
-        StartTutorial(2f);
+        //StartTutorial(2f);
     }
     
     public override void StartTutorial(float delay) {
@@ -41,7 +41,28 @@ public class DragDropTutorial : Tutorial {
             delayTween = null;
         });
     }
-
+    public void StartTutorial2() {
+      
+            if (classicLevelController == null) return;
+            
+            for (int i = 0; i < classicLevelController.Cells.Count; i++)
+            {
+                for (int j = 0; j < classicLevelController.Cells[i].Slots.Length; j++)
+                {
+                    if (classicLevelController.Cells[i].Slots[j].View.HasElement)
+                    {
+                        Debug.Log("____"+classicLevelController.Cells[i].Slots[j].View.Data.Id);
+                        Debug.Log(AvatarTaskManager.Instance.avatarTasks[0].taskDataList[0].id);
+                        if (classicLevelController.Cells[i].Slots[j].View.Data.Id==AvatarTaskManager.Instance.avatarTasks[0].taskDataList[0].id)
+                        {
+                            pointer.transform.position=classicLevelController.Cells[i].Slots[j].transform.position;
+                            Debug.Log("StartTutorial2"+classicLevelController.Cells[i].name);
+                            return;
+                        }
+                    }
+                }
+            };
+    }
     private void OnDisable()
     {
         StopTutorial();

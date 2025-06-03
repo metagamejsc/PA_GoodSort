@@ -1,8 +1,11 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
+using DG.Tweening;
 using HAVIGAME;
 using UnityEngine;
+using UnityEngine.UI;
 using Random = UnityEngine.Random;
 
 public class AvatarTaskManager : MonoBehaviour
@@ -15,10 +18,10 @@ public class AvatarTaskManager : MonoBehaviour
     }
 
     public ClassicLevelController classicLevelController;
-    public int[] group;
     public float timeSpawn = 3f;
     
     public AvatarTask avatarTaskPrefab;
+    public Sprite[] avatarTaskImages;
     public Transform transSpawnAvatarTask;
     public Transform posSpawnAvatarTask;
     public Dictionary<int,int> taskDataListLayer;
@@ -27,6 +30,9 @@ public class AvatarTaskManager : MonoBehaviour
     public RectTransform posLineUpAvatarTask;
     private RectTransform canvasRect;
     public Canvas canvas;
+    public Transform lineMove;
+    public float speedLine;
+    public GameObject warningObject;
     
     public void InitTask()
     {
@@ -62,8 +68,10 @@ public class AvatarTaskManager : MonoBehaviour
 
     private void Start()
     {
+        speedLine = LunaManager.ins.speedLineMoving;
         canvasRect = canvas.GetComponent<RectTransform>();
         StartCoroutine(SpawnAvatarTask());
+        
     }
 
     public bool CheckFillTarget(int id,out AvatarTask avatarTask)
@@ -80,46 +88,7 @@ public class AvatarTaskManager : MonoBehaviour
         avatarTask = null;
         return false;
     }
-    public IEnumerator IeSpawmAvatarTask()
-    {
-        yield return new WaitForSeconds(timeSpawn);
-        InitTask();
-        AvatarTask avatarTask = Instantiate(avatarTaskPrefab, posSpawnAvatarTask);
-        int a = Random.Range(1, 4);
-        for (int j = 0; j < a; j++)
-        {
-            int id = Random.Range(0, taskDataListLayer.Count);
-            int qlt = Random.Range(1, 4);
-            if (qlt> taskDataListLayer[id])
-            {
-                qlt= taskDataListLayer[id];
-            }
-            else
-            {
-                taskDataListLayer[id] -= qlt;
-            }
-            avatarTask.taskDataList.Add(new TaskData(id,qlt));
-            avatarTask.Init();
-        }
-        avatarTasks.Add(avatarTask);
-        /*while (true)
-        {
-            yield return new WaitForSeconds(timeSpawn);
-            AvatarTask avatarTask = Instantiate(avatarTaskPrefab, transform);
-            int a = Random.Range(1, 4);
-            for (int j = 0; j < a; j++)
-            {
-                avatarTask.taskDataList.Add(new TaskData()
-                {
-                    id = bag.Next().Id,
-                    qlt = Random.Range(1, 4)
-                });
-                avatarTask.Init();
-            }
-            avatarTasks.Add(avatarTask);
-        }*/
-    }
-    
+
     
     IEnumerator SpawnAvatarTask()
     {
@@ -137,11 +106,10 @@ public class AvatarTaskManager : MonoBehaviour
                 screenPos,
                 canvas.worldCamera,
                 out anchoredPos);
-
             // Gán trực tiếp vào anchoredPosition
             posLineUpAvatarTask.anchoredPosition = anchoredPos;
         }
-        
+        lineMove.DOMoveX(-(-lineMove.position.x+speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
         InitTask();
         
         while (HasAvailableTasks(taskDataListLayer))
@@ -161,7 +129,8 @@ public class AvatarTaskManager : MonoBehaviour
                     taskDataListLayer[selectedKey] -= qlt; // Trừ đi số lượng đã lấy
                 }
             }
-
+            var rand=Random.Range(0, avatarTaskImages.Length);
+            avatarTask.avatarImage.sprite = avatarTaskImages[rand];
             avatarTask.Init();
             avatarTasks.Add(avatarTask);
             yield return new WaitForSeconds(timeSpawn);
@@ -194,5 +163,116 @@ public class AvatarTaskManager : MonoBehaviour
 
         if (availableKeys.Count == 0) return -1;
         return availableKeys[Random.Range(0, availableKeys.Count)];
+    }
+
+    void Update()
+    {
+        if (IsUIOutOfLeftEdge() && !LunaManager.ins.isCreativeEnd)
+        {
+            lineMove.DOKill();
+            LunaManager.ins.ShowEndCard();
+        }
+
+        if (LunaManager.ins.isCreativeEnd)
+        {
+            warningObject.GetComponent<AudioSource>().mute = true;
+        }
+        if (IsUINearLeftEdge())
+        {
+            warningObject.SetActive(true);
+        }
+        else
+        {
+            warningObject.SetActive(false);
+        }
+    }
+
+    public bool IsUIOutOfLeftEdge()
+    {
+        if (avatarTasks.Count==0)
+        {
+            return false;
+        }
+
+        if (avatarTasks[0].taskDataList.Count==0)
+        {
+            return false;
+        }
+        
+        // Lấy rect của Canvas (giả sử Canvas là root)
+        RectTransform canvasRect = this.canvas.GetComponent<RectTransform>();
+        RectTransform uiElement = avatarTasks[0].GetComponent<RectTransform>();
+
+        // Tính toán vị trí world của 4 góc UI element
+        Vector3[] corners = new Vector3[4];
+        uiElement.GetWorldCorners(corners);
+
+        // Chuyển từ world space → screen space
+        Camera canvasCamera = null;
+        Canvas canvas = uiElement.GetComponentInParent<Canvas>();
+        if (canvas.renderMode == RenderMode.ScreenSpaceOverlay)
+        {
+            // Overlay thì dùng trực tiếp position
+            for (int i = 0; i < corners.Length; i++)
+            {
+                corners[i] = RectTransformUtility.WorldToScreenPoint(null, corners[i]);
+            }
+        }
+        else
+        {
+            canvasCamera = canvas.worldCamera;
+            for (int i = 0; i < corners.Length; i++)
+            {
+                corners[i] = RectTransformUtility.WorldToScreenPoint(canvasCamera, corners[i]);
+            }
+        }
+
+        // So sánh x của góc trái (corners[0]) với mép trái màn hình
+        float leftMostX = corners.Min(c => c.x); // Góc trái nhất
+
+        return leftMostX < 0f;
+    }
+    public bool IsUINearLeftEdge(float threshold = 50f)
+    {
+        if (avatarTasks.Count==0)
+        {
+            return false;
+        }
+
+        if (avatarTasks[0].taskDataList.Count==0)
+        {
+            return false;
+        }
+        
+        RectTransform canvas = this.canvas.GetComponent<RectTransform>();
+        RectTransform uiElement = avatarTasks[0].GetComponent<RectTransform>();
+
+        Vector3[] corners = new Vector3[4];
+        uiElement.GetWorldCorners(corners);
+
+        Camera canvasCamera = null;
+        Canvas canvasComponent = uiElement.GetComponentInParent<Canvas>();
+
+        if (canvasComponent.renderMode == RenderMode.ScreenSpaceOverlay)
+        {
+            for (int i = 0; i < corners.Length; i++)
+            {
+                corners[i] = RectTransformUtility.WorldToScreenPoint(null, corners[i]);
+            }
+        }
+        else
+        {
+            canvasCamera = canvasComponent.worldCamera;
+            for (int i = 0; i < corners.Length; i++)
+            {
+                corners[i] = RectTransformUtility.WorldToScreenPoint(canvasCamera, corners[i]);
+            }
+        }
+
+        float leftMostX = corners.Min(c => c.x);
+        
+        threshold = canvasCamera.pixelWidth / 6;
+        // Trả về true nếu UI nằm trong khoảng [0, threshold] tính từ mép trái
+        return leftMostX >= 0 && leftMostX <= threshold;
     }
 }
