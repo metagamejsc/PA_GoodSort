@@ -67,7 +67,6 @@ public class ConfigDatabase : Database<ConfigDatabase>
         [SerializeField] public ParticleSystem[] particles;
         [SerializeField] public GameAudio audios;
 
-
         public ParticleSystem Play(Vector3 position, int capacity = 4)
         {
             if (particles.Length > 0)

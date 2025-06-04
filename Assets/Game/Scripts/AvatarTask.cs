@@ -40,6 +40,7 @@ public class AvatarTask : MonoBehaviour
                     taskDataList.RemoveAt(i);
                     lstImage.RemoveAt(i);
                     lstQlt.RemoveAt(i);
+                    tickObjects.RemoveAt(i);
                 }
                 return true;
             }
@@ -58,14 +59,16 @@ public class AvatarTask : MonoBehaviour
     public void RemoveTaskData()
     {
         if (taskDataList.Count == 0)
-            {
-                TaskComplete();
-            }
+        {
+            TaskComplete();
+        }
     }
+    
 
     public void TaskComplete()
     {
-        AvatarTaskManager.Instance.avatarTasks.RemoveAt(this.transform.GetSiblingIndex());
+        //AvatarTaskManager.Instance.avatarTasks.RemoveAt(this.transform.GetSiblingIndex());
+        AvatarTaskManager.Instance.avatarTasks.Remove(this);
         ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position, Quaternion.identity);
         transform.DOScale(Vector3.zero, 0.3f).OnComplete(() =>
         {

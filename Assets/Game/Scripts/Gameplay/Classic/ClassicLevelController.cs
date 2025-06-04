@@ -327,6 +327,14 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
                             ConfigDatabase.Instance.AudioConfig.dropElement.Play();
                             hitSlot.DestroyElement();
                             avatarTask.RemoveTaskData();
+                        }).OnKill(() =>
+                        {
+                            if (hitSlot.View.HasElement)
+                            {
+                                ConfigDatabase.Instance.AudioConfig.dropElement.Play();
+                                hitSlot.DestroyElement();
+                                avatarTask.RemoveTaskData();
+                            }
                         });
                     }
                     /*draggingSlot = hitSlot;

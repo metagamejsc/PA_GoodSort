@@ -72,8 +72,8 @@ public class CameraController : Singleton<CameraController> {
             float bottom = (-0.5f + heightRange.x) * cameraHeight;
             float yOffset = mainCamera.orthographicSize * (heightRange.y- heightRange.x)-bounds.extents.y;
             Vector3 offset = new Vector3((left + right) / 2f, (top + bottom) / 2f, 0.5f);
-            transform.position = bounds.center - offset + new Vector3(0, yOffset, 0) -
-                                 new Vector3(0, bounds.extents.y, 0);
+            transform.position = bounds.center - offset /*+ new Vector3(0, yOffset, 0) -
+                                 new Vector3(0, bounds.extents.y, 0)*/;
         } else {
             float fieldOfView = 2 * Mathf.Atan(cameraHeight / (2 * distance)) * Mathf.Rad2Deg;
             mainCamera.fieldOfView = fieldOfView;
