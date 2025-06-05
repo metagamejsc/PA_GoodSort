@@ -72,11 +72,17 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
 
         OnStartLevel();
     }
-[ContextMenu("UpdateCamera")]
+    [ContextMenu("UpdateCamera")]
     public void UpdateCamera()
     {
         CameraController.Instance.UpdateCamera(generator.Bounds);
     }
+
+    private void FixedUpdate()
+    {
+        UpdateCamera();
+    }
+
     public override void StartLevel() {
         base.StartLevel();
     }

@@ -14,7 +14,7 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Speed LineMoving")]public float speedLineMoving;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
-    [LunaPlaygroundField("Background Color")] public Color BgColor;
+    //[LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
     [LunaPlaygroundField("SoldOut")] public int numberSoldOut=5;
     public float currentTime=30;
@@ -23,7 +23,7 @@ public class LunaManager : MonoBehaviour
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        //backGround.color = BgColor;
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;

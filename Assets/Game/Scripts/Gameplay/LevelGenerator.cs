@@ -187,7 +187,7 @@ public class LevelGenerator : MonoBehaviour {
     }
 
     [ContextMenu("Update Camera")]
-    private void UpdateCamera() {
+    public void UpdateCamera() {
         CameraController.Instance.UpdateCamera(Bounds);
     }
 
