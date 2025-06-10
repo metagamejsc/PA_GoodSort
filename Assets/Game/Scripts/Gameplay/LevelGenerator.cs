@@ -1169,10 +1169,13 @@ public static class LevelHelper
             if (a == 15)
             {
                 int[] layerData = new int[cells[a].Slots.Length];
-                for (int b = 0; b < layerData.Length; b++)
-                {
-                    layerData[b] = idSpawn;
-                }
+                // for (int b = 0; b < layerData.Length; b++)
+                // {
+                //     layerData[b] = idSpawn;
+                // }
+                layerData[0] = 0; // First slot
+                layerData[1] = idSpawn;   // Middle slot empty
+                layerData[2] = 0; // Last slot same as first
                 cells[a].AddLayer(layerData);
             }
             // foreach (var cell in cells)
