@@ -78,9 +78,10 @@ public class CameraController : Singleton<CameraController>
             float right = (widthRange.y - 0.5f) * cameraWidth;
             float top = (heightRange.y - 0.5f) * cameraHeight;
             float bottom = (-0.5f + heightRange.x) * cameraHeight;
-
+            float yOffset = mainCamera.orthographicSize * (heightRange.y - heightRange.x) - bounds.extents.y;
             Vector3 offset = new Vector3((left + right) / 2f, (top + bottom) / 2f, 0.5f);
-            transform.position = bounds.center - offset;
+            transform.position = bounds.center - offset /*+ new Vector3(0, yOffset, 0) -
+                                 new Vector3(0, bounds.extents.y, 0)*/;
         }
         else
         {
@@ -90,25 +91,6 @@ public class CameraController : Singleton<CameraController>
             Vector3 offset = new Vector3(0, 0, 0.5f);
             transform.position = bounds.center - offset;
         }
-
-        /*Vector2 heightRange = this.heightRange;
-        float boundsAspect = extent.x / extent.y;
-        float cameraAspect = mainCamera.aspect;
-        float limitCameraAspect = cameraAspect * ((widthRange.y - widthRange.x) / (heightRange.y - heightRange.x));
-
-        float cameraWidth = 0;
-        float cameraHeight = 0;
-        float widthPercent = 1f - widthRange.x - (1f - widthRange.y);
-        float heightPercent = 1f - heightRange.x - (1f - heightRange.y);
-        
-        if (boundsAspect > limitCameraAspect) {
-            cameraWidth = extent.x / widthPercent;
-            cameraHeight = cameraWidth / cameraAspect;
-        } else {
-            cameraHeight = extent.y / heightPercent;
-        }
-        mainCamera.orthographicSize = cameraHeight / 2;
-        transform.position = center;*/
     }
 
     private void OnDrawGizmos()

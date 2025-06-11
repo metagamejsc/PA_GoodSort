@@ -18,7 +18,7 @@ public class LevelGenerator : MonoBehaviour
 {
     [SerializeField] private Tilemap cellTilemap;
     [SerializeField] private Transform elementsContainer;
-    [SerializeField] private Transform background;
+    [SerializeField] public Transform background;
     [Header("[Difficulty]")]
     [SerializeField] private LevelDifficulty levelDifficulty = LevelDifficulty.Normal;
     [Header("[Time Settings]")]

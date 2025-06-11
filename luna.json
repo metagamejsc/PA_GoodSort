@@ -7197,10 +7197,6 @@
                 "excluded": true
             },
             {
-                "name": "Sheft",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Animation",
                 "excluded": true
             },
@@ -36686,6 +36682,28 @@
                     },
                     {
                         "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Sheft",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "HasShadow#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Shadow#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ChangeModel",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Destroy$1",
                         "excluded": true
                     }
                 ]

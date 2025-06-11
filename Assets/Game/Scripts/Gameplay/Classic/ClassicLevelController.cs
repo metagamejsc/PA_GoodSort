@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using HAVIGAME;
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class ClassicLevelController : LevelController, IPlayerInputListener
 {
@@ -70,7 +71,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         }
         generator.Generate(cells);
 
-        //CameraController.Instance.UpdateCamera(generator.Bounds);
+        // CameraController.Instance.UpdateCamera(generator.Bounds);
+        //print("Wall: " + generator.background.position);
 
         OnStartLevel();
     }
@@ -664,22 +666,23 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     protected bool IsAllCellEmpty()
     {
-        // int countSoldOut = 0;
-        // foreach (var item in cells)
-        // {
-        //     if (!item.HasElement)
-        //     {
-        //         countSoldOut++;
-        //         Debug.Log("countSoldOut: "+countSoldOut);
-        //         if (countSoldOut>=LunaManager.ins.numberSoldOut)
-        //         {
-        //             LunaManager.ins.ShowEndCard();
-        //         }
-        //     }
-        // }
-        // foreach (var item in cells) {
-        //     if (item.HasElement) return false;
-        // }
+        int countSoldOut = 0;
+        foreach (var item in cells)
+        {
+            if (!item.HasElement)
+            {
+                countSoldOut++;
+                Debug.Log("countSoldOut: " + countSoldOut);
+                if (countSoldOut >= LunaManager.ins.numberSoldOut)
+                {
+                    LunaManager.ins.ShowEndCard();
+                }
+            }
+        }
+        foreach (var item in cells)
+        {
+            if (item.HasElement) return false;
+        }
         return true;
     }
 
@@ -1038,7 +1041,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
             lastTimeResloved = Time.unscaledTime;
 
-            EventDispatcher.Dispatch(new GameEvent.LevelInfomationChanged(slots, CurrentCombo, CurrentStar, starBonus, ComboTime, doubleStarEnabled));
+            HAVIGAME.EventDispatcher.Dispatch(new GameEvent.LevelInfomationChanged(slots, CurrentCombo, CurrentStar, starBonus, ComboTime, doubleStarEnabled));
 
         }
 
