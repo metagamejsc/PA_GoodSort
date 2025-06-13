@@ -92,8 +92,8 @@ public class AvatarTaskManager : MonoBehaviour
     
     IEnumerator SpawnAvatarTask()
     {
-        yield return new WaitForSeconds(1);
         
+        yield return new WaitForSeconds(0.05f);
         Vector3 worldObject = new Vector3(classicLevelController.Generator.Bounds.center.x, classicLevelController.Generator.Ymax, 0);
         if (worldObject != null && posLineUpAvatarTask != null)
         {
@@ -109,9 +109,10 @@ public class AvatarTaskManager : MonoBehaviour
             // Gán trực tiếp vào anchoredPosition
             posLineUpAvatarTask.anchoredPosition = anchoredPos;
         }
+        yield return new WaitForSeconds(1);
         lineMove.DOMoveX(-(-lineMove.position.x+speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
         InitTask();
-        
+        var rand=0;
         while (HasAvailableTasks(taskDataListLayer))
         {
             AvatarTask avatarTask = Instantiate(avatarTaskPrefab, posSpawnAvatarTask.position,Quaternion.identity,transSpawnAvatarTask);
@@ -129,8 +130,12 @@ public class AvatarTaskManager : MonoBehaviour
                     taskDataListLayer[selectedKey] -= qlt; // Trừ đi số lượng đã lấy
                 }
             }
-            var rand=Random.Range(0, avatarTaskImages.Length);
             avatarTask.avatarImage.sprite = avatarTaskImages[rand];
+            rand++;
+            if (rand >= avatarTaskImages.Length)
+            {
+                rand = 0; // Reset nếu đã dùng hết ảnh
+            }
             avatarTask.Init();
             avatarTasks.Add(avatarTask);
             yield return new WaitForSeconds(timeSpawn);
