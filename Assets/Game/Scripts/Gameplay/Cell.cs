@@ -85,7 +85,9 @@ public class Cell : MonoBehaviour
             {
                 if (!slot.IsEmpty) return true;
             }
-            emptyObject.SetActive(true);
+
+            //emptyObject.SetActive(true);
+            this.gameObject.SetActive(false);
             return false;
         }
     }
@@ -127,6 +129,7 @@ public class Cell : MonoBehaviour
                 if (!IsFull) return false;
 
                 ElementData data = slots[0].View.Data;
+                //print("data" + data.Id);
 
                 for (int i = 1; i < slots.Length; i++)
                 {
@@ -139,6 +142,18 @@ public class Cell : MonoBehaviour
                 return false;
             }
         }
+    }
+    public int GetIDCell()
+    {
+        foreach (Slot slot in slots)
+        {
+            if (!slot.IsEmpty)
+            {
+                return slot.View.Data.Id;
+            }
+        }
+        return 0; // Return 0 if all slots are empty
+
     }
 
     public int XPosInt
@@ -437,17 +452,17 @@ public class Cell : MonoBehaviour
         }
     }
 
-    private void OnDrawGizmos()
-    {
-        Gizmos.color = Color.green;
-        Gizmos.DrawCube(transform.position, new Vector3(0.25f, 0.25f, 0.25f));
+    // private void OnDrawGizmos()
+    // {
+    //     Gizmos.color = Color.green;
+    //     Gizmos.DrawCube(transform.position, new Vector3(0.25f, 0.25f, 0.25f));
 
-        Gizmos.color = Color.red;
-        foreach (var item in slots)
-        {
-            Gizmos.DrawCube(item.transform.position, new Vector3(0.25f, 0.25f, 0.25f));
-        }
-    }
+    //     Gizmos.color = Color.red;
+    //     foreach (var item in slots)
+    //     {
+    //         Gizmos.DrawCube(item.transform.position, new Vector3(0.25f, 0.25f, 0.25f));
+    //     }
+    // }
 
 #if UNITY_EDITOR
     [CustomEditor(typeof(Cell))]

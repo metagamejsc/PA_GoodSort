@@ -26,6 +26,7 @@ public class LevelGenerator : MonoBehaviour
     [Header("[Generate Settings]")]
     [SerializeField] private GenerateSettings generateSettings;
     [SerializeField] private Bounds bounds;
+    public List<Cell> cellBounds;
     [SerializeField] private LayerSettings[] layerSettings;
 
     public LevelDifficulty LevelDifficulty => levelDifficulty;
@@ -42,7 +43,7 @@ public class LevelGenerator : MonoBehaviour
         switch (generateSettings.generateType)
         {
             case GenerateType.Standard:
-                //UpdateBounds(cells);
+                UpdateBounds(cells);
                 GenerateLevel(this, cells);
                 LevelHelper.FillElementDataOne(this, cells, layerSettings, generateSettings);
                 break;
@@ -55,6 +56,7 @@ public class LevelGenerator : MonoBehaviour
     }
     private void UpdateBounds(List<Cell> cells)
     {
+        cells = cellBounds;
         float xMin = float.MaxValue;
         float xMax = float.MinValue;
         float yMin = float.MaxValue;
@@ -117,6 +119,7 @@ public class LevelGenerator : MonoBehaviour
     {
         int[] difficult = new int[1] { 0 };
         int[] groups = GetElementGroupLayer(LunaManager.ins.elementGroup);
+
         int elementSets = LunaManager.ins.elementSets;
         //int[] groups = new int[2] { 1,2 };
         LevelHelper.GenerateParamater generateParamater = new LevelHelper.GenerateParamater(GenerateType.Standard, elementSets, difficult, groups, 0, 0.5f);

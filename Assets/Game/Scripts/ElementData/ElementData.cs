@@ -6,23 +6,28 @@ using UnityEditor;
 #endif
 
 [CreateAssetMenu(fileName = "ElementData", menuName = "Game/Data/ElementData")]
-public class ElementData : ScriptableObject, IIdentify<int> {
+public class ElementData : ScriptableObject, IIdentify<int>
+{
     [SerializeField] private int id;
     [SerializeField, SpriteField] private Sprite icon;
     [SerializeField, ResourcePath(typeof(ElementItem))] private string prefab;
     [SerializeField] private ItemStack price;
     [System.NonSerialized] private ElementItem prefabLoaded;
     public int Id => id;
-    public ElementItem Prefab {
-        get {
-            if (prefabLoaded == null) {
+    public ElementItem Prefab
+    {
+        get
+        {
+            if (prefabLoaded == null)
+            {
                 prefabLoaded = Resources.Load<ElementItem>(prefab);
             }
 
             return prefabLoaded;
         }
     }
-    public void Dispose() {
+    public void Dispose()
+    {
         prefabLoaded = null;
     }
 
@@ -30,28 +35,35 @@ public class ElementData : ScriptableObject, IIdentify<int> {
 
     [CustomEditor(typeof(ElementData), true)]
     [CanEditMultipleObjects]
-    public class ElementEditor : Editor {
+    public class ElementEditor : Editor
+    {
         private Editor prefabEditor;
 
         public override bool HasPreviewGUI() => true;
 
-        private void OnDestroy() {
-            if (prefabEditor != null) {
+        private void OnDestroy()
+        {
+            if (prefabEditor != null)
+            {
                 Editor.DestroyImmediate(prefabEditor);
                 prefabEditor = null;
             }
         }
 
-        public override void OnInspectorGUI() {
+        public override void OnInspectorGUI()
+        {
             base.OnInspectorGUI();
 
-            if (GUILayout.Button("Update")) {
+            if (GUILayout.Button("Update"))
+            {
                 ElementData data = (ElementData)target;
 
                 string[] nameSplits = data.name.Split(' ');
 
-                if (nameSplits.Length == 3) {
-                    if (int.TryParse(nameSplits[1], out int group) && int.TryParse(nameSplits[2], out int index)) {
+                if (nameSplits.Length == 3)
+                {
+                    if (int.TryParse(nameSplits[1], out int group) && int.TryParse(nameSplits[2], out int index))
+                    {
                         data.id = group * 100 + index;
                         data.prefab = $"Games/Elements/Element {group} {index}";
                         EditorUtility.SetDirty(data);
@@ -60,7 +72,8 @@ public class ElementData : ScriptableObject, IIdentify<int> {
             }
         }
 
-        public override void OnPreviewGUI(Rect r, GUIStyle background) {
+        public override void OnPreviewGUI(Rect r, GUIStyle background)
+        {
 
             ElementData data = (ElementData)target;
 
@@ -70,12 +83,14 @@ public class ElementData : ScriptableObject, IIdentify<int> {
 
             if (prefab == null) return;
 
-            if (prefabEditor == null || prefabEditor.target != prefab) {
+            if (prefabEditor == null || prefabEditor.target != prefab)
+            {
 
-                if (prefabEditor != null) {
+                if (prefabEditor != null)
+                {
                     Editor.DestroyImmediate(prefabEditor);
                 }
-                
+
                 prefabEditor = Editor.CreateEditor(prefab);
             }
 

@@ -2,10 +2,9 @@ using DG.Tweening;
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using System.Linq;
 using HAVIGAME;
 using UnityEngine;
-using UnityEngine.UIElements;
+using UnityEngine.UI;
 
 public class ClassicLevelController : LevelController, IPlayerInputListener
 {
@@ -27,7 +26,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     protected Dictionary<int, int> dictBooster;
     public PlayerInputHandler playerInputHandler;
     public int countMoveCurrent = 0;
-
+    public Text txtCountMove;
     public LevelInfomation Infomation => infomation;
 
     public Raycaster Raycaster => raycaster;
@@ -71,7 +70,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         }
         generator.Generate(cells);
 
-        // CameraController.Instance.UpdateCamera(generator.Bounds);
+        CameraController.Instance.UpdateCamera(generator.Bounds);
         //print("Wall: " + generator.background.position);
 
         OnStartLevel();
@@ -100,6 +99,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     {
         LoadLevelOption levelOption = LoadLevelOption.Create(1, null, null);
         Initilaze(levelOption, null);
+
+        UpdateTextCount();
     }
     [ContextMenu("OnStartLevel")]
     protected override void OnStartLevel()
@@ -127,7 +128,13 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     }
 
 
-
+    void UpdateTextCount()
+    {
+        if (txtCountMove != null)
+        {
+            txtCountMove.text = (LunaManager.ins.countMove - countMoveCurrent).ToString();
+        }
+    }
     public void SetInputSource(PlayerInputHandler playerInputHandler)
     {
         playerInputHandler.SetListener(this);
@@ -477,6 +484,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         }
 
         countMoveCurrent++;
+        UpdateTextCount();
         Vector3 hitPoint = draggingSlot.DragTarget.position;
         raycaster.PlaneRaycast(screenPoint, out hitPoint);
 
@@ -609,9 +617,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         //canmove
         LunaManager.ins.canMove = true;
         //PlusScore
-        LunaManager.ins.PlusScore();
-
-
+        //LunaManager.ins.PlusScore();
+        //infomation.OnResolving(cell.Slots);
+        print(cell.GetIDCell() + " Resolved");
+        LunaManager.ins.targetItem.CheckItemTarget(cell.GetIDCell());
 
         cell.PlayCompleteAnimation(() =>
         {

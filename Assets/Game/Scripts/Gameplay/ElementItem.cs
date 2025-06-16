@@ -2,7 +2,8 @@ using UnityEngine;
 using DG.Tweening;
 using HAVIGAME;
 
-public class ElementItem : MonoBehaviour {
+public class ElementItem : MonoBehaviour
+{
     public static readonly Color normalColor = Color.white;
     public static readonly Color disabledColor = new Color(0.4f, 0.4f, 0.4f, 1f);
 
@@ -19,7 +20,7 @@ public class ElementItem : MonoBehaviour {
     private void OnEnable()
     {
         meshRenderer.gameObject.SetActive(is3D);
-        if(spriteRenderer != null)
+        if (spriteRenderer != null)
         {
             spriteRenderer?.gameObject.SetActive(!is3D);
             shader.color = new Color(0, 0, 0, 0);
@@ -27,26 +28,33 @@ public class ElementItem : MonoBehaviour {
         }
     }
 
-    public Bounds GetBounds() {
+    public Bounds GetBounds()
+    {
         return meshRenderer.bounds;
     }
 
-    public void ShowNormalState() {
+    public void ShowNormalState()
+    {
         meshRenderer.material.SetColor(baseColorHash, normalColor);
-        if(spriteRenderer != null)
+        if (spriteRenderer != null)
         {
             spriteRenderer.color = normalColor;
             shader.gameObject.SetActive(true);
         }
     }
 
-    public void ShowDisabledState() {
+    public void ShowDisabledState()
+    {
         meshRenderer.material.SetColor(baseColorHash, disabledColor);
         if (spriteRenderer != null)
         {
             spriteRenderer.color = disabledColor;
             shader.gameObject.SetActive(false);
         }
+    }
+    public Sprite GetSprite()
+    {
+        return spriteRenderer != null ? spriteRenderer.sprite : null;
     }
 
     Tween bounceTween;
@@ -68,7 +76,8 @@ public class ElementItem : MonoBehaviour {
                 .SetEase(ease)
                 .SetRecyclable(true)
                 .SetLoops(2, LoopType.Yoyo)
-                .OnComplete(() => {
+                .OnComplete(() =>
+                {
                     bounceTween = null;
                     transform.localScale = originScale;
                     onCompleted?.Invoke();
@@ -76,22 +85,26 @@ public class ElementItem : MonoBehaviour {
         }
     }
 
-    public void LocalScale(Vector3 scale, float duration, float delay = 0, Ease ease = Ease.Linear, bool instant = false, TweenCallback onCompleted = null) {
+    public void LocalScale(Vector3 scale, float duration, float delay = 0, Ease ease = Ease.Linear, bool instant = false, TweenCallback onCompleted = null)
+    {
         bounceTween?.Kill(true);
         scaleTween?.Kill();
         scaleTween = null;
 
-        if (instant || transform.localScale == scale) {
+        if (instant || transform.localScale == scale)
+        {
             scaleTween = null;
             transform.localScale = scale;
             onCompleted?.Invoke();
         }
-        else {
+        else
+        {
             scaleTween = transform.DOScale(scale, duration)
                 .SetDelay(delay)
                 .SetEase(ease)
                 .SetRecyclable(true)
-                .OnComplete(() => {
+                .OnComplete(() =>
+                {
                     scaleTween = null;
                     transform.localScale = scale;
                     onCompleted?.Invoke();
@@ -99,20 +112,25 @@ public class ElementItem : MonoBehaviour {
         }
     }
 
-    public void Move(Vector3 position, float duration, float delay = 0, Ease ease = Ease.Linear, bool instant = false, TweenCallback onCompleted = null) {
+    public void Move(Vector3 position, float duration, float delay = 0, Ease ease = Ease.Linear, bool instant = false, TweenCallback onCompleted = null)
+    {
         moveTween?.Kill();
         moveTween = null;
 
-        if (instant || transform.position == position) {
+        if (instant || transform.position == position)
+        {
             moveTween = null;
             transform.position = position;
             onCompleted?.Invoke();
-        } else {
+        }
+        else
+        {
             moveTween = transform.DOMove(position, duration)
                 .SetDelay(delay)
                 .SetEase(ease)
                 .SetRecyclable(true)
-                .OnComplete(() => {
+                .OnComplete(() =>
+                {
                     moveTween = null;
                     transform.position = position;
                     onCompleted?.Invoke();
@@ -120,20 +138,25 @@ public class ElementItem : MonoBehaviour {
         }
     }
 
-    public void LocalMove(Vector3 position, float duration, float delay = 0, Ease ease = Ease.Linear, bool instant = false, TweenCallback onCompleted = null) {
+    public void LocalMove(Vector3 position, float duration, float delay = 0, Ease ease = Ease.Linear, bool instant = false, TweenCallback onCompleted = null)
+    {
         moveTween?.Kill();
         moveTween = null;
 
-        if (instant || transform.localPosition == position) {
+        if (instant || transform.localPosition == position)
+        {
             moveTween = null;
             transform.localPosition = position;
             onCompleted?.Invoke();
-        } else {
+        }
+        else
+        {
             moveTween = transform.DOLocalMove(position, duration)
                 .SetDelay(delay)
                 .SetEase(ease)
                 .SetRecyclable(true)
-                .OnComplete(() => {
+                .OnComplete(() =>
+                {
                     moveTween = null;
                     transform.localPosition = position;
                     onCompleted?.Invoke();
@@ -141,7 +164,8 @@ public class ElementItem : MonoBehaviour {
         }
     }
 
-    public void Destroy() {
+    public void Destroy()
+    {
         scaleTween?.Kill();
         scaleTween = null;
 
@@ -151,7 +175,8 @@ public class ElementItem : MonoBehaviour {
         this.Recycle();
     }
 
-    private void OnDrawGizmosSelected() {
+    private void OnDrawGizmosSelected()
+    {
         Gizmos.DrawWireCube(transform.position + Vector3.up, new Vector3(1, 2, 1));
     }
 }

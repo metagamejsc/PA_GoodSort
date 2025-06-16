@@ -14,8 +14,10 @@ namespace DevAnh
         [SerializeField] private float pointsPerMerge = 10f;
         [SerializeField] private float maxScore = 100f;
         [SerializeField] private float animationDuration = 0.5f;
+        [Header("Star")]
+        [SerializeField] private GameObject[] OnStar;
 
-        private float currentScore = 0f;
+        public float currentScore = 0f;
         private Tween scoreTween;
 
         private void Start()
@@ -57,6 +59,7 @@ namespace DevAnh
             {
                 OnMaxScoreReached();
             }
+
         }
 
         private void UpdateScoreText()
@@ -64,6 +67,7 @@ namespace DevAnh
             if (scoreText != null)
             {
                 scoreText.text = Mathf.RoundToInt(currentScore) + "/" + maxScore;
+                CheckStar();
             }
         }
 
@@ -75,6 +79,21 @@ namespace DevAnh
         private void OnDestroy()
         {
             scoreTween?.Kill();
+        }
+        void CheckStar()
+        {
+            if (currentScore >= 30f)
+            {
+                OnStar[0].SetActive(true);
+            }
+            else if (currentScore >= 60f)
+            {
+                OnStar[1].SetActive(true);
+            }
+            else if (currentScore >= maxScore)
+            {
+                OnStar[2].SetActive(true);
+            }
         }
     }
 }
