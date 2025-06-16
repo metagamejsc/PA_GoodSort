@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: -777816280, guid: 4b582bf94db36ea4590d4593bc50e5e2, type: 3}
+  m_Script: {fileID: -777816280, guid: d60fff77d88d7824ebe101ebfd3f99c7, type: 3}
   m_Name: SVC_Luna
   m_EditorClassIdentifier: 
   _svcLunaVersion: 2
@@ -162,6 +162,39 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 1
     keywords: []
+  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 2
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 2
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - _ALPHABLEND_ON
+  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 2
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - _ALPHABLEND_ON
+    - _FADING_ON
+  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 1
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 2
+    passId: 1
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
   - shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
     passType: 1
     passId: 0
@@ -245,39 +278,6 @@ MonoBehaviour:
   - shader: {fileID: 10720, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
     passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 1
-    keywords:
-    - _ALPHABLEND_ON
-  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 1
-    keywords:
-    - _ALPHABLEND_ON
-    - _FADING_ON
-  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 2
-    passId: 1
     subShaderIndex: 0
     upToDate: 1
     keywords: []
@@ -354,9 +354,15 @@ MonoBehaviour:
     keywords:
     - OUTLINE_ON
     - UNITY_UI_ALPHACLIP
+  - shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 2
+    subShaderIndex: 0
+    upToDate: 0
+    keywords: []
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 2590
+  version: 2808
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0

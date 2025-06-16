@@ -142,6 +142,7 @@ public class DragDropTutorial : Tutorial
 
     public override void StopTutorial()
     {
+        LunaManager.ins.canMove = true;
         pointer.Stop();
         delayTween?.Kill();
         delayTween = null;

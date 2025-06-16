@@ -32,6 +32,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     public Raycaster Raycaster => raycaster;
     public LevelGenerator Generator => generator;
     public List<Cell> Cells => cells;
+
     public bool IsResolving => isResolving;
     public bool IsUsingBooster => isUsingBooster;
 
@@ -70,7 +71,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         }
         generator.Generate(cells);
 
-        //CameraController.Instance.UpdateCamera(generator.Bounds);
+        CameraController.Instance.UpdateCamera(generator.Bounds);
 
         OnStartLevel();
     }
@@ -605,7 +606,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         isResolving = true;
         Debug.Log("ResloveElements");
         //canmove
-        LunaManager.ins.canMove = true;
         //PlusScore
         LunaManager.ins.PlusScore();
 

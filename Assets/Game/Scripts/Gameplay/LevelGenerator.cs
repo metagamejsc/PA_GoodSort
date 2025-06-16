@@ -3,11 +3,6 @@ using UnityEngine;
 using UnityEngine.Tilemaps;
 using static HAVIGAME.Utility.Random;
 using System.Linq;
-using System.Runtime.InteropServices;
-
-
-
-
 
 #if UNITY_EDITOR
 using UnityEditor;
@@ -32,6 +27,7 @@ public class LevelGenerator : MonoBehaviour
     public int Duration => duration;
     public Bounds Bounds => bounds;
     public Tilemap CellTilemap => cellTilemap;
+    public List<Cell> CellsBound;
     public Transform ElementsContainer => elementsContainer;
     public GenerateSettings GenerateSettings => generateSettings;
     public LayerSettings[] LayerSettings => layerSettings;
@@ -42,7 +38,7 @@ public class LevelGenerator : MonoBehaviour
         switch (generateSettings.generateType)
         {
             case GenerateType.Standard:
-                //UpdateBounds(cells);
+                UpdateBounds(cells);
                 GenerateLevel(this, cells);
                 LevelHelper.FillElementDataOne(this, cells, layerSettings, generateSettings);
                 break;
@@ -55,6 +51,7 @@ public class LevelGenerator : MonoBehaviour
     }
     private void UpdateBounds(List<Cell> cells)
     {
+        cells = CellsBound;
         float xMin = float.MaxValue;
         float xMax = float.MinValue;
         float yMin = float.MaxValue;
@@ -1143,7 +1140,7 @@ public static class LevelHelper
 
 
         //--------------------
-        for (int a = 0; a < cells.Count; a++)
+        /*for (int a = 0; a < cells.Count; a++)
         {
             int idSpawn = 0;
             if (int.Parse(LunaManager.ins.elementGroup) == 1)
@@ -1190,7 +1187,7 @@ public static class LevelHelper
             //         cell.AddLayer(layerData);
             //     }
             // }
-        }
+        }*/
         // maxLayer = 0;s
         //--------------
         for (int i = 0; i < maxLayer; i++)
