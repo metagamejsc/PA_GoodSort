@@ -23,7 +23,7 @@ public class TutorialPointer : MonoBehaviour {
         hand.localRotation = Quaternion.identity;
         hand.localScale = Vector3.one;
 
-        animSequence.AppendInterval(delay).AppendCallback(() => gameObject.SetActive(true));
+        animSequence.AppendInterval(0.1f).AppendCallback(() => gameObject.SetActive(true));
         animSequence.AppendInterval(0.5f).Append(hand.DOScale(1, 0.4f).OnComplete(() => levelController.MouseDown(camera.WorldToScreenPoint(transform.position), ClassicLevelController.InputSource.Tutorial)));
         animSequence.Join(hand.DOLocalRotate(new Vector3(0, 0, 7.5f), 0.4f));
         animSequence.Append(transform.DOLocalMove(endPosition, 2.5f).OnUpdate(() => levelController.MouseMove(camera.WorldToScreenPoint(transform.position), ClassicLevelController.InputSource.Tutorial)));

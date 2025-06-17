@@ -10,19 +10,22 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
-    [LunaPlaygroundField("Background Color")] public Color BgColor;
+    //[LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
-    [LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    //[LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
     public float currentTime = 30;
     //public TextMeshProUGUI txtTime;
     public Text txtTime;
-    public SpriteRenderer backGround;
+    public RawImage backGround;
+    [LunaPlaygroundAsset("Back Ground Texture")]public Texture2D texture2Dbg;
     public bool canMove = false;
+    
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        backGround.texture = texture2Dbg;
     }
+    
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
@@ -39,6 +42,7 @@ public class LunaManager : MonoBehaviour
         WinCard.SetActive(false);
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
+        
         //Invoke(nameof(ShowEndCard), timeEndCreative);
     }
 
