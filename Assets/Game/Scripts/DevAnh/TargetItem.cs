@@ -1,11 +1,13 @@
 using System;
 using System.Collections.Generic;
+using DG.Tweening;
 using UnityEngine;
 using UnityEngine.UI;
 
 public class TargetItem : MonoBehaviour
 {
     public ElementData[] items;
+    public GameObject ItemGO;
     public Image imageItem;
     public int idTarget = 0;
     bool isRandom = false;
@@ -18,6 +20,7 @@ public class TargetItem : MonoBehaviour
     }
     public void RandomItem()
     {
+        ItemGO.transform.localScale = Vector3.zero;
         int randomIndex;
         if (!isRandom)
         {
@@ -57,6 +60,7 @@ public class TargetItem : MonoBehaviour
         //randomIndex = Mathf.Min(randomIndex, items.Length - 1);
         idTarget = items[randomIndex].Id;
         imageItem.sprite = items[randomIndex].Prefab.GetSprite();
+        ItemGO.transform.DOScale(Vector3.one, 0.5f).SetEase(Ease.Linear);
     }
     public void CheckItemTarget(int id)
     {

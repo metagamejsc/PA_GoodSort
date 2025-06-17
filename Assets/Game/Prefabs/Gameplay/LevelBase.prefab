@@ -145,6 +145,7 @@ MonoBehaviour:
   cells: []
   playerInputHandler: {fileID: 800828680740176432}
   countMoveCurrent: 0
+  txtCountMove: {fileID: 0}
 --- !u!114 &1641188873408282560
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -189,6 +190,7 @@ MonoBehaviour:
   bounds:
     m_Center: {x: 0, y: 0, z: 0.5}
     m_Extent: {x: -Infinity, y: -Infinity, z: 1}
+  cellBounds: []
   layerSettings: []
 --- !u!1 &2624183092457270821
 GameObject:
