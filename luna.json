@@ -314,7 +314,6 @@
                 "Assets/Game/Textures/Elements/items_size/Cute_Animal_8.png",
                 "Assets/Game/Textures/Elements/items_size/Beauty_1.png",
                 "Assets/Game/Textures/Elements/items_size/Cute_Animal_7.png",
-                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
                 "Assets/Audio/happy-piano-CUT.ogg",
                 "Assets/Audio/SFX_Ingame_Confetti.ogg",
                 "Assets/Audio/SFX_UI_BGM_new.ogg",
@@ -453,7 +452,8 @@
                 "Assets/Audio/Great.mp3",
                 "Assets/Audio/cool.mp3",
                 "Assets/Audio/perfect.mp3",
-                "Assets/Audio/merge.wav"
+                "Assets/Audio/merge.wav",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
             ]
         },
         "scenes": [
@@ -19210,7 +19210,7 @@
                     },
                     {
                         "name": "material#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "material#set",
@@ -19708,7 +19708,7 @@
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "uvRect#get",
@@ -19728,7 +19728,7 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
@@ -19736,11 +19736,11 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDidApplyAnimationProperties",
@@ -19748,7 +19748,7 @@
                     },
                     {
                         "name": "ConfigureForEntity",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -33078,7 +33078,7 @@
                     },
                     {
                         "name": "defaultFontAsset#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "defaultFontAssetPath#get",
