@@ -117,14 +117,14 @@ public class LevelGenerator : MonoBehaviour
     {
         int[] difficult = new int[1] { 0 };
         int[] groups = GetElementGroupLayer(LunaManager.ins.elementGroup);
-        int elementSets = LunaManager.ins.elementSets;
+        //int elementSets = LunaManager.ins.elementSets;
         //int[] groups = new int[2] { 1,2 };
-        LevelHelper.GenerateParamater generateParamater = new LevelHelper.GenerateParamater(GenerateType.Standard, elementSets, difficult, groups, 0, 0.5f);
+        //LevelHelper.GenerateParamater generateParamater = new LevelHelper.GenerateParamater(GenerateType.//Standard, elementSets, difficult, groups, 0, 0.5f);
 
-        if (LevelHelper.GenerateData(generator, cells, generateParamater, out LayerSettings[] layerSettings))
-        {
-            generator.layerSettings = layerSettings;
-        }
+        //if (LevelHelper.GenerateData(generator, cells, generateParamater, out LayerSettings[] layerSettings))
+        // {
+        //    generator.layerSettings = layerSettings;
+        //}
     }
     private static int[] GetElementGroupLayer(string strElementGroup)
     {

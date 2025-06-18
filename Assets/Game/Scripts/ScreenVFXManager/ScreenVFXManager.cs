@@ -4,12 +4,15 @@ using UnityEngine;
 
 using DG.Tweening;
 
-public class ScreenVFXManager : Singleton<ScreenVFXManager> {
+public class ScreenVFXManager : Singleton<ScreenVFXManager>
+{
     [SerializeField] private ParticleSystem touchVfx;
     [SerializeField] private Camera cam;
-    
-    private void Update() {
-        if (Input.GetMouseButtonDown(0)) {
+
+    private void Update()
+    {
+        if (Input.GetMouseButtonDown(0))
+        {
             Vector3 mousePosition = Input.mousePosition;
             Camera mainCamera = cam;
             Vector3 worldPosition = mainCamera.ScreenToWorldPoint(mousePosition);

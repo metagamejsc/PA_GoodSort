@@ -66,7 +66,7 @@ public class Cell : MonoBehaviour
         {
             foreach (Slot slot in slots)
             {
-                if (!slot.IsEmpty) return false;
+                //if (!slot.IsEmpty) return false;
             }
             return true;
         }
@@ -83,7 +83,7 @@ public class Cell : MonoBehaviour
         {
             foreach (Slot slot in slots)
             {
-                if (!slot.IsEmpty) return true;
+                //if (!slot.IsEmpty) return true;
             }
             emptyObject.SetActive(true);
             return false;
@@ -97,7 +97,7 @@ public class Cell : MonoBehaviour
             int result = 0;
             foreach (Slot slot in slots)
             {
-                if (!slot.IsEmpty) result++;
+                // if (!slot.IsEmpty) result++;
             }
 
             return result;
@@ -110,7 +110,7 @@ public class Cell : MonoBehaviour
         {
             foreach (Slot slot in slots)
             {
-                if (slot.IsEmpty) return false;
+                // if (slot.IsEmpty) return false;
 
             }
 
@@ -198,7 +198,7 @@ public class Cell : MonoBehaviour
     {
         foreach (var item in slots)
         {
-            if (item.IsEmpty) return item;
+            // if (item.IsEmpty) return item;
         }
 
         return null;

@@ -338,17 +338,17 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
                 // }
                 // else 
-                if (!hitSlot.IsEmpty && !hitSlot.Cell.IsLocked)
-                {
-                    draggingSlot = hitSlot;
-                    highlightSlot = draggingSlot;
+                // if (!hitSlot.IsEmpty && !hitSlot.Cell.IsLocked)
+                // {
+                //     draggingSlot = hitSlot;
+                //     highlightSlot = draggingSlot;
 
-                    Vector3 hitPoint = draggingSlot.DragTarget.position;
-                    raycaster.PlaneRaycast(screenPoint, out hitPoint);
+                //     Vector3 hitPoint = draggingSlot.DragTarget.position;
+                //     raycaster.PlaneRaycast(screenPoint, out hitPoint);
 
-                    draggingSlot.BeginMove(hitPoint);
-                    ConfigDatabase.Instance.AudioConfig.pickElement.Play();
-                }
+                //     draggingSlot.BeginMove(hitPoint);
+                //     ConfigDatabase.Instance.AudioConfig.pickElement.Play();
+                // }
             }
             else
             {
@@ -401,23 +401,23 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
             if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement)
             {
-                if (hitSlot.IsEmpty)
+                // if (hitSlot.IsEmpty)
+                // {
+                //     highlightSlot = hitSlot;
+                // }
+                //else
+                //{
+                Slot anyEmptySlot = hitSlot.Cell.GetEmptySlot();
+
+                if (anyEmptySlot != null)
                 {
-                    highlightSlot = hitSlot;
+                    highlightSlot = anyEmptySlot;
                 }
                 else
                 {
-                    Slot anyEmptySlot = hitSlot.Cell.GetEmptySlot();
-
-                    if (anyEmptySlot != null)
-                    {
-                        highlightSlot = anyEmptySlot;
-                    }
-                    else
-                    {
-                        highlightSlot = draggingSlot;
-                    }
+                    highlightSlot = draggingSlot;
                 }
+                //}
             }
             else
             {
@@ -491,25 +491,25 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
             if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement)
             {
-                if (hitSlot.IsEmpty)
+                // if (hitSlot.IsEmpty)
+                // {
+                //     draggingSlot.ResetPositions();
+                //     SwitchElement(draggingSlot, hitSlot);
+                // }
+                //else
+                //{
+                Slot anyEmptySlot = hitSlot.Cell.GetEmptySlot();
+
+                if (anyEmptySlot != null)
                 {
                     draggingSlot.ResetPositions();
-                    SwitchElement(draggingSlot, hitSlot);
+                    SwitchElement(draggingSlot, anyEmptySlot);
                 }
                 else
                 {
-                    Slot anyEmptySlot = hitSlot.Cell.GetEmptySlot();
-
-                    if (anyEmptySlot != null)
-                    {
-                        draggingSlot.ResetPositions();
-                        SwitchElement(draggingSlot, anyEmptySlot);
-                    }
-                    else
-                    {
-                        GiveBackElement(draggingSlot);
-                    }
+                    GiveBackElement(draggingSlot);
                 }
+                //}
             }
             else
             {
@@ -529,10 +529,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
         highlightSlot = null;
         draggingSlot = null;
-        if (countMoveCurrent >= LunaManager.ins.countMove)
-        {
-            LunaManager.ins.ShowEndCard();
-        }
+        // if (countMoveCurrent >= LunaManager.ins.countMove)
+        // {
+        //     LunaManager.ins.ShowEndCard();
+        // }
     }
     #endregion
 
@@ -673,10 +673,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
             {
                 countSoldOut++;
                 Debug.Log("countSoldOut: " + countSoldOut);
-                if (countSoldOut >= LunaManager.ins.numberSoldOut)
-                {
-                    LunaManager.ins.ShowEndCard();
-                }
+                // if (countSoldOut >= LunaManager.ins.numberSoldOut)
+                // {
+                //     LunaManager.ins.ShowEndCard();
+                // }
             }
         }
         foreach (var item in cells)
