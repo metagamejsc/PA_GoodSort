@@ -85,7 +85,8 @@ public class Cell : MonoBehaviour
             {
                 if (!slot.IsEmpty) return true;
             }
-            emptyObject.SetActive(true);
+            //emptyObject.SetActive(true);
+            this.gameObject.SetActive(false);
             return false;
         }
     }

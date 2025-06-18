@@ -174,13 +174,103 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 1
     keywords: []
-  - shader: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
+  - shader: {fileID: 200, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
     passId: 0
     subShaderIndex: 0
     upToDate: 1
     keywords: []
-  - shader: {fileID: 200, guid: 0000000000000000f000000000000000, type: 0}
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+    - LIGHTPROBE_SH
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+    - _EMISSION
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+    - LIGHTPROBE_SH
+    - _EMISSION
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 5
+    passId: 1
+    subShaderIndex: 0
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 1
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 1
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+    - LIGHTPROBE_SH
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 1
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+    - _EMISSION
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 4
+    passId: 0
+    subShaderIndex: 1
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+    - LIGHTPROBE_SH
+    - _EMISSION
+  - shader: {fileID: 46, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 5
+    passId: 1
+    subShaderIndex: 1
+    upToDate: 1
+    keywords:
+    - DIRECTIONAL
+  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 1
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 2
+    passId: 1
+    subShaderIndex: 0
+    upToDate: 1
+    keywords: []
+  - shader: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
     passId: 0
     subShaderIndex: 0
@@ -269,18 +359,6 @@ MonoBehaviour:
     keywords:
     - _ALPHABLEND_ON
     - _FADING_ON
-  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
-  - shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 2
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 1
-    keywords: []
   - shader: {fileID: 207, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
     passId: 0
@@ -356,7 +434,7 @@ MonoBehaviour:
     - UNITY_UI_ALPHACLIP
   _includedShaderVariants: []
   _excludedShaderVariants: []
-  version: 2599
+  version: 2690
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0
