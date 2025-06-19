@@ -2,6 +2,7 @@ using System.Collections.Generic;
 using System.Linq;
 using DevAnh;
 using DG.Tweening;
+using HAVIGAME.Audios;
 using UnityEngine;
 using UnityEngine.EventSystems;
 
@@ -17,6 +18,7 @@ public class GameControllerNew : MonoBehaviour
     public ElementData[] elementDataUse;
     public Cell[] cells;
     public int maxElementCount = 6;
+    public Audio BGMusic;
 
     private ElementData[] elementData;
     //private string elementNum = "1";
@@ -28,6 +30,7 @@ public class GameControllerNew : MonoBehaviour
         FindElementWithNum(LunaManager.ins.elementGroup);
         RamdomForCell();
         frameTarget.ResetTarget();
+        AudioManager.ins.PlayMusic(BGMusic);
 
     }
     void Update()

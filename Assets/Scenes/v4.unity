@@ -702,8 +702,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: f8a3c6905bab3b042a171b3a57696851, type: 3}
   - {fileID: 21300000, guid: 71112c818beb8ed47a53bb29199ef828, type: 3}
   - {fileID: 21300000, guid: d83ac4560298c104685b7a9f7eac6c58, type: 3}
-  - {fileID: -2022598815, guid: 04acdf86b5f278e49819d38bfe272a94, type: 3}
-  - {fileID: 303320349, guid: 1e54241b581dda44685c004f27bc67cd, type: 3}
+  - {fileID: 21300000, guid: 1d61589337fb89c45914a8414b6e93f0, type: 3}
+  - {fileID: 21300000, guid: 5b24ce801a186ec408fbcad8bd578782, type: 3}
+  - {fileID: 21300000, guid: e4433b87a1bdf4642abd5eb918d250eb, type: 3}
   humanImage: {fileID: 1669160611}
   imageTime: {fileID: 840235150}
   timeTarget: 7
@@ -1933,7 +1934,7 @@ AudioSource:
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
-  m_audioClip: {fileID: 8300000, guid: 54dc395d61e4df641965ef4c6bcef53d, type: 3}
+  m_audioClip: {fileID: 0}
   m_PlayOnAwake: 1
   m_Volume: 0.75
   m_Pitch: 1
@@ -4949,7 +4950,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -475, y: 190}
+  m_AnchoredPosition: {x: -475, y: 170}
   m_SizeDelta: {x: 600, y: 900}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1669160611
@@ -6545,6 +6546,8 @@ MonoBehaviour:
   - {fileID: 1504223069}
   - {fileID: 1128491953}
   maxElementCount: 6
+  BGMusic:
+    clip: {fileID: 8300000, guid: 54dc395d61e4df641965ef4c6bcef53d, type: 3}
 --- !u!4 &4471388615991865151
 Transform:
   m_ObjectHideFlags: 0
