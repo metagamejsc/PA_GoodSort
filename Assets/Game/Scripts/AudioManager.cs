@@ -24,4 +24,10 @@ public class AudioManager : MonoBehaviour
     {
         Music.PlayOneShot(audio.Clip);
     }
+    public void PlayMusicLoop(Audio audio)
+    {
+        Music.clip = audio.Clip;
+        Music.loop = true;
+        Music.Play();
+    }
 }

@@ -122,10 +122,7 @@ namespace DevAnh
         {
             if (currentSlotIndex < slots.Length)
             {
-                var mergeComboSounds = ConfigDatabase.Instance.VfxConfig.mergeComboText;
-                int randomSoundIndex = Random.Range(0, mergeComboSounds.Length);
-                //AudioManager.ins.PlayMusic(mergeComboSounds[randomSoundIndex]);
-                AudioManager.ins.PlayMusic(ConfigDatabase.Instance.VfxConfig.mergeComboText[randomSoundIndex].audios.audios[0]);
+
                 // Set alpha to 1 for the current slot
                 Color color = slots[currentSlotIndex].color;
                 color.a = 1f;
@@ -134,6 +131,9 @@ namespace DevAnh
                 currentSlotIndex++;
                 if (currentSlotIndex >= 3)
                 {
+                    var mergeComboSounds = ConfigDatabase.Instance.VfxConfig.mergeComboText;
+                    int randomSoundIndex = Random.Range(0, mergeComboSounds.Length);
+                    AudioManager.ins.PlayMusic(ConfigDatabase.Instance.VfxConfig.mergeComboText[randomSoundIndex].audios.audios[0]);
                     ResetTarget();
                     ResetTimer();
                 }

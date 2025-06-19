@@ -13,6 +13,7 @@ public class GameControllerNew : MonoBehaviour
     {
         Instance = this;
     }
+    public GameObject hand;
     public FrameTarget frameTarget;
     public ElementDatabase elementDatabase;
     public ElementData[] elementDataUse;
@@ -30,7 +31,8 @@ public class GameControllerNew : MonoBehaviour
         FindElementWithNum(LunaManager.ins.elementGroup);
         RamdomForCell();
         frameTarget.ResetTarget();
-        AudioManager.ins.PlayMusic(BGMusic);
+        CheckTurorial();
+        AudioManager.ins.PlayMusicLoop(BGMusic);
 
     }
     void Update()
@@ -74,6 +76,8 @@ public class GameControllerNew : MonoBehaviour
                     Vector3 targetPosition = frameTarget.transform.position;
                     targetPosition.z = -3;
                     targetPosition.y -= 1f;
+
+                    OffHand();
 
                     // Move to target position
                     clickedSlot.transform.DOMove(targetPosition, 0.5f)
@@ -193,4 +197,38 @@ public class GameControllerNew : MonoBehaviour
         }
     }
 
+    void CheckTurorial()
+    {
+        // foreach (var element in elementDataUse)
+        // {
+        //     if (element.Id == frameTarget.idTarget)
+        //     {
+        //         hand.SetActive(true);
+        //         hand.transform.position = element.Prefab.transform.position;
+        //         return;
+        //     }
+
+        // }
+        foreach (Cell cell in cells)
+        {
+            foreach (Slot slot in cell.Slots)
+            {
+                if (slot.itemID == frameTarget.idTarget)
+                {
+                    hand.SetActive(true);
+                    hand.transform.position = slot.transform.position;
+                    return;
+                }
+            }
+        }
+
+    }
+    public void OffHand()
+    {
+        if (hand.activeInHierarchy)
+        {
+            hand.SetActive(false);
+        }
+
+    }
 }
