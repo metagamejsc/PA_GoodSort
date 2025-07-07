@@ -607,7 +607,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         isResolving = true;
         Debug.Log("ResloveElements");
         //canmove
-        LunaManager.ins.canMove = true;
+        //LunaManager.ins.canMove = true;
         //PlusScore
         LunaManager.ins.PlusScore();
 

@@ -12,8 +12,14 @@ public class LunaManager : MonoBehaviour
     //[LunaPlaygroundField("Element Sets")] public int elementSets;
     //[LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
-    //[LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
+    [LunaPlaygroundField("Num Move")] public int numberMove = 10;
+    [LunaPlaygroundField("Speed Row")] public float speedMoveRow = 1;
+    [LunaPlaygroundField("ColorBG")] public Color colorBG;
+    [LunaPlaygroundAsset("BG")] public Texture2D texture2D;
+    public RawImage rawImageBG;
     public float currentTime = 30;
+
+    public int currentMove;
     //public TextMeshProUGUI txtTime;
     public Text txtTime;
     //public SpriteRenderer backGround;
@@ -22,6 +28,8 @@ public class LunaManager : MonoBehaviour
     {
         ins = this;
         // backGround.color = BgColor;
+        rawImageBG.texture = texture2D;
+        rawImageBG.color = colorBG;
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
@@ -98,6 +106,19 @@ public class LunaManager : MonoBehaviour
         EndCard.SetActive(true);
         Debug.Log("Show end card");
         Luna.Unity.LifeCycle.GameEnded();
+    }
+    public void ActiveCanMove()
+    {
+        if (isCreativeEnd) return;
+        canMove = true;
+    }
+    public void OnClickMove()
+    {
+        currentMove++;
+        if (currentMove >= numberMove)
+        {
+            ShowEndCard();
+        }
     }
 
     public void ShowWinCard()

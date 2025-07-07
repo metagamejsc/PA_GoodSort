@@ -14,7 +14,7 @@ public class GameControllerNew : MonoBehaviour
         Instance = this;
     }
     public GameObject hand;
-    public FrameTarget frameTarget;
+    public FrameTarget[] frameTarget;
     public ElementDatabase elementDatabase;
     public ElementData[] elementDataUse;
     public Cell[] cells;
@@ -30,13 +30,15 @@ public class GameControllerNew : MonoBehaviour
     {
         FindElementWithNum(LunaManager.ins.elementGroup);
         RamdomForCell();
-        frameTarget.ResetTarget();
+        //frameTarget.ResetTarget();
+        RandomListFrameTarget();
         CheckTurorial();
         AudioManager.ins.PlayMusicLoop(BGMusic);
 
     }
     void Update()
     {
+        if (LunaManager.ins.isCreativeEnd) return; // Prevent interaction when the game is over
         if (Input.GetMouseButtonDown(0)) // Left click
         {
             if (Time.time >= nextClickTime)
@@ -66,14 +68,28 @@ public class GameControllerNew : MonoBehaviour
             {
                 //Debug.Log($"Clicked Slot ID: {clickedSlot.itemID}");
                 // Debug.Log($"In Cell Position: {clickedSlot.Cell.XPosInt}, {clickedSlot.Cell.YPosInt}");
-                if (clickedSlot.itemID == frameTarget.idTarget)
+                //canmove
+                LunaManager.ins.ActiveCanMove();
+                FrameTarget currentTarget = null;
+                foreach (var frame in frameTarget)
                 {
+                    if (frame.idTarget == clickedSlot.itemID && !frame.isDes)
+                    {
+                        currentTarget = frame;
+                        break;
+                    }
+                }
+
+                if (currentTarget != null && clickedSlot.itemID == currentTarget.idTarget)
+                {
+                    LunaManager.ins.OnClickMove();
                     AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.buttonPress.audios[0]);
+
                     // Store original z position
                     float originalZ = clickedSlot.transform.position.z;
 
                     // Get target position with original Z
-                    Vector3 targetPosition = frameTarget.transform.position;
+                    Vector3 targetPosition = currentTarget.transform.position;
                     targetPosition.z = -3;
                     targetPosition.y -= 1f;
 
@@ -84,7 +100,7 @@ public class GameControllerNew : MonoBehaviour
                         .SetEase(Ease.Linear)
                         .OnComplete(() =>
                         {
-                            frameTarget.RevealNextSlot();
+                            currentTarget.RevealNextSlot();
                             clickedSlot.gameObject.SetActive(false);
                         });
                 }
@@ -209,11 +225,14 @@ public class GameControllerNew : MonoBehaviour
         //     }
 
         // }
+
+
+
         foreach (Cell cell in cells)
         {
             foreach (Slot slot in cell.Slots)
             {
-                if (slot.itemID == frameTarget.idTarget)
+                if (slot.itemID == frameTarget[0].idTarget)
                 {
                     hand.SetActive(true);
                     hand.transform.position = slot.transform.position;
@@ -230,5 +249,14 @@ public class GameControllerNew : MonoBehaviour
             hand.SetActive(false);
         }
 
+    }
+
+    void RandomListFrameTarget()
+    {
+        // Shuffle the frameTarget array
+        for (int i = 0; i < frameTarget.Length; i++)
+        {
+            frameTarget[i].ResetTarget();
+        }
     }
 }
