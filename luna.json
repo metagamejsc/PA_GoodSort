@@ -2,7 +2,7 @@
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "GMIS_V29_ThamNT_AnhPD",
+    "creativeName": "GMIS_V32_NgocNDL_AnhPD",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -6843,10 +6843,6 @@
                 "excluded": true
             },
             {
-                "name": "DG.Tweening.Core.Extensions",
-                "excluded": true
-            },
-            {
                 "name": "DG.Tweening.DOCurve.CubicBezier",
                 "excluded": true
             },
@@ -6856,10 +6852,6 @@
             },
             {
                 "name": "DG.Tweening.Plugins.Core.PathCore.ControlPoint",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.Plugins.Core.SpecialPluginsUtils",
                 "excluded": true
             },
             {
@@ -6912,10 +6904,6 @@
             },
             {
                 "name": "DG.Tweening.Plugins.Vector2Plugin",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.Plugins.Vector3ArrayPlugin",
                 "excluded": true
             },
             {
@@ -7020,7 +7008,7 @@
             },
             {
                 "name": "DG.Tweening.Core.TweenManager.CapacityIncreaseMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "DG.Tweening.Core.VisualManagerPreset",
@@ -17294,7 +17282,7 @@
                     },
                     {
                         "name": "localEulerAngles#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localEulerAngles#set",
@@ -20332,15 +20320,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -20352,7 +20340,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -20450,7 +20438,7 @@
                     },
                     {
                         "name": "DOStartupSpecials",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOStartupDurationBased",
@@ -26801,6 +26789,10 @@
                     {
                         "name": "OnDrawGizmos",
                         "excluded": true
+                    },
+                    {
+                        "name": "Vibration",
+                        "excluded": false
                     }
                 ]
             },
@@ -28422,7 +28414,7 @@
                     },
                     {
                         "name": "LogWarning",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "LogError",
@@ -28520,7 +28512,7 @@
                     },
                     {
                         "name": "Vector3FromAngle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Angle2D",
@@ -28796,7 +28788,7 @@
                     },
                     {
                         "name": "IncreaseCapacities",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ManageOnRewindCallbackWhenAlreadyRewinded",
@@ -28962,7 +28954,7 @@
                     },
                     {
                         "name": "Shake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Shake$1",
@@ -28970,11 +28962,11 @@
                     },
                     {
                         "name": "Shake$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ToArray",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Sequence",
@@ -29254,7 +29246,7 @@
                     },
                     {
                         "name": "DOShakePosition$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOShakePosition$3",
@@ -29270,7 +29262,7 @@
                     },
                     {
                         "name": "DOShakeRotation$2",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOShakeRotation$3",
@@ -29872,7 +29864,7 @@
                     },
                     {
                         "name": "SetOptions$11",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetOptions$10",
@@ -34515,6 +34507,14 @@
                     {
                         "name": "PlusScore",
                         "excluded": false
+                    },
+                    {
+                        "name": "SetupVibration",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DelayShowStartCard",
+                        "excluded": false
                     }
                 ]
             },
@@ -35951,12 +35951,8 @@
                         "excluded": true
                     },
                     {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
                         "name": "Find",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "StartTutorial",
@@ -37031,6 +37027,114 @@
                     {
                         "name": "CheckItemTarget",
                         "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Core.Extensions",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SetSpecialStartupMode",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Blendable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NoFrom",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.Core.SpecialPluginsUtils",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "SetLookAt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetPunch",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetShake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetCameraShakePosition",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.Vector3ArrayPlugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Vibration",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Start",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartVibration",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StartVibrationAtTransform",
+                        "excluded": false
+                    },
+                    {
+                        "name": "StopVibration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TriggerVibration",
+                        "excluded": true
                     }
                 ]
             }
@@ -38909,6 +39013,36 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Textures/assets_playbleads/icon_game.png"
+                    },
+                    {
+                        "maxWidth": 1024,
+                        "maxHeight": 1024,
+                        "format": "png32",
+                        "compression": "quantQuality",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Rectangle 1.png"
+                    },
+                    {
+                        "maxWidth": 2048,
+                        "maxHeight": 2048,
+                        "format": "png32",
+                        "compression": "quantQuality",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/assets_playbleads/logo_fix3333.png"
+                    },
+                    {
+                        "maxWidth": 6000,
+                        "maxHeight": 3000,
+                        "format": "png32",
+                        "compression": "quantQuality",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Textures/Black.png"
                     }
                 ]
             },

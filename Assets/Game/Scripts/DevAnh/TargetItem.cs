@@ -68,7 +68,7 @@ public class TargetItem : MonoBehaviour
         {
             RandomItem();
             //plus score
-            LunaManager.ins.scoreFillBar.AddMergePoints();
+            // LunaManager.ins.scoreFillBar.AddMergePoints();
         }
     }
 }

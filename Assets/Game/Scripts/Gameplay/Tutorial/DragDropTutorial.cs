@@ -19,14 +19,14 @@ public class DragDropTutorial : Tutorial
         base.OnLevelStarted();
     }
 
-    private void Start()
-    {
-        StartTutorial(1f);
-    }
+    // private void Start()
+    // {
+    //     StartTutorial(0.1f);
+    // }
     [ContextMenu("Find")]
     public void Find()
     {
-        StartTutorial(1f);
+        StartTutorial(0.1f);
     }
 
     public override void StartTutorial(float delay)

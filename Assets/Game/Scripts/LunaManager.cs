@@ -16,20 +16,25 @@ public class LunaManager : MonoBehaviour
     //public TextMeshProUGUI txtTime;
     public Text txtTime;
 
-    public SpriteRenderer backGround;
+    public SpriteRenderer[] backGround;
     public bool canMove = false;
+    public Vibration vibration;
+    public bool isClick = false;
 
 
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        foreach (var bg in backGround)
+        {
+            bg.color = BgColor;
+        }
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
-    public ScoreFillBar scoreFillBar;
-    public TargetItem targetItem;
+    // public ScoreFillBar scoreFillBar;
+    // public TargetItem targetItem;
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -40,9 +45,11 @@ public class LunaManager : MonoBehaviour
         }
         EndCard.SetActive(false);
         WinCard.SetActive(false);
-        StartCard.SetActive(true);
+        StartCard.SetActive(false);
+
         currentTime = timeEndCreative;
         //Invoke(nameof(ShowEndCard), timeEndCreative);
+        SetupVibration();
     }
 
     private void Update()
@@ -57,6 +64,30 @@ public class LunaManager : MonoBehaviour
         {
             txtTime.text = "00:00";
             ShowEndCard();
+        }
+    }
+
+    void SetupVibration()
+    {
+        if (vibration != null)
+        {
+            vibration.StartVibration(() =>
+            {
+                isClick = true;
+                // StartCard.SetActive(true);
+                // Tutorial.gameObject.SetActive(true);
+                // Tutorial.Find();
+            });
+            Invoke(nameof(DelayShowStartCard), 1.5f);
+        }
+    }
+    void DelayShowStartCard()
+    {
+        if (StartCard != null && !StartCard.activeSelf)
+        {
+            StartCard.SetActive(true);
+            Tutorial.gameObject.SetActive(true);
+            Tutorial.Find();
         }
     }
     public void PlusScore()

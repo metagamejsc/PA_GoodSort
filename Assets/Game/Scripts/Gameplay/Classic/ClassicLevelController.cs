@@ -287,16 +287,19 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     #region INPUT
     public void OnPointerDown(Vector3 screenPoint)
     {
+        if (!LunaManager.ins.isClick) return; // Prevent input if already clicked
         MouseDown(screenPoint, InputSource.Player);
     }
 
     public void OnPointerMove(Vector3 screenPoint)
     {
+        if (!LunaManager.ins.isClick) return; // Prevent input if already clicked
         MouseMove(screenPoint, InputSource.Player);
     }
 
     public void OnPointerUp(Vector3 screenPoint)
     {
+        if (!LunaManager.ins.isClick) return; // Prevent input if already clicked
         MouseUp(screenPoint, InputSource.Player);
     }
 
@@ -620,7 +623,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         //LunaManager.ins.PlusScore();
         //infomation.OnResolving(cell.Slots);
         print(cell.GetIDCell() + " Resolved");
-        LunaManager.ins.targetItem.CheckItemTarget(cell.GetIDCell());
+        //LunaManager.ins.targetItem.CheckItemTarget(cell.GetIDCell());
 
         cell.PlayCompleteAnimation(() =>
         {

@@ -3,7 +3,8 @@ using UnityEngine;
 using DG.Tweening;
 using System;
 
-public class Slot : DragItem {
+public class Slot : DragItem
+{
     [SerializeField] private ElementView view;
     [SerializeField] private ElementView pendingView;
 
@@ -16,19 +17,28 @@ public class Slot : DragItem {
     public ElementView View => view;
     public ElementView PendingView => pendingView;
 
-    public void Initialize(Cell cell) {
+    public void Initialize(Cell cell)
+    {
         this.cell = cell;
 
         ResetPositions();
 
         view.ResetAll();
         pendingView.ResetAll();
+        Vibration();
     }
-    
+    void Vibration()
+    {
+        if (LunaManager.ins.vibration != null)
+        {
+            LunaManager.ins.vibration.StartVibrationAtTransform(this.transform);
+        }
+    }
 
-    public void TakeElement(ElementItem elementItem, ElementData data, bool resetPosition = true) {
+    public void TakeElement(ElementItem elementItem, ElementData data, bool resetPosition = true)
+    {
         view.TakeElement(elementItem, data, resetPosition);
-        if(view != null && view.Instance != null)
+        if (view != null && view.Instance != null)
         {
             view.Instance.PlayBounce(offsetBounce, 0.125f, 0.1f, Ease.Linear, false, () =>
             {
@@ -37,14 +47,17 @@ public class Slot : DragItem {
         }
     }
 
-    public ElementItem GiveUpElement() {
+    public ElementItem GiveUpElement()
+    {
         ElementItem elementItem = view.Instance;
         view.GiveUpElement();
         return elementItem;
     }
 
-    public void PushPendingElement() {
-        if (pendingView.Instance != null) {
+    public void PushPendingElement()
+    {
+        if (pendingView.Instance != null)
+        {
             ElementItem elementItem = pendingView.Instance;
             ElementData data = pendingView.Data;
 
@@ -55,64 +68,81 @@ public class Slot : DragItem {
         }
     }
 
-    public void ChangeElement(int element) {
-        if (ElementDatabase.Instance.TryGetDataById(element, out ElementData elementData)) {
+    public void ChangeElement(int element)
+    {
+        if (ElementDatabase.Instance.TryGetDataById(element, out ElementData elementData))
+        {
             view.Change(elementData);
             view.Instance.ShowNormalState();
         }
-        else {
+        else
+        {
             view.DestroyModel();
         }
     }
 
-    public void ChangePendingElement(int element) {
-        if (ElementDatabase.Instance.TryGetDataById(element, out ElementData elementData)) {
+    public void ChangePendingElement(int element)
+    {
+        if (ElementDatabase.Instance.TryGetDataById(element, out ElementData elementData))
+        {
             pendingView.Change(elementData);
             pendingView.Instance.ShowDisabledState();
         }
-        else {
+        else
+        {
             pendingView.DestroyModel();
         }
     }
 
-    public void PlayCompleteAnimation(Action onCompleted = null) {
-        if (view != null && view.Instance != null) {
+    public void PlayCompleteAnimation(Action onCompleted = null)
+    {
+        if (view != null && view.Instance != null)
+        {
             view.Instance.PlayBounce(offsetBounce, 0.125f, 0.1f, Ease.Linear, false, () =>
             {
                 onCompleted?.Invoke();
             });
-        } else {
+        }
+        else
+        {
             onCompleted?.Invoke();
         }
     }
 
-    public void CompletedElement(int combo) {
+    public void CompletedElement(int combo)
+    {
         ConfigDatabase.Instance.VfxConfig.merge.Play(transform.position + offsetVfx, Quaternion.identity);
         //ConfigDatabase.Instance.VfxConfig.merge.Play(view.Instance.GetBounds().center + offsetVfx, Quaternion.identity);
         DestroyElement();
     }
 
-    public void DestroyElement() {
+    public void DestroyElement()
+    {
         view.DestroyModel();
     }
-    
 
-    public void DestroyPendingElement() {
+
+    public void DestroyPendingElement()
+    {
         pendingView.DestroyModel();
     }
 
-    public void Destroy() {
+    public void Destroy()
+    {
         view.DestroyModel();
         pendingView.DestroyModel();
     }
 
-    private void OnDrawGizmos() {
-        if (view != null && view.Container != null && !view.Hidden) {
+    private void OnDrawGizmos()
+    {
+        if (view != null && view.Container != null && !view.Hidden)
+        {
             Gizmos.color = Color.gray;
             Gizmos.DrawWireCube(view.Container.position + new Vector3(0, 0.9f, 0), new Vector3(0.9f, 1.8f, 0.75f));
             Gizmos.color = Color.white;
         }
-        if (pendingView != null && pendingView.Container != null && !pendingView.Hidden) {
+        if (pendingView != null && pendingView.Container != null && !pendingView.Hidden)
+        {
             Gizmos.color = Color.gray;
             Gizmos.DrawWireCube(pendingView.Container.position + new Vector3(0, 0.9f, 0), new Vector3(0.9f, 1.8f, 0.75f));
             Gizmos.color = Color.white;
