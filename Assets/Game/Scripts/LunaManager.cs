@@ -15,21 +15,22 @@ public class LunaManager : MonoBehaviour
     //[LunaPlaygroundField("SoldOut")] public int numberSoldOut = 5;
     public float currentTime = 30;
     //public TextMeshProUGUI txtTime;
-    public Text txtTime;
+    //public Text txtTime;
     public RawImage backGround;
-    [LunaPlaygroundAsset("Back Ground Texture")]public Texture2D texture2Dbg;
+    [LunaPlaygroundAsset("Back Ground Texture")] public Texture2D texture2Dbg;
     public bool canMove = false;
-    
+
     private void Awake()
     {
         ins = this;
         backGround.texture = texture2Dbg;
     }
-    
+
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
     public DragDropTutorial Tutorial;
-    public ScoreFillBar scoreFillBar;
+    //public ScoreFillBar scoreFillBar;
+    public Image imgTime;
     void Start()
     {
         Luna.Unity.LifeCycle.OnPause += PauseGameplay;
@@ -42,7 +43,7 @@ public class LunaManager : MonoBehaviour
         WinCard.SetActive(false);
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
-        
+
         //Invoke(nameof(ShowEndCard), timeEndCreative);
     }
 
@@ -52,17 +53,28 @@ public class LunaManager : MonoBehaviour
         if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
-            txtTime.text = "00:" + ((int)currentTime).ToString();
+            if (imgTime != null)
+            {
+                float fillAmount = currentTime / timeEndCreative; // Tính tỷ lệ thời gian còn lại
+                fillAmount = Mathf.Clamp01(fillAmount); // Đảm bảo giá trị từ 0-1
+                imgTime.fillAmount = fillAmount;
+            }
+            //txtTime.text = "00:" + ((int)currentTime).ToString();
         }
         else
         {
-            txtTime.text = "00:00";
+            currentTime = 0;
+            if (imgTime != null)
+            {
+                imgTime.fillAmount = 0;
+            }
+            //txtTime.text = "00:00";
             ShowEndCard();
         }
     }
     public void PlusScore()
     {
-        scoreFillBar.AddMergePoints();
+        // scoreFillBar.AddMergePoints();
     }
 
     public void PauseGameplay()

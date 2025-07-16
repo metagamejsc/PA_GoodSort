@@ -2,7 +2,7 @@
     "version": "6.0.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "GMIS_V35_NgocNDL_ToiNV",
+    "creativeName": "GMIS_V36_NgocNDL_AnhPD",
     "pgServer": "EU",
     "window": {
         "‐ ": true
@@ -80,8 +80,8 @@
             "externalSources": [],
             "externalJSLibraries": [],
             "scriptingDefines": [],
-            "msbuildVersion": "17.12",
-            "monoVersion": "8.0.14",
+            "msbuildVersion": "17.13",
+            "monoVersion": "9.0.3",
             "dotnetVersion": ""
         },
         "assets": {
@@ -2305,19 +2305,11 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.TextCore.LowLevel.FontEngine",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.TextCore.LowLevel.FontEngineUtilities",
                 "excluded": true
             },
             {
                 "name": "UnityEngine.TextCore.LowLevel.GlyphAdjustmentRecord",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.TextCore.LowLevel.GlyphMarshallingStruct",
                 "excluded": true
             },
             {
@@ -5482,7 +5474,7 @@
             },
             {
                 "name": "UnityEngine.TextCore.LowLevel.FontEngineError",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.TextCore.LowLevel.FontFeatureLookupFlags",
@@ -33906,7 +33898,7 @@
                     },
                     {
                         "name": "sourceFontFile#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sourceFontFile#set",
@@ -36465,40 +36457,6 @@
                 ]
             },
             {
-                "className": "DevAnh.ScoreFillBar",
-                "staticMethods": [],
-                "instanceMethods": [
-                    {
-                        "name": "init",
-                        "excluded": false
-                    },
-                    {
-                        "name": "Start",
-                        "excluded": false
-                    },
-                    {
-                        "name": "InitializeFillBar",
-                        "excluded": false
-                    },
-                    {
-                        "name": "AddMergePoints",
-                        "excluded": false
-                    },
-                    {
-                        "name": "UpdateScoreText",
-                        "excluded": false
-                    },
-                    {
-                        "name": "OnMaxScoreReached",
-                        "excluded": true
-                    },
-                    {
-                        "name": "OnDestroy",
-                        "excluded": true
-                    }
-                ]
-            },
-            {
                 "className": "DevAnh.SpawnWaster",
                 "staticMethods": [],
                 "instanceMethods": [
@@ -36838,6 +36796,170 @@
                     },
                     {
                         "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.TextCore.LowLevel.FontEngine",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetInstance",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitializeFontEngine",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DestroyFontEngine",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SendCancellationRequest",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadFontFace$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadFontFace$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadFontFace",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadFontFace$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadFontFace$4",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadFontFace$5",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetFaceSize",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetFaceInfo",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LoadGlyph",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryGetGlyphWithUnicodeValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryGetGlyphWithIndexValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryPackGlyphInAtlas",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryPackGlyphsInAtlas",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RenderGlyphToTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RenderGlyphsToTexture$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RenderGlyphsToTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "RenderGlyphsToSharedTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryAddGlyphToTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TryAddGlyphsToTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetGlyphPairAdjustmentTable",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetGlyphPairAdjustmentRecords",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetGlyphPairAdjustmentRecords$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetGlyphIndex",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ResetAtlasTexture",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.TextCore.LowLevel.GlyphMarshallingStruct",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "getDefaultValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "getHashCode",
+                        "excluded": true
+                    },
+                    {
+                        "name": "equals",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$clone",
                         "excluded": true
                     }
                 ]
@@ -38727,6 +38849,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Textures/Hand2.png"
+                    },
+                    {
+                        "maxWidth": 512,
+                        "maxHeight": 512,
+                        "format": "png32",
+                        "compression": "none",
+                        "quality": 65,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/TextMesh Pro/Resources/Fonts & Materials/MUSEOSANSROUNDED-1000 SDF.asset"
                     }
                 ]
             },
