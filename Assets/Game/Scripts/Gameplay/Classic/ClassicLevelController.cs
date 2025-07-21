@@ -99,7 +99,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     {
         LoadLevelOption levelOption = LoadLevelOption.Create(1, null, null);
         Initilaze(levelOption, null);
-        settingCellSample = cellSample.LayerDatas;
+        //settingCellSample = cellSample.LayerDatas;
         /*for (int i = 0; i < settingCellSample.Count; i++)
         {
             for (int j = 0; j < settingCellSample[i].Length; j++)

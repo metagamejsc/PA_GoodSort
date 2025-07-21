@@ -1164,7 +1164,7 @@ public static class LevelHelper
             ///-------------------------
             int idSpawn = 0;
 
-            if (a <= 7)
+            if (a <= 8)
             {
 
                 int[] layerData = new int[cells[a].Slots.Length];
@@ -1180,16 +1180,26 @@ public static class LevelHelper
                 // firstCellLayerData[2] = idSpawn; // Last slot same as first
                 // cells[a].AddLayer(firstCellLayerData);
             }
-            else if (a <= 15)
+            else if (a <= 17)
             {
 
-                if (a == 12)
+                if (a == 10)
                 {
                     idSpawn = 403;
                     int[] firstCellLayerData = new int[cells[a].Slots.Length];
                     firstCellLayerData[0] = idSpawn;
                     firstCellLayerData[1] = 0;
                     firstCellLayerData[2] = idSpawn;
+                    cells[a].AddLayer(firstCellLayerData);
+                }
+                else if (a == 9)
+                {
+                    idSpawn = 403;
+                    int idSpawns = GetRandomNumberFromArray(LunaManager.ins.numArray2);
+                    int[] firstCellLayerData = new int[cells[a].Slots.Length];
+                    firstCellLayerData[0] = 0;
+                    firstCellLayerData[1] = idSpawn;
+                    firstCellLayerData[2] = idSpawns;
                     cells[a].AddLayer(firstCellLayerData);
                 }
                 else
@@ -1204,7 +1214,7 @@ public static class LevelHelper
                 }
 
             }
-            else if (a <= 23)
+            else
             {
                 int[] layerData = new int[cells[a].Slots.Length];
                 for (int b = 0; b < layerData.Length; b++)
@@ -1215,16 +1225,16 @@ public static class LevelHelper
                 }
                 cells[a].AddLayer(layerData);
             }
-            else
-            {
-                int[] layerData = new int[cells[a].Slots.Length];
-                for (int b = 0; b < layerData.Length; b++)
-                {
-                    idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray4);
-                    layerData[b] = idSpawn;
-                }
-                cells[a].AddLayer(layerData);
-            }
+            // else
+            // {
+            //     int[] layerData = new int[cells[a].Slots.Length];
+            //     for (int b = 0; b < layerData.Length; b++)
+            //     {
+            //         idSpawn = GetRandomNumberFromArray(LunaManager.ins.numArray4);
+            //         layerData[b] = idSpawn;
+            //     }
+            //     cells[a].AddLayer(layerData);
+            // }
 
         }
         // maxLayer = 0;s
