@@ -26,12 +26,12 @@ public class LunaManager : MonoBehaviour
     public int[] numArray3 = { 403, 404, 405, 412, 406 };
     // public int[] numArray4 = { 413, 414, 416, 401, 417 };
     public float currentTime = 30;
-    public TextMeshProUGUI txtTime;
+    //public TextMeshProUGUI txtTime;
     [LunaPlaygroundField("ColorBG")] public Color colorBG;
     [LunaPlaygroundAsset("BG")] public Texture2D texture2D;
     public RawImage rawImageBG;
     //public SpriteRenderer backGround;
-    public IQFill IQFill;
+    //public IQFill IQFill;
     private void Awake()
     {
         ins = this;
@@ -88,11 +88,11 @@ public class LunaManager : MonoBehaviour
         if (currentTime > 0)
         {
             currentTime -= Time.deltaTime;
-            txtTime.text = "00:" + ((int)currentTime).ToString();
+            //txtTime.text = "00:" + ((int)currentTime).ToString();
         }
         else
         {
-            txtTime.text = "00:00";
+            // txtTime.text = "00:00";
         }
     }
 

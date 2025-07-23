@@ -608,7 +608,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     protected virtual void ResloveElements(Cell cell, Action onCompleteAnimReslove = null)
     {
         //ConfigDatabase.Instance.AudioConfig.mergeElement.Play();
-        LunaManager.ins.IQFill.AddValue();
+        //LunaManager.ins.IQFill.AddValue();
         isResolving = true;
         Debug.Log("ResloveElements");
         cell.PlayCompleteAnimation(() =>
