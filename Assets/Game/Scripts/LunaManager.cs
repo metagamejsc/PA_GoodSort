@@ -18,12 +18,14 @@ public class LunaManager : MonoBehaviour
     //public Text txtTime;
     public RawImage backGround;
     [LunaPlaygroundAsset("Back Ground Texture")] public Texture2D texture2Dbg;
+    [LunaPlaygroundField("Background Color")] public Color BgColor;
     public bool canMove = false;
 
     private void Awake()
     {
         ins = this;
         backGround.texture = texture2Dbg;
+        backGround.color = BgColor;
     }
 
     public Button[] lstBtnInstall;
