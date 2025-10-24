@@ -1157,9 +1157,13 @@ public static class LevelHelper
             {
                 idSpawn = 407;
             }
-            else
+            else if (int.Parse(LunaManager.ins.elementGroup) == 9)
             {
                 idSpawn = 901;
+            }
+            else
+            {
+                idSpawn = 1008;
             }
             if (a == 0)
             {

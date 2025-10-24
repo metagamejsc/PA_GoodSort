@@ -10,12 +10,12 @@ public class TargetItem : MonoBehaviour
     public GameObject ItemGO;
     public Image imageItem;
     public int idTarget = 0;
-    bool isRandom = false;
+    public bool isRandom = false;
     void Start()
     {
         //imageItem.sprite = items[0].Prefab.GetSprite();
         // print("ID" + items[0].Id);
-        isRandom = false;
+        //isRandom = false;
         RandomItem();
     }
     public void RandomItem()
@@ -33,9 +33,13 @@ public class TargetItem : MonoBehaviour
             {
                 randomIndex = 26;
             }
-            else
+            else if (int.Parse(LunaManager.ins.elementGroup) == 9)
             {
                 randomIndex = 42;
+            }
+            else
+            {
+                randomIndex = 8;
             }
         }
         else
@@ -50,13 +54,18 @@ public class TargetItem : MonoBehaviour
                 //4
                 randomIndex = UnityEngine.Random.Range(20, 41);
             }
-            else
+            else if (int.Parse(LunaManager.ins.elementGroup) == 9)
             {
                 //9
                 randomIndex = UnityEngine.Random.Range(42, items.Length);
             }
+            else
+            {
+                //9
+                randomIndex = UnityEngine.Random.Range(0, 32);
+            }
         }
-
+        print("Random Index Target: " + randomIndex);
         //randomIndex = Mathf.Min(randomIndex, items.Length - 1);
         idTarget = items[randomIndex].Id;
         imageItem.sprite = items[randomIndex].Prefab.GetSprite();

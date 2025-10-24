@@ -23,7 +23,7 @@ public class LunaManager : MonoBehaviour
     private void Awake()
     {
         ins = this;
-        backGround.color = BgColor;
+        //backGround.color = BgColor;
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
