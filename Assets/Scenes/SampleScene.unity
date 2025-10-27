@@ -2554,6 +2554,10 @@ PrefabInstance:
       propertyPath: bounds.m_Extent.y
       value: 10.049999
       objectReference: {fileID: 0}
+    - target: {fileID: 1319906805412421487, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 4302588366896773032, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: m_Name
       value: Level_2
@@ -2733,6 +2737,18 @@ PrefabInstance:
     - target: {fileID: 7264884979513340365, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: cells.Array.data[39]
       value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088769490284709038, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_Color.b
+      value: 0.19339621
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088769490284709038, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_Color.g
+      value: 0.19339621
+      objectReference: {fileID: 0}
+    - target: {fileID: 8088769490284709038, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_Color.r
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8455948013303001549, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: m_IsActive
