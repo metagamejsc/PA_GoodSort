@@ -18,7 +18,7 @@ public class Cell : MonoBehaviour
     public static readonly IComparer<Cell> xPositionComparer = new CellXPositionComparer();
 
     public static readonly Vector3 offset = new Vector3(0, 0, 0.5f);
-
+    [SerializeField] private bool isSoldOut = false;
     [SerializeField] private Slot[] slots;
     [SerializeField] private CellExtension[] extensions;
     [SerializeField] public GameObject emptyObject;
@@ -74,20 +74,28 @@ public class Cell : MonoBehaviour
 
     public bool HasElement
     {
-        get
-        {
-            return true;
-        }
-
         // get
         // {
-        //     foreach (Slot slot in slots)
-        //     {
-        //         if (!slot.IsEmpty) return true;
-        //     }
-        //     emptyObject.SetActive(true);
-        //     return false;
+        //     return true;
         // }
+
+        get
+        {
+            if (isSoldOut)
+            {
+                foreach (Slot slot in slots)
+                {
+                    if (!slot.IsEmpty) return true;
+                }
+                emptyObject.SetActive(true);
+                return false;
+            }
+            else
+            {
+                return true;
+            }
+
+        }
     }
 
     public int Count
@@ -140,7 +148,10 @@ public class Cell : MonoBehaviour
             }
         }
     }
-
+    void Start()
+    {
+        emptyObject.SetActive(false);
+    }
     public int XPosInt
     {
         get

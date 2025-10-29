@@ -1128,143 +1128,49 @@ public static class LevelHelper
 
         int maxLayer = layerSettings.Length;
 
+        // 1) Xoá toàn bộ layer cũ
         foreach (var item in cells)
         {
             item.ClearAllLayer();
-
-            // if (item.Settings.Length > maxLayer)
-            // {
-            //     maxLayer = item.Settings.Length;
-            // }
         }
 
-
-        //--------------------
+        // 2) GIỮ NGUYÊN 2 Ô ĐẦU (a==0, a==1)
         for (int a = 0; a < cells.Count; a++)
         {
-            int idSpawn = 0;
+            int idSpawn = 1008;
 
-            idSpawn = 1008;
-
-            if (a == 0)
-            {
-                int[] firstCellLayerData = new int[cells[a].Slots.Length];
-                firstCellLayerData[0] = idSpawn; // First slot
-                firstCellLayerData[1] = 0;   // Middle slot empty
-                firstCellLayerData[2] = idSpawn; // Last slot same as first
-                cells[a].AddLayer(firstCellLayerData);
-            }
             if (a == 1)
             {
+                int[] firstCellLayerData = new int[cells[a].Slots.Length];
+                if (firstCellLayerData.Length > 0) firstCellLayerData[0] = idSpawn; // First slot
+                if (firstCellLayerData.Length > 1) firstCellLayerData[1] = 0;       // Middle slot empty
+                if (firstCellLayerData.Length > 2) firstCellLayerData[2] = idSpawn; // Last slot same as first
+                cells[a].AddLayer(firstCellLayerData);
+            }
+            else if (a == 0)
+            {
                 int[] layerData = new int[cells[a].Slots.Length];
-                layerData[0] = 0; // First slot
-                layerData[1] = idSpawn;   // Middle slot empty
-                layerData[2] = 0; // Last slot same as first
+                if (layerData.Length > 0) layerData[0] = 1007;       // First slot
+                if (layerData.Length > 1) layerData[1] = idSpawn; // Middle slot
+                if (layerData.Length > 2) layerData[2] = 1006;       // Last slot
                 cells[a].AddLayer(layerData);
             }
-            // foreach (var cell in cells)
-            // {
-            //     if (cell.Slots.Length >= 20)
-            //     {
-            //         int[] layerData = new int[cell.Slots.Length];
-
-            //         // Set fixed elements in positions 15-20
-            //         for (int i = 15; i <= 20; i++)
-            //         {
-            //             layerData[i] = 901; // Fixed element ID
-            //         }
-
-            //         cell.AddLayer(layerData);
-            //     }
-            // }
-        }
-        // maxLayer = 0;s
-        //--------------
-        for (int i = 0; i < maxLayer; i++)
-        {
-
-            if (i < layerSettings.Length)
+            else
             {
-                LayerSettings layerSetting = layerSettings[i];
-
-                foreach (int sets in layerSetting.Sets)
-                {
-                    if (randomBagElements.ContainsKey(sets))
-                    {
-                        randomBagElements[sets] += 3;
-                    }
-                    else
-                    {
-                        randomBagElements.Add(sets, 3);
-                    }
-                }
-            }
-
-            order.Clear();
-
-            foreach (var cell in cells)
-            {
-                if (i < cell.Settings.Length)
-                {
-                    order.Add(cell);
-                }
-            }
-
-            order.Sort((b, a) =>
-            {
-                return a.Settings[i].CompareTo(b.Settings[i]);
-            });
-
-            foreach (var cell in order)
-            {
-                int amount = cell.Settings[i];
-
-                randomBagIndexs.Clear();
-
-                for (int j = 0; j < cell.Slots.Length; j++)
-                {
-                    randomBagIndexs.Add(j);
-                }
-
-                if (amount <= cell.Slots.Length)
-                {
-
-                    int[] layerData = new int[cell.Slots.Length];
-
-                    for (int k = 0; k < amount; k++)
-                    {
-                        int index = GetRandom(randomBagIndexs);
-
-                        int element = 0;
-
-                        switch (k)
-                        {
-                            case 1:
-                                if (generateSettings.duplicateChance >= UnityEngine.Random.Range(0f, 1f))
-                                {
-                                    element = GetRandomWithDuplicate(randomBagElements, layerData);
-                                }
-                                else
-                                {
-                                    element = GetRandomWithIgnore(randomBagElements, layerData);
-                                }
-                                break;
-                            case 2:
-                                element = GetRandomWithIgnore(randomBagElements, layerData);
-                                break;
-                            default:
-                                element = GetRandom(randomBagElements, 2, 3);
-                                break;
-                        }
-
-                        layerData[index] = element;
-                    }
-
-                    cell.AddLayer(layerData);
-                }
+                int idSpawn1 = Random.Range(1001, 1032);
+                int idSpawn2 = Random.Range(1001, 1032);
+                int idSpawn3 = Random.Range(1001, 1032);
+                int[] layerData = new int[cells[a].Slots.Length];
+                if (layerData.Length > 0) layerData[0] = idSpawn1;       // First slot
+                if (layerData.Length > 1) layerData[1] = idSpawn2; // Middle slot
+                if (layerData.Length > 2) layerData[2] = idSpawn3;       // Last slot
+                cells[a].AddLayer(layerData);
             }
         }
+
+
     }
+
     public static void FillFlatElementData(LevelGenerator generator, List<Cell> cells, LayerSettings[] layerSettings, GenerateSettings generateSettings)
     {
         randomBagElements.Clear();

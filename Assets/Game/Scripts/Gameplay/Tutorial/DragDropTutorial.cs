@@ -7,8 +7,8 @@ public class DragDropTutorial : Tutorial
 {
     [SerializeField] private TutorialPointer pointer;
     [SerializeField] private ClassicLevelController classicLevelController;
-    [SerializeField] private Transform startTransform; // Changed to Transform
-    [SerializeField] private Transform endTransform;
+    [SerializeField] public Transform startTransform; // Changed to Transform
+    [SerializeField] public Transform endTransform;
     public override bool Playable => true;
     public override bool IsPlaying => delayTween != null || pointer.IsPlaying;
 

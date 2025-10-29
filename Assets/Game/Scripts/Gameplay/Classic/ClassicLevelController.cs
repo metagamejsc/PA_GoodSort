@@ -664,22 +664,24 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     protected bool IsAllCellEmpty()
     {
-        // int countSoldOut = 0;
-        // foreach (var item in cells)
-        // {
-        //     if (!item.HasElement)
-        //     {
-        //         countSoldOut++;
-        //         Debug.Log("countSoldOut: "+countSoldOut);
-        //         if (countSoldOut>=LunaManager.ins.numberSoldOut)
-        //         {
-        //             LunaManager.ins.ShowEndCard();
-        //         }
-        //     }
-        // }
-        // foreach (var item in cells) {
-        //     if (item.HasElement) return false;
-        // }
+        int countSoldOut = 0;
+        foreach (var item in cells)
+        {
+            if (!item.HasElement)
+            {
+                GameTutorial.ins.SetPosBtnGold();
+                countSoldOut++;
+                //Debug.Log("countSoldOut: " + countSoldOut);
+                // if (countSoldOut>=LunaManager.ins.numberSoldOut)
+                // {
+                //     LunaManager.ins.ShowEndCard();
+                // }
+            }
+        }
+        foreach (var item in cells)
+        {
+            if (item.HasElement) return false;
+        }
         return true;
     }
 
