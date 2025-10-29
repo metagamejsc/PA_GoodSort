@@ -29,8 +29,10 @@ public class GameTutorial : MonoBehaviour
     {
         txtGold.text = currentGold.ToString();
         SetColorBtn(false);
+        soldOut.SetActive(false);
         OnHandBuildTutorial();
         OnHouseBuild();
+
     }
     public void SetPosBtnGold()
     {
