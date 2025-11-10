@@ -1107,6 +1107,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Box (2)
       objectReference: {fileID: 0}
+    - target: {fileID: 6464986774068254714, guid: b026be477d81686499f534dc60249163, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 8134989401327770364, guid: b026be477d81686499f534dc60249163, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -47481,7 +47485,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &7164742987851179321
 Transform:
   m_ObjectHideFlags: 0
