@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using HAVIGAME;
 using UnityEngine;
+using Unity.VisualScripting;
 
 public class ClassicLevelController : LevelController, IPlayerInputListener
 {
@@ -89,10 +90,16 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         /*foreach (Cell cell in cells) {
             cell.Initialize();
         }
-        generator.Generate(cells);
+        generator.Generate(cells);*/
 
-        CameraController.Instance.UpdateCamera(generator.Bounds);*/
+        //CameraController.Instance.UpdateCamera(generator.Bounds);
     }
+    private void Update()
+    {
+        CameraController.Instance.UpdateCamera(generator.Bounds);
+    }
+
+
 
     private void Start()
     {
@@ -534,17 +541,17 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     #region CHEAT
 #if UNITY_EDITOR
-    private void Update()
-    {
-        if (Input.GetKeyDown(KeyCode.W))
-        {
-            WinLevel();
-        }
-        else if (Input.GetKeyDown(KeyCode.L))
-        {
-            LoseLevel();
-        }
-    }
+    // private void Update()
+    // {
+    //     if (Input.GetKeyDown(KeyCode.W))
+    //     {
+    //         WinLevel();
+    //     }
+    //     else if (Input.GetKeyDown(KeyCode.L))
+    //     {
+    //         LoseLevel();
+    //     }
+    // }
 #endif
     #endregion
 

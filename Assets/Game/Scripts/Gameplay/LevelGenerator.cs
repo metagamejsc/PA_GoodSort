@@ -42,7 +42,7 @@ public class LevelGenerator : MonoBehaviour
         switch (generateSettings.generateType)
         {
             case GenerateType.Standard:
-                //UpdateBounds(cells);
+                UpdateBounds(cells);
                 GenerateLevel(this, cells);
                 LevelHelper.FillElementDataOne(this, cells, layerSettings, generateSettings);
                 break;
@@ -1143,56 +1143,29 @@ public static class LevelHelper
 
 
         //--------------------
-        // for (int a = 0; a < cells.Count; a++)
-        //{
-        // int idSpawn = 0;
-        // if (int.Parse(LunaManager.ins.elementGroup) == 1)
-        // {
-        //     idSpawn = 108;
-        // }
-        // else if (int.Parse(LunaManager.ins.elementGroup) == 4)
-        // {
-        //     idSpawn = 407;
-        // }
-        // else
-        // {
-        //     idSpawn = 901;
-        // }
-        // if (a == 0)
-        // {
-        //     int[] firstCellLayerData = new int[cells[a].Slots.Length];
-        //     firstCellLayerData[0] = idSpawn; // First slot
-        //     firstCellLayerData[1] = 0;   // Middle slot empty
-        //     firstCellLayerData[2] = idSpawn; // Last slot same as first
-        //     cells[a].AddLayer(firstCellLayerData);
-        // }
-        // if (a == 15)
-        // {
-        //     int[] layerData = new int[cells[a].Slots.Length];
-        //     for (int b = 0; b < layerData.Length; b++)
-        //     {
-        //         layerData[b] = idSpawn;
-        //     }
-        //     cells[a].AddLayer(layerData);
-        // }
+        for (int a = 0; a < cells.Count; a++)
+        {
+            int idSpawn = 0;
 
-        // foreach (var cell in cells)
-        // {
-        //     if (cell.Slots.Length >= 20)
-        //     {
-        //         int[] layerData = new int[cell.Slots.Length];
+            idSpawn = 808;
 
-        //         // Set fixed elements in positions 15-20
-        //         for (int i = 15; i <= 20; i++)
-        //         {
-        //             layerData[i] = 901; // Fixed element ID
-        //         }
-
-        //         cell.AddLayer(layerData);
-        //     }
-        // }
-        //}
-        // maxLayer = 0;s
+            if (a == 0)
+            {
+                int[] firstCellLayerData = new int[cells[a].Slots.Length];
+                firstCellLayerData[0] = idSpawn; // First slot
+                firstCellLayerData[1] = 0;   // Middle slot empty
+                firstCellLayerData[2] = idSpawn; // Last slot same as first
+                cells[a].AddLayer(firstCellLayerData);
+            }
+            else if (a == 1)
+            {
+                int[] layerData = new int[cells[a].Slots.Length];
+                layerData[0] = 0; // First slot
+                layerData[1] = idSpawn;   // Middle slot empty
+                layerData[2] = 0; // Last slot same as first
+                cells[a].AddLayer(layerData);
+            }
+        }
         //--------------
         for (int i = 0; i < maxLayer; i++)
         {

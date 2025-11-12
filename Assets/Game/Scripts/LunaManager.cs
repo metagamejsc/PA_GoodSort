@@ -5,6 +5,7 @@ public class LunaManager : MonoBehaviour
 {
     public static LunaManager ins;
     public bool isCreativeEnd = false;
+    public bool canMove = false;
     [LunaPlaygroundField("Speed")] public float speedMoveRow = 0.5f;
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
