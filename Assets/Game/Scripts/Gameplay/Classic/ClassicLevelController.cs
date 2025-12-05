@@ -361,8 +361,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
         if (highlightSlot != null)
         {
-            if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, 0.05f, 0));
-            else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, 0.05f, 0);
+            if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, -0.05f, 0));
+            else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, -0.05f, 0);
 
             highlightVFX.transform.SetParent(highlightSlot.transform, true);
 
@@ -432,8 +432,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         {
             if (highlightSlot != null)
             {
-                if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, 0.05f, 0));
-                else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, 0.05f, 0);
+                if (highlightVFX == null) highlightVFX = ConfigDatabase.Instance.VfxConfig.dragHighlight.Play(highlightSlot.transform.position + new Vector3(0, -0.50f, 0));
+                else highlightVFX.transform.position = highlightSlot.transform.position + new Vector3(0, -0.05f, 0);
 
                 highlightVFX.transform.SetParent(highlightSlot.transform, true);
             }

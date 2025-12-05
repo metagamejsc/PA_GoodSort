@@ -1144,7 +1144,7 @@ public static class LevelHelper
         {
             int idSpawn = 0;
 
-            idSpawn = 108;
+            idSpawn = 804;
 
             if (a == 0)
             {
@@ -1155,6 +1155,14 @@ public static class LevelHelper
                 cells[a].AddLayer(firstCellLayerData);
             }
             if (a == 1)
+            {
+                int[] layerData = new int[cells[a].Slots.Length];
+                layerData[0] = 0; // First slot
+                layerData[1] = idSpawn;   // Middle slot empty
+                layerData[2] = 0; // Last slot same as first
+                cells[a].AddLayer(layerData);
+            }
+            if (a == 8)
             {
                 int[] layerData = new int[cells[a].Slots.Length];
                 layerData[0] = 0; // First slot
