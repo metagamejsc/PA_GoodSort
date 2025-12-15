@@ -19,7 +19,9 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("SoldOut")] public int numberSoldOut=5;
     public float currentTime=30;
     public TextMeshProUGUI txtTime;
-    public SpriteRenderer backGround;
+    public RawImage bgRawImage;
+    [LunaPlaygroundAsset("BG Image")] public Texture bgTexture;
+    [LunaPlaygroundField("BG Color")] public Color bgColor;
     private void Awake()
     {
         ins = this;
@@ -43,6 +45,9 @@ public class LunaManager : MonoBehaviour
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
         Invoke(nameof(ShowEndCard), timeEndCreative);
+        
+        bgRawImage.texture = bgTexture;
+        bgRawImage.color = bgColor;
     }
 
     private void Update()
