@@ -1,3 +1,4 @@
+// Updated AvatarTaskManager.cs with fixed Transform-based edge checking
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -40,6 +41,8 @@ public class AvatarTaskManager : MonoBehaviour
 
     private bool _loseTriggered;
 
+    public Transform leftEdgeTransform; // Transform mốc kiểm tra endgame
+
     public void InitTask()
     {
         taskDataListLayer = new Dictionary<int, int>();
@@ -69,11 +72,12 @@ public class AvatarTaskManager : MonoBehaviour
         }
     }
 
-    private void Start()
+    void Start()
     {
         _loseTriggered = false;
         speedLine = LunaManager.ins.speedLineMoving;
         canvasRect = canvas.GetComponent<RectTransform>();
+
         StartCoroutine(SpawnAvatarTask());
     }
 
@@ -136,7 +140,6 @@ public class AvatarTaskManager : MonoBehaviour
                 }
             }
 
-            // ✅ Thay sprite bằng SkeletonDataAsset
             if (avatarTaskSkeletonAssets != null && avatarTaskSkeletonAssets.Length > 0)
             {
                 avatarTask.SetAvatarSkeleton(avatarTaskSkeletonAssets[rand]);
@@ -180,7 +183,10 @@ public class AvatarTaskManager : MonoBehaviour
 
     void Update()
     {
-        // ✅ Lose khi UI out of left edge
+        foreach (var task in avatarTasks)
+        {
+            task.UpdateDistanceToEdge();
+        }
         if (IsUIOutOfLeftEdge() && !LunaManager.ins.isCreativeEnd)
         {
             if (!_loseTriggered && avatarTasks != null && avatarTasks.Count > 0)
@@ -197,74 +203,49 @@ public class AvatarTaskManager : MonoBehaviour
         {
             warningObject.GetComponent<AudioSource>().mute = true;
         }
-
-        warningObject.SetActive(IsUINearLeftEdge());
+        warningObject.SetActive(IsUINearLeftEdge(3));
     }
 
     public bool IsUIOutOfLeftEdge()
     {
-        if (avatarTasks.Count == 0) return false;
-        if (avatarTasks[0].taskDataList.Count == 0) return false;
+        if (avatarTasks.Count == 0 || avatarTasks[0].taskDataList.Count == 0 || leftEdgeTransform == null) return false;
 
         RectTransform uiElement = avatarTasks[0].GetComponent<RectTransform>();
-
         Vector3[] corners = new Vector3[4];
         uiElement.GetWorldCorners(corners);
 
-        Camera canvasCamera = null;
-        Canvas canvas = uiElement.GetComponentInParent<Canvas>();
-        if (canvas.renderMode == RenderMode.ScreenSpaceOverlay)
+        float leftMostX = corners[0].x;
+        for (int i = 1; i < corners.Length; i++)
         {
-            for (int i = 0; i < corners.Length; i++)
-                corners[i] = RectTransformUtility.WorldToScreenPoint(null, corners[i]);
-        }
-        else
-        {
-            canvasCamera = canvas.worldCamera;
-            for (int i = 0; i < corners.Length; i++)
-                corners[i] = RectTransformUtility.WorldToScreenPoint(canvasCamera, corners[i]);
+            if (corners[i].x < leftMostX)
+                leftMostX = corners[i].x;
         }
 
-        float leftMostX = corners.Min(c => c.x);
-        return leftMostX < 0f;
+        return leftMostX < leftEdgeTransform.position.x;
     }
 
-    public bool IsUINearLeftEdge(float threshold = 50f)
+    public bool IsUINearLeftEdge(float threshold = 1f) // threshold = khoảng cách world space (VD: 0.5 đơn vị Unity)
     {
-        if (avatarTasks.Count == 0) return false;
-        if (avatarTasks[0].taskDataList.Count == 0) return false;
+        if (avatarTasks.Count == 0 || avatarTasks[0].taskDataList.Count == 0 || leftEdgeTransform == null) return false;
 
         RectTransform uiElement = avatarTasks[0].GetComponent<RectTransform>();
-
         Vector3[] corners = new Vector3[4];
         uiElement.GetWorldCorners(corners);
 
-        Camera canvasCamera = null;
-        Canvas canvasComponent = uiElement.GetComponentInParent<Canvas>();
-        if (canvasComponent.renderMode == RenderMode.ScreenSpaceOverlay)
+        float leftMostX = corners[0].x;
+        for (int i = 1; i < corners.Length; i++)
         {
-            for (int i = 0; i < corners.Length; i++)
-                corners[i] = RectTransformUtility.WorldToScreenPoint(null, corners[i]);
-            // Overlay thì threshold theo Screen.width
-            threshold = Screen.width / 6f;
-        }
-        else
-        {
-            canvasCamera = canvasComponent.worldCamera;
-            for (int i = 0; i < corners.Length; i++)
-                corners[i] = RectTransformUtility.WorldToScreenPoint(canvasCamera, corners[i]);
-            threshold = canvasCamera.pixelWidth / 6f;
+            if (corners[i].x < leftMostX)
+                leftMostX = corners[i].x;
         }
 
-        float leftMostX = corners.Min(c => c.x);
-        return leftMostX >= 0 && leftMostX <= threshold;
+        float markerX = leftEdgeTransform.position.x;
+        float distance = leftMostX - markerX;
+
+        return distance >= 0f && distance <= threshold;
     }
 
 
-    /// <summary>
-    /// Play VFX khi 1 task hoàn thành. Ưu tiên dùng ConfigDatabase.VfxConfig.mergeComboText.
-    /// Nếu mergeComboText rỗng/null thì fallback về VfxConfig.merge.
-    /// </summary>
     public void PlayTaskCompleteVfx(Vector3 worldPosition, int comboIndex = -1)
     {
         if (ConfigDatabase.Instance == null || ConfigDatabase.Instance.VfxConfig == null) return;
@@ -283,11 +264,9 @@ public class AvatarTaskManager : MonoBehaviour
             }
         }
 
-        // Fallback
         if (vfxCfg.merge != null)
         {
             vfxCfg.merge.Play(worldPosition, Quaternion.identity);
         }
     }
-
 }

@@ -29,6 +29,9 @@ public class AvatarTask : MonoBehaviour
     public List<GameObject> tickObjects;
     public AnimationCurve moveCurve;
 
+    [Header("UI - Distance")]
+    public Slider distanceSlider;
+
     private bool _losePlayed;
 
     public void SetAvatarSkeleton(SkeletonDataAsset dataAsset)
@@ -46,9 +49,6 @@ public class AvatarTask : MonoBehaviour
         avatarSkeleton.AnimationState.SetAnimation(0, animIdle, true);
     }
 
-    /// <summary>
-    /// Play win 1 lần, xong tự quay lại idle.
-    /// </summary>
     public void PlayWin()
     {
         if (avatarSkeleton == null) return;
@@ -78,7 +78,6 @@ public class AvatarTask : MonoBehaviour
             ElementDatabase.Instance.TryGetDataById(taskDataList[i].id, out ElementData elementData);
             var a = Instantiate(elementData.Prefab, lstImage[i].transform);
             lstImage[i].sprite = a.spriteRenderer.sprite;
-            //lstImage[i].color=new Color(1,1,1,0.7f);
             a.gameObject.SetActive(false);
             lstQlt[i].text = taskDataList[i].qlt.ToString();
         }
@@ -92,8 +91,6 @@ public class AvatarTask : MonoBehaviour
             {
                 taskDataList[i].qlt--;
                 UpdateText();
-
-                // ✅ Win khi FillItem = true
                 PlayWin();
 
                 if (taskDataList[i].qlt <= 0)
@@ -129,17 +126,49 @@ public class AvatarTask : MonoBehaviour
 
     public void TaskComplete()
     {
-        // ✅ Win khi TaskComplete
         PlayWin();
-        
         AvatarTaskManager.Instance.PlayTaskCompleteVfx(transform.position);
         AvatarTaskManager.Instance.avatarTasks.Remove(this);
-        // Giữ nguyên logic scale/destroy như cũ
-        transform.DOMoveX(transform.position.x-15, 1f).SetEase(moveCurve).OnComplete(() =>
+        transform.DOMoveX(transform.position.x - 15, 1f).SetEase(moveCurve).OnComplete(() =>
         {
             Destroy(gameObject);
         });
     }
+
+    public void UpdateDistanceToEdge()
+    {
+        if (distanceSlider == null || AvatarTaskManager.Instance.leftEdgeTransform == null || AvatarTaskManager.Instance.posSpawnAvatarTask == null) return;
+
+        RectTransform rt = GetComponent<RectTransform>();
+        Vector3[] corners = new Vector3[4];
+        rt.GetWorldCorners(corners);
+
+        float leftMostX = corners[0].x;
+        for (int i = 1; i < corners.Length; i++)
+        {
+            if (corners[i].x < leftMostX)
+                leftMostX = corners[i].x;
+        }
+
+        float spawnX = AvatarTaskManager.Instance.posSpawnAvatarTask.position.x;
+        float endX = AvatarTaskManager.Instance.leftEdgeTransform.position.x;
+
+        float totalDistance = spawnX - endX;
+        float currentDistance = Mathf.Clamp(leftMostX - endX, 0, totalDistance);
+        float normalized = Mathf.Clamp01(currentDistance / totalDistance);
+
+        distanceSlider.value = normalized;
+
+        // Đổi màu theo khoảng cách
+        Image fillImage = distanceSlider.fillRect.GetComponent<Image>();
+        if (normalized <= 0.2f)
+            fillImage.color = Color.red;
+        else if (normalized <= 0.5f)
+            fillImage.color = Color.yellow;
+        else
+            fillImage.color = Color.green;
+    }
+
 }
 
 [System.Serializable]
