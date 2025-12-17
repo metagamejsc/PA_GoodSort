@@ -128,6 +128,7 @@ public class AvatarTask : MonoBehaviour
     {
         PlayWin();
         AvatarTaskManager.Instance.PlayTaskCompleteVfx(transform.position);
+        LunaManager.ins.CheckTaskShowEndCard();
         AvatarTaskManager.Instance.avatarTasks.Remove(this);
         transform.DOMoveX(transform.position.x - 15, 1f).SetEase(moveCurve).OnComplete(() =>
         {

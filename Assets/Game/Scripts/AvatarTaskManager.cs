@@ -114,7 +114,7 @@ public class AvatarTaskManager : MonoBehaviour
             posLineUpAvatarTask.anchoredPosition = anchoredPos;
         }
 
-        yield return new WaitForSeconds(1);
+        yield return new WaitForSeconds(0.1f);
         lineMove.DOMoveX(-(-lineMove.position.x + speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
 
         InitTask();

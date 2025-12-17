@@ -22,6 +22,7 @@ public class AudioManager : MonoBehaviour
     }
     public void PlayMusic(Audio audio)
     {
+        Music.Stop();
         Music.PlayOneShot(audio.Clip);
     }
 }

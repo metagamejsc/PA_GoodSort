@@ -1,5 +1,6 @@
 using System;
 using System.Collections;
+using DG.Tweening;
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -10,13 +11,14 @@ public class LunaManager : MonoBehaviour
     public static LunaManager ins;
     public bool isCreativeEnd = false;
     public int currentMove = 0;
+    public int currentTask = 0;
     [LunaPlaygroundField("Move")] public int countMove;
     [LunaPlaygroundField("Speed LineMoving")]public float speedLineMoving;
     [LunaPlaygroundField("Element Group")] public string elementGroup;
     [LunaPlaygroundField("Element Sets")] public int elementSets;
     //[LunaPlaygroundField("Background Color")] public Color BgColor;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative=30;
-    [LunaPlaygroundField("SoldOut")] public int numberSoldOut=5;
+    [LunaPlaygroundField("Số task hoàn thành")] public int numberTask=2;
     public float currentTime=30;
     public TextMeshProUGUI txtTime;
     public RawImage bgRawImage;
@@ -52,6 +54,10 @@ public class LunaManager : MonoBehaviour
 
     private void Update()
     {
+        if (isCreativeEnd)
+        {
+            return;
+        }
         if (currentTime>0)
         {
             currentTime -= Time.deltaTime;
@@ -67,6 +73,14 @@ public class LunaManager : MonoBehaviour
     {
         currentMove++;
         if (currentMove>=countMove)
+        {
+            ShowEndCard();
+        }
+    }
+    public void CheckTaskShowEndCard()
+    {
+        currentTask++;
+        if (currentTask>=numberTask)
         {
             ShowEndCard();
         }
@@ -96,13 +110,19 @@ public class LunaManager : MonoBehaviour
         }
     }
 
-    public void ShowEndCard()
+    public void ShowEndCard(bool isGoToStore=false)
     {
         if (isCreativeEnd)
         {
             return;
         }
 
+        AvatarTaskManager.Instance.lineMove.DOKill();
+        if (isGoToStore)
+        {
+            Debug.Log("isGoToStore true");
+            Luna.Unity.Playable.InstallFullGame();
+        }
         isCreativeEnd = true;
         AudioManager.ins.PlayMusic(ConfigDatabase.Instance.AudioConfig.lose.audios[0]);
         EndCard.SetActive(true);

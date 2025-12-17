@@ -17,7 +17,7 @@ public class DragDropTutorial : Tutorial {
 
     private void Start()
     {
-       //Invoke(nameof(StartTutorial2),1.1f);
+       Invoke(nameof(StartTutorial2),0.5f);
     }
     [ContextMenu("Find")]
     public void Find()

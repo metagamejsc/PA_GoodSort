@@ -600,10 +600,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener {
             {
                 countSoldOut++;
                 Debug.Log("countSoldOut: "+countSoldOut);
-                if (countSoldOut>=LunaManager.ins.numberSoldOut)
-                {
-                    LunaManager.ins.ShowEndCard();
-                }
             }
         }
         foreach (var item in cells) {

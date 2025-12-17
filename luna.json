@@ -1,8 +1,8 @@
 {
     "version": "6.4.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
-    "applicationID": 29138,
-    "creativeName": "GMIS_V35_NgocNDL_ToiNV",
+    "applicationID": 0,
+    "creativeName": "GMIS_V44_DungNV_ToiNV",
     "pgServer": "EU",
     "window": {
         "‐′": true
@@ -85,7 +85,9 @@
             "dotnetVersion": ""
         },
         "assets": {
-            "export": [],
+            "export": [
+                "resources"
+            ],
             "excludes": [
                 "**/Editor/",
                 "**/FacebookSDK/",
@@ -260,7 +262,6 @@
                 "Assets/Game/Textures/Elements/items_size/Beauty_3.png",
                 "Assets/Game/Textures/Elements/items_size/Noel_10.png",
                 "Assets/Game/Textures/Elements/items_size/Beauty_1.png",
-                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
                 "Assets/Game/Data/Elements/Element 8 1.asset",
                 "Assets/Game/Data/Elements/Element 9 14.asset",
                 "Assets/Game/Data/Elements/Element 9 8.asset",
@@ -526,7 +527,102 @@
                 "Assets/Game/Resources/",
                 "Assets/Game/Audios/SoundFX/Gameplay/Bravo.mp3",
                 "Assets/Game/Audios/SoundFX/Gameplay/pick.wav",
-                "Assets/Game/Audios/SoundFX/Gameplay/unbili.mp3"
+                "Assets/Game/Audios/SoundFX/Gameplay/unbili.mp3",
+                "Assets/Game/Textures/Elements/items_size/Convenience_19.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_10.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_11.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_22.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_18.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_5.png",
+                "Assets/Game/Textures/Elements/items_size/Noel_5.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_17.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_3.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_13.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_13.png",
+                "Assets/Game/Textures/Elements/items_size/Book_1.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_4.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_1.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_16.png",
+                "Assets/Game/Textures/Elements/items_size/Frame 39.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_7.png",
+                "Assets/Game/Textures/Elements/items_size/Beauty_2.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_9.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_7.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_9.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_5.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_14.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_18.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_10.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_15.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_6.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_3.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_8.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_17.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_2.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_7.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_10.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_8.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_11.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_21.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_14.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_5.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_1.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_2.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_16.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_4.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_1.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_12.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_19.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_11.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_6.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_6.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_12.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_17.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_15.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_20.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_8.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_13.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_9.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_2.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_15.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_18.png",
+                "Assets/Game/Textures/Elements/items_size/Convenience_14.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_19.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_3.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_16.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_12.png",
+                "Assets/Game/Textures/Elements/items_size/Fast_Food_20.png",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_20.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_8.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_15.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_10.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_19.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_1.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_24.png",
+                "Assets/Game/Textures/Elements/new_item/Gym_7.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_16.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_25.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_7.png",
+                "Assets/Game/Textures/Elements/new_item/Gym_6.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_6.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_22.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_9.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_18.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_2.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_11.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_4.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_17.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_14.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_12.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_3.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_5.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_26.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_20.png",
+                "Assets/Game/Textures/Elements/new_item/Gym_2.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_21.png",
+                "Assets/Game/Textures/Elements/new_item/Gym_3.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_23.png",
+                "Assets/Game/Textures/Elements/new_item/Easter_13.png"
             ],
             "includes": [
                 "Assets/Resources/DOTweenSettings.asset",
@@ -567,25 +663,6 @@
                 "Assets/Game/Data/Elements/Element 1 7.asset",
                 "Assets/Game/Data/Elements/Element 1 10.asset",
                 "Assets/Game/Data/Elements/Element 1 8.asset",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_9.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_8.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_10.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_5.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_14.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_18.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_1.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_17.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_2.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_3.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_15.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_19.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_11.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_13.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_6.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_16.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_12.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_7.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_20.png",
                 "Assets/Game/Textures/V11- Playable Assets (DungNV) (MyTH)/Item/Layer 8.png",
                 "Assets/Game/Textures/V11- Playable Assets (DungNV) (MyTH)/Item/Noel_1.png",
                 "Assets/Game/Textures/V11- Playable Assets (DungNV) (MyTH)/Item/5aa063543902a53c407901fc6a0a77557ead45bddfd8-xXBQcO.png",
@@ -617,7 +694,8 @@
                 "Assets/Game/Audios/SoundFX/Gameplay/cool.mp3",
                 "Assets/Game/Audios/SoundFX/Gameplay/merge.wav",
                 "Assets/Game/Audios/SoundFX/Gameplay/SFX_Ingame_PutDownGood.wav",
-                "Assets/Game/Audios/SoundFX/Gameplay/perfect.mp3"
+                "Assets/Game/Audios/SoundFX/Gameplay/perfect.mp3",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset"
             ]
         },
         "scenes": [
@@ -654,7 +732,7 @@
         "forceBase64": true,
         "graphicsConstraint": 28,
         "genericCheck": true,
-        "disableAntiAliasing": true,
+        "disableAntiAliasing": false,
         "forceStableRandomSeed": false,
         "unusedModules": [
             {
@@ -2623,10 +2701,6 @@
                 "excluded": true
             },
             {
-                "name": "System.IO.TextReader",
-                "excluded": true
-            },
-            {
                 "name": "System.IO.StreamReader",
                 "excluded": true
             },
@@ -2643,15 +2717,7 @@
                 "excluded": true
             },
             {
-                "name": "System.IO.StringReader",
-                "excluded": true
-            },
-            {
                 "name": "System.IO.StringWriter",
-                "excluded": true
-            },
-            {
-                "name": "System.IO.TextReader.NullTextReader",
                 "excluded": true
             },
             {
@@ -2792,10 +2858,6 @@
             },
             {
                 "name": "System.FileNotFoundException",
-                "excluded": true
-            },
-            {
-                "name": "System.IO.Path",
                 "excluded": true
             },
             {
@@ -4332,10 +4394,6 @@
             },
             {
                 "name": "UnityEngine.Joint",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.MeshFilter",
                 "excluded": true
             },
             {
@@ -6668,7 +6726,7 @@
             },
             {
                 "name": "UnityEngine.RectTransform.Edge",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.RemoteNotificationType",
@@ -8323,10 +8381,6 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.LayoutGroup",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.EventSystems.Physics2DRaycaster",
                 "excluded": true
             },
@@ -8339,23 +8393,11 @@
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.Scrollbar",
                 "excluded": true
             },
             {
-                "name": "UnityEngine.UI.Slider",
-                "excluded": true
-            },
-            {
                 "name": "UnityEngine.UI.Toggle",
-                "excluded": true
-            },
-            {
-                "name": "UnityEngine.UI.HorizontalLayoutGroup",
                 "excluded": true
             },
             {
@@ -8460,15 +8502,15 @@
             },
             {
                 "name": "UnityEngine.UI.Slider.Axis",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.Slider.Direction",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.Slider.SliderEvent",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.UI.Toggle.ToggleEvent",
@@ -8484,7 +8526,7 @@
             },
             {
                 "name": "UnityEngine.UI.ILayoutSelfController",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.EventSystems.EventTrigger.TriggerEvent",
@@ -8799,10 +8841,6 @@
                 "excluded": true
             },
             {
-                "name": "DG.Tweening.Core.Easing.EaseCurve",
-                "excluded": true
-            },
-            {
                 "name": "DG.Tweening.Core.Easing.Flash",
                 "excluded": true
             },
@@ -8895,10 +8933,6 @@
                 "excluded": true
             },
             {
-                "name": "DG.Tweening.Plugins.ColorPlugin",
-                "excluded": true
-            },
-            {
                 "name": "DG.Tweening.Plugins.DoublePlugin",
                 "excluded": true
             },
@@ -8924,11 +8958,11 @@
             },
             {
                 "name": "DG.Tweening.Core.Enums.FilterType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "DG.Tweening.Core.Enums.OperationType",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "DG.Tweening.Core.OnDisableBehaviour",
@@ -8995,31 +9029,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Animation",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AnimationState",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AnimationStateAdapter",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AtlasPage",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Bone",
-                "excluded": true
-            },
-            {
                 "name": "Spine.IInterpolation",
-                "excluded": true
-            },
-            {
-                "name": "Spine.MathUtils",
                 "excluded": true
             },
             {
@@ -9027,31 +9037,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Skeleton",
-                "excluded": true
-            },
-            {
                 "name": "Spine.SkeletonBinary",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SkeletonData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SkeletonJson",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Skin",
-                "excluded": true
-            },
-            {
-                "name": "Spine.SlotData",
-                "excluded": true
-            },
-            {
-                "name": "Spine.TransformConstraintData",
                 "excluded": true
             },
             {
@@ -9059,27 +9045,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Atlas",
-                "excluded": true
-            },
-            {
-                "name": "Spine.AtlasAttachmentLoader",
-                "excluded": true
-            },
-            {
-                "name": "Spine.MeshAttachment",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Pow",
-                "excluded": true
-            },
-            {
-                "name": "Spine.RegionAttachment",
-                "excluded": true
-            },
-            {
-                "name": "Spine.TransformConstraint",
                 "excluded": true
             },
             {
@@ -9088,7 +9054,7 @@
             },
             {
                 "name": "Spine.AttachmentLoader",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.Format",
@@ -9104,7 +9070,7 @@
             },
             {
                 "name": "Spine.IHasTextureRegion",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.ISlotTimeline",
@@ -9112,11 +9078,11 @@
             },
             {
                 "name": "Spine.IUpdatable",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "Spine.TextureLoader",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "CellExtension",
@@ -9172,10 +9138,6 @@
             },
             {
                 "name": "DG.Tweening.DOTweenModuleSprite",
-                "excluded": true
-            },
-            {
-                "name": "DG.Tweening.DOTweenModuleUI",
                 "excluded": true
             },
             {
@@ -9283,19 +9245,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Unity.MaterialsTextureLoader",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Unity.MeshGeneratorBuffers",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.MeshRendererBuffers",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.MeshRendererBuffers.SmartMesh",
                 "excluded": true
             },
             {
@@ -9312,10 +9262,6 @@
             },
             {
                 "name": "Spine.Unity.SkeletonDataCompatibility.CompatibilityProblemInfo",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.SkeletonExtensions",
                 "excluded": true
             },
             {
@@ -9340,10 +9286,6 @@
             },
             {
                 "name": "Spine.Unity.SkeletonPartsRenderer",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials",
                 "excluded": true
             },
             {
@@ -9383,15 +9325,7 @@
                 "excluded": true
             },
             {
-                "name": "Spine.Unity.SpineMesh",
-                "excluded": true
-            },
-            {
                 "name": "Spine.Unity.WaitForSpineEvent",
-                "excluded": true
-            },
-            {
-                "name": "TaskData",
                 "excluded": true
             },
             {
@@ -9488,14 +9422,6 @@
             },
             {
                 "name": "Spine.Unity.PointFollower",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.SkeletonRenderer",
-                "excluded": true
-            },
-            {
-                "name": "Spine.Unity.SkeletonAnimation",
                 "excluded": true
             },
             {
@@ -10104,7 +10030,7 @@
                     },
                     {
                         "name": "clipu8",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "clip16",
@@ -16546,23 +16472,23 @@
                 "instanceMethods": [
                     {
                         "name": "FromPaddings",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "vertical#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "horizontal#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -17590,7 +17516,7 @@
                 "instanceMethods": [
                     {
                         "name": "text#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "bytes#get",
@@ -17722,7 +17648,7 @@
                     },
                     {
                         "name": "name#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "name#set",
@@ -18020,7 +17946,7 @@
                     },
                     {
                         "name": "cachedLocalToWorldMatrix#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsChildOf",
@@ -18962,7 +18888,7 @@
                     },
                     {
                         "name": "sharedMaterials#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "localToWorldMatrix#get",
@@ -19088,7 +19014,7 @@
                     },
                     {
                         "name": "anchorMax#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "anchorMin#get",
@@ -19096,7 +19022,7 @@
                     },
                     {
                         "name": "anchorMin#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "offsetMin#get",
@@ -19128,7 +19054,7 @@
                     },
                     {
                         "name": "sizeDelta#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sizeDelta#set",
@@ -19152,11 +19078,11 @@
                     },
                     {
                         "name": "GetWorldCorners",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetInsetAndSizeFromParentEdge",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ForceUpdateRectTransforms",
@@ -19448,7 +19374,7 @@
                     },
                     {
                         "name": "sprite#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "spriteSortPoint#get",
@@ -19988,7 +19914,7 @@
                     },
                     {
                         "name": "material#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "raycastTarget#set",
@@ -19996,7 +19922,7 @@
                     },
                     {
                         "name": "color#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "color#set",
@@ -20020,11 +19946,11 @@
                     },
                     {
                         "name": "OnPopulateMesh",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetPixelAdjustedRect",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnSelect",
@@ -20134,7 +20060,7 @@
                     },
                     {
                         "name": "onCullStateChanged#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "onCullStateChanged#set",
@@ -20236,7 +20162,7 @@
                     },
                     {
                         "name": "sprite#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "overrideSprite#get",
@@ -20248,7 +20174,7 @@
                     },
                     {
                         "name": "type#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "fillMethod#get",
@@ -20292,7 +20218,7 @@
                     },
                     {
                         "name": "material#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "enabled#get",
@@ -20368,11 +20294,11 @@
                     },
                     {
                         "name": "CalculateLayoutInputHorizontal",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CalculateLayoutInputVertical",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetNativeSize",
@@ -21188,15 +21114,15 @@
                 "instanceMethods": [
                     {
                         "name": "getDefaultValue",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "getHashCode",
@@ -21208,7 +21134,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -21774,7 +21700,7 @@
                     },
                     {
                         "name": "Wrap",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CheckMatch",
@@ -21790,11 +21716,11 @@
                     },
                     {
                         "name": "Resize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EnsureCapacity",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CheckRange",
@@ -21830,7 +21756,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Contains",
@@ -21842,7 +21768,7 @@
                     },
                     {
                         "name": "CopyTo",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CopyTo$1",
@@ -21910,7 +21836,7 @@
                     },
                     {
                         "name": "GetEnumerator",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$Generic$IEnumerable$1$GetEnumerator",
@@ -22022,7 +21948,7 @@
                     },
                     {
                         "name": "ToArray",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TrueForAll",
@@ -22048,27 +21974,27 @@
                     },
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "$ctor1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Dispose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "VerifyState",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "moveNext",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "System$Collections$IEnumerator$reset",
@@ -22274,7 +22200,7 @@
                 "instanceMethods": [
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetCurrent",
@@ -22282,7 +22208,7 @@
                     },
                     {
                         "name": "GetNext",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -22792,7 +22718,7 @@
                 "instanceMethods": [
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Clone",
@@ -22806,7 +22732,7 @@
                 "instanceMethods": [
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "addEvent",
@@ -23039,11 +22965,27 @@
                 "staticMethods": [],
                 "instanceMethods": [
                     {
-                        "name": "inherits",
+                        "name": "Awake",
                         "excluded": false
                     },
                     {
-                        "name": "Dispose",
+                        "name": "TryGetDataById",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetDataByIndex",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetCount",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetAll",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetDataById",
                         "excluded": true
                     }
                 ]
@@ -24228,7 +24170,7 @@
                     },
                     {
                         "name": "name#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "vertices#get",
@@ -24312,7 +24254,7 @@
                     },
                     {
                         "name": "subMeshCount#set",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "blendShapeCount#get",
@@ -24428,7 +24370,7 @@
                     },
                     {
                         "name": "SetTriangles$4",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetTriangles",
@@ -24546,7 +24488,7 @@
                     },
                     {
                         "name": "rect#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "border#get",
@@ -25174,7 +25116,7 @@
                     },
                     {
                         "name": "referencePixelsPerUnit#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "sortingLayerName#get",
@@ -25382,7 +25324,7 @@
                     },
                     {
                         "name": "RegisterCanvasElementForLayoutRebuild",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -25484,15 +25426,15 @@
                     },
                     {
                         "name": "AddTriangle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddVert",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddVert$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddVert$2",
@@ -25504,7 +25446,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddUIVertexQuad",
@@ -25756,15 +25698,15 @@
                     },
                     {
                         "name": "Allocate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "MarkLayoutRootForRebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "LayoutComplete",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GraphicUpdateComplete",
@@ -25776,23 +25718,23 @@
                     },
                     {
                         "name": "Rebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformCalculateLayoutInputHorizontal",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformCalculateLayoutInputVertical",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformSetLayoutHorizontal",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PerformSetLayoutVertical",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -26206,7 +26148,7 @@
                     },
                     {
                         "name": "HasElement#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Hidden#get",
@@ -26778,7 +26720,7 @@
                     },
                     {
                         "name": "TextureLoadingMode#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TextureLoadingMode#set",
@@ -26832,7 +26774,7 @@
                     },
                     {
                         "name": "ApplyMaterials",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "CloneAtlasRegionWithMaterial",
@@ -26854,7 +26796,7 @@
                     },
                     {
                         "name": "GenerateSingleSubmeshInstruction",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RequiresMultipleSubmeshesByDrawOrder",
@@ -26862,7 +26804,7 @@
                     },
                     {
                         "name": "GenerateSkeletonRendererInstruction",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TryReplaceMaterials",
@@ -26902,7 +26844,7 @@
                     },
                     {
                         "name": "Begin",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddSubmesh",
@@ -26914,15 +26856,15 @@
                     },
                     {
                         "name": "BuildMeshWithArrays",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ScaleVertexData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetMeshBounds",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddAttachmentTintBlack",
@@ -26930,15 +26872,15 @@
                     },
                     {
                         "name": "FillVertexData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillLateVertexData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillTriangles",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EnsureVertexCapacity",
@@ -27002,7 +26944,7 @@
                     },
                     {
                         "name": "ReadSkeletonData$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "IsLoaded#get",
@@ -27018,23 +26960,23 @@
                     },
                     {
                         "name": "GetAnimationStateData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetSkeletonData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "InitializeWithData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillStateData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetAtlasArray",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27048,11 +26990,11 @@
                     },
                     {
                         "name": "GeometryNotEqual",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Dispose",
@@ -27064,7 +27006,7 @@
                     },
                     {
                         "name": "Set",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27124,7 +27066,7 @@
                     },
                     {
                         "name": "$clone",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27520,11 +27462,11 @@
                     },
                     {
                         "name": "MaterialCount#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PrimaryMaterial#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Reset",
@@ -27536,7 +27478,7 @@
                     },
                     {
                         "name": "GetAtlas",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GenerateMesh",
@@ -27606,7 +27548,7 @@
                     },
                     {
                         "name": "mainTexture#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Skeleton#get",
@@ -27622,11 +27564,11 @@
                     },
                     {
                         "name": "IsValid#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AnimationState#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "MeshGenerator#get",
@@ -27678,55 +27620,55 @@
                     },
                     {
                         "name": "Awake",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDestroy",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Rebuild",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnDisable",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Update",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Update$1",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FixedUpdate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SyncSubmeshGraphicsWithCanvasRenderers",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateAnimationStatus",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "ApplyAnimation",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AfterAnimationApplied",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "LateUpdate",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnCullStateChanged",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "OnBecameVisible",
@@ -27762,7 +27704,7 @@
                     },
                     {
                         "name": "Clear",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TrimRenderers",
@@ -27770,11 +27712,11 @@
                     },
                     {
                         "name": "Initialize",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PrepareInstructionsAndRenderers",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateMesh",
@@ -27782,7 +27724,7 @@
                     },
                     {
                         "name": "UpdateMeshToInstructions",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "HasMultipleSubmeshInstructions",
@@ -27790,15 +27732,15 @@
                     },
                     {
                         "name": "InitMeshBuffers",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DisposeMeshBuffers",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateMeshSingleCanvasRenderer",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateMaterialsMultipleCanvasRenderers",
@@ -27810,7 +27752,7 @@
                     },
                     {
                         "name": "HandleOnDemandLoading",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EnsureCanvasRendererCount",
@@ -27834,7 +27776,7 @@
                     },
                     {
                         "name": "DestroyMeshes",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "EnsureSeparatorPartCount",
@@ -28498,10 +28440,6 @@
                     },
                     {
                         "name": "OnEnable",
-                        "excluded": false
-                    },
-                    {
-                        "name": "GetBounds",
                         "excluded": false
                     },
                     {
@@ -29402,7 +29340,7 @@
                     },
                     {
                         "name": "FilteredOperation",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Flip",
@@ -29588,7 +29526,7 @@
                     },
                     {
                         "name": "To$8",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "To$10",
@@ -29716,7 +29654,7 @@
                     },
                     {
                         "name": "Kill",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Kill$1",
@@ -30036,7 +29974,7 @@
                     },
                     {
                         "name": "DOMove",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOMoveX",
@@ -30192,7 +30130,7 @@
                     },
                     {
                         "name": "DOKill",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "DOKill$1",
@@ -30398,7 +30336,7 @@
                     },
                     {
                         "name": "SetEase",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetEase$1",
@@ -35204,6 +35142,10 @@
                     },
                     {
                         "name": "ClickToShowEndCard",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CheckTaskShowEndCard",
                         "excluded": true
                     }
                 ]
@@ -36670,7 +36612,7 @@
                     },
                     {
                         "name": "StartTutorial2",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -37274,7 +37216,7 @@
                 "instanceMethods": [
                     {
                         "name": "Value#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Value#set",
@@ -37290,7 +37232,7 @@
                     },
                     {
                         "name": "ctor",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -37392,51 +37334,51 @@
                 "instanceMethods": [
                     {
                         "name": "init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SetAvatarSkeleton",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PlayIdle",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PlayWin",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PlayLose",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "PlayLoseOnce",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Init",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "FillItem",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateText",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RemoveTaskData",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "TaskComplete",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "UpdateDistanceToEdge",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -37462,7 +37404,7 @@
                     },
                     {
                         "name": "CheckFillTarget",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SpawnAvatarTask",
@@ -37474,7 +37416,7 @@
                     },
                     {
                         "name": "GetRandomKeyWithRemainingCount",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Update",
@@ -37490,6 +37432,1898 @@
                     },
                     {
                         "name": "PlayTaskCompleteVfx",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.TextReader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Synchronized",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Close",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Peek",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadToEndAsync",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadToEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadBlock",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadLine",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.StringReader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Close",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Dispose$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Peek",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Read$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadToEnd",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadLine",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.TextReader.NullTextReader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Read$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReadLine",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "System.IO.Path",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Combine",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetFileNameWithoutExtension",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetDirectoryName",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetExtension",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.LayoutGroup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "childAlignment#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childAlignment#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "padding#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "padding#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "preferredWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "flexibleWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "preferredHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "flexibleHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "layoutPriority#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rectChildren#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "rectTransform#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "isRootLayoutGroup#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateLayoutInputHorizontal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetChildAlongAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetChildAlongAxis$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetLayoutInputForAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetStartOffset",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetAlignmentOnAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetTotalMinSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetTotalPreferredSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetTotalFlexibleSize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetProperty",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnTransformChildrenChanged",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnRectTransformDimensionsChange",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDidApplyAnimationProperties",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetDirty",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DelayedSetDirty",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "spacing#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "spacing#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childForceExpandWidth#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "childForceExpandWidth#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childForceExpandHeight#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "childForceExpandHeight#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlWidth#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlWidth#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlHeight#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "childControlHeight#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalcAlongAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetChildrenAlongAxis",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetChildSizes",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.Slider",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "fillRect#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "fillRect#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "handleRect#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "handleRect#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "direction#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "direction#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "minValue#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "minValue#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "maxValue#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "maxValue#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "wholeNumbers#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "wholeNumbers#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "value#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "value#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "normalizedValue#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "normalizedValue#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "onValueChanged#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "onValueChanged#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "stepSize#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "axis#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "reverseValue#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetValueWithoutNotify",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Rebuild",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LayoutComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GraphicUpdateComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnEnable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDidApplyAnimationProperties",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateCachedReferences",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ClampValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnRectTransformDimensionsChange",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateVisuals",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateDrag",
+                        "excluded": true
+                    },
+                    {
+                        "name": "MayDrag",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnPointerDown",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnDrag",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnMove",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindSelectableOnLeft",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindSelectableOnRight",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindSelectableOnUp",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindSelectableOnDown",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnInitializePotentialDrag",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetDirection",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConfigureForEntity",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.UI.HorizontalLayoutGroup",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateLayoutInputHorizontal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CalculateLayoutInputVertical",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetLayoutHorizontal",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetLayoutVertical",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Animation",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Timelines#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Timelines#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AnimationState",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Tracks#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "addStart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeStart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addInterrupt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeInterrupt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addDispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeDispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ApplyEventTimelinesOnly",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetListener",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AnimationStateAdapter",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "addStart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeStart",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addInterrupt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeInterrupt",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeEnd",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addDispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeDispose",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addEvent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeEvent",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AtlasPage",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clone",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Bone",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Children#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldToLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "LocalToWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skeleton",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Slots#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DrawOrder#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "PathConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IkConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipX#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipX#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipY#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipY#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetBounds",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SkeletonData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Slots#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Slots#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skins#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skins#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Events#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Events#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Animations#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Animations#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "IkConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "PathConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "TransformConstraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SkeletonJson",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ReadSkeletonData",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Skin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Constraints#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Attachments#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.SlotData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.TransformConstraintData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Bones#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Atlas",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ReadEntry",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CombinePath",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Pages#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Regions#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetEnumerator",
+                        "excluded": true
+                    },
+                    {
+                        "name": "System$Collections$IEnumerable$GetEnumerator",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FlipV",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.AtlasAttachmentLoader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "newBoundingBoxAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "newPathAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "newPointAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "newClippingAttachment",
+                        "excluded": true
+                    },
+                    {
+                        "name": "findRegion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "loadSequence",
+                        "excluded": true
+                    },
+                    {
+                        "name": "newRegionAttachment",
+                        "excluded": false
+                    },
+                    {
+                        "name": "newMeshAttachment",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.MeshAttachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "updateRegion",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.RegionAttachment",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "updateRegion",
+                        "excluded": false
+                    },
+                    {
+                        "name": "computeWorldVertices",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.TransformConstraint",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Bones#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "$ctor1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "toString",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.MaterialsTextureLoader",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Load",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Unload",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.MeshRendererBuffers",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetUpdatedSharedMaterialsArray",
+                        "excluded": false
+                    },
+                    {
+                        "name": "MaterialsChangedInLastUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateSharedMaterials",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetNextMesh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.MeshRendererBuffers.SmartMesh",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Clear",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Dispose",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonExtensions",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetColor$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColor$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColor$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetColorTintBlack",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$4",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetColor$5",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$6",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$7",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetColor$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetLocalScale",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMatrix4x4",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetLocalPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetLocalPosition$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetLocalPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetSkeletonSpacePosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetSkeletonSpacePosition$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWorldPosition",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWorldPosition$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWorldPosition$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWorldPosition$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetQuaternion",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetLocalQuaternion",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetLocalScale",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWorldToLocalMatrix",
+                        "excluded": true
+                    },
+                    {
+                        "name": "WorldToLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetPositionSkeletonSpace",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetMaterial",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetLocalVertices",
+                        "excluded": true
+                    },
+                    {
+                        "name": "GetWorldVertices",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SpineMesh",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewSkeletonMesh",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "TaskData",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.MathUtils",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Sin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Cos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SinDeg",
+                        "excluded": false
+                    },
+                    {
+                        "name": "CosDeg",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Atan2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Clamp",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Plugins.ColorPlugin",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "Reset",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetFrom",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ConvertToStartValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetRelativeEndValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetChangeValue",
+                        "excluded": false
+                    },
+                    {
+                        "name": "GetSpeedBasedDuration",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EvaluateAndApply",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.DOTweenModuleUI",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "DOFade",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOFade$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOFade$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOFade$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOFade$4",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOColor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "DOColor$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOColor$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOColor$3",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOFillAmount",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOGradientColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOFlexibleSize",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOMinSize",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOPreferredSize",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOScale",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPosX",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPosY",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPos3D",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPos3DX",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPos3DY",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorPos3DZ",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorMax",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOAnchorMin",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOPivot",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOPivotX",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOPivotY",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOSizeDelta",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOPunchAnchorPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOShakeAnchorPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOShakeAnchorPos$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOJumpAnchorPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DONormalizedPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOHorizontalNormalizedPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOVerticalNormalizedPos",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOValue",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOCounter",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOText",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOBlendableColor",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOBlendableColor$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOBlendableColor$2",
+                        "excluded": true
+                    },
+                    {
+                        "name": "DOShapeCircle",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "DG.Tweening.Core.Easing.EaseCurve",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Evaluate",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "UnityEngine.MeshFilter",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "mesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "mesh#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "sharedMesh#set",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ctor",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateMeshInHandle",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonRenderer.SpriteMaskInteractionMaterials",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AnyMaterialCreated#get",
+                        "excluded": false
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonRenderer",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "NewSpineGameObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AddSpineComponent",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateMode#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateMode#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CustomMaterialOverride#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "CustomSlotMaterials#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Skeleton#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SkeletonDataAsset#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addGenerateMeshOverride",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeGenerateMeshOverride",
+                        "excluded": true
+                    },
+                    {
+                        "name": "SetMeshSettings",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDisable",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnDestroy",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClearState",
+                        "excluded": true
+                    },
+                    {
+                        "name": "EnsureMeshGeneratorCapacity",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdateMesh",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBecameVisible",
+                        "excluded": true
+                    },
+                    {
+                        "name": "OnBecameInvisible",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindAndApplySeparatorSlots$1",
+                        "excluded": true
+                    },
+                    {
+                        "name": "FindAndApplySeparatorSlots",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ReapplySeparatorSlotNames",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AssignSpriteMaskMaterials",
+                        "excluded": false
+                    },
+                    {
+                        "name": "InitSpriteMaskMaterialsInsideMask",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitSpriteMaskMaterialsOutsideMask",
+                        "excluded": true
+                    },
+                    {
+                        "name": "InitSpriteMaskMaterialsForMaskType",
+                        "excluded": true
+                    },
+                    {
+                        "name": "HandleOnDemandLoading",
+                        "excluded": false
+                    },
+                    {
+                        "name": "SetMaterialSettingsToFixDrawOrder",
+                        "excluded": true
+                    }
+                ]
+            },
+            {
+                "className": "Spine.Unity.SkeletonAnimation",
+                "staticMethods": [],
+                "instanceMethods": [
+                    {
+                        "name": "AddToGameObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "NewSkeletonAnimationGameObject",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationState#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateTiming#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UpdateTiming#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UnscaledTime#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "UnscaledTime#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationName#get",
+                        "excluded": true
+                    },
+                    {
+                        "name": "AnimationName#set",
+                        "excluded": true
+                    },
+                    {
+                        "name": "init",
+                        "excluded": false
+                    },
+                    {
+                        "name": "addOnAnimationRebuild",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeOnAnimationRebuild",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addBeforeApply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeBeforeApply",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addUpdateLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeUpdateLocal",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addUpdateWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeUpdateWorld",
+                        "excluded": true
+                    },
+                    {
+                        "name": "addUpdateComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "removeUpdateComplete",
+                        "excluded": true
+                    },
+                    {
+                        "name": "ClearState",
+                        "excluded": true
+                    },
+                    {
+                        "name": "Initialize",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update$1",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "FixedUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "UpdateAnimationStatus",
+                        "excluded": false
+                    },
+                    {
+                        "name": "ApplyAnimation",
+                        "excluded": false
+                    },
+                    {
+                        "name": "AfterAnimationApplied",
+                        "excluded": false
+                    },
+                    {
+                        "name": "LateUpdate",
+                        "excluded": false
+                    },
+                    {
+                        "name": "OnBecameVisible",
                         "excluded": true
                     }
                 ]
@@ -39593,6 +41427,16 @@
                         "script": "",
                         "ext": "",
                         "name": "Assets/Game/Audios/Music/SFX_UI_BGM_CUT.ogg"
+                    },
+                    {
+                        "channels": 1,
+                        "startTime": "00:25.000",
+                        "endTime": "00:55.000",
+                        "lengthInSeconds": 30.0,
+                        "bitrate": 32,
+                        "script": "",
+                        "ext": "",
+                        "name": "Assets/Game/Audios/Christmas Carols - We Wish You A Merry Christmas (Karaoke Version).mp3"
                     }
                 ]
             },
