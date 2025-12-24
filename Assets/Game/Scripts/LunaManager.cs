@@ -12,17 +12,15 @@ public class LunaManager : MonoBehaviour
     [LunaPlaygroundField("Background Color")] public Color BgColor;
     public RawImage RawImageBG;
     [LunaPlaygroundField("Thời gian")] public int timeEndCreative = 30;
-    [LunaPlaygroundAsset("LogoGame")] public Texture2D logoGame;
+    public Texture2D logoGame;
     public RawImage imgRawLogoGame;
     public float currentTime = 30;
-    public int numberSoldOut = 5;
+    [LunaPlaygroundField("numberSoldOut")]public int numberSoldOut = 5;
     public Text txtTime;
     private void Awake()
     {
         ins = this;
-        RawImageBG.texture = texture2DBG;
-        RawImageBG.color = BgColor;
-        imgRawLogoGame.texture = logoGame;
+       
     }
     public Button[] lstBtnInstall;
     public GameObject EndCard, StartCard, WinCard;
@@ -40,6 +38,8 @@ public class LunaManager : MonoBehaviour
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
         Invoke(nameof(ShowEndCard), timeEndCreative);
+        RawImageBG.texture = texture2DBG;
+        RawImageBG.color = BgColor;
     }
 
     private void Update()

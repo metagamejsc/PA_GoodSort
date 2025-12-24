@@ -15,16 +15,16 @@ MonoBehaviour:
   audioConfig:
     victory:
       audios:
-      - clip: {fileID: 8300000, guid: 381023b889c850a4eb3aad4b14af3dd7, type: 3}
+      - clip: {fileID: 8300000, guid: e72e9155bfc77df418504d7821fc2925, type: 3}
     lose:
       audios:
-      - clip: {fileID: 8300000, guid: ec419c059787ec145802a8b28c8d0053, type: 3}
+      - clip: {fileID: 8300000, guid: b912b8d705c667a41821a476738dfdce, type: 3}
     buttonPress:
       audios:
-      - clip: {fileID: 8300000, guid: 943871cdf651da04ba03c101562f3ed9, type: 3}
+      - clip: {fileID: 8300000, guid: dae9a3acbd763da49be4ed1335718938, type: 3}
     pickElement:
       audios:
-      - clip: {fileID: 8300000, guid: f3a1d873341af8a43bd5495cf6f4715c, type: 3}
+      - clip: {fileID: 8300000, guid: dae9a3acbd763da49be4ed1335718938, type: 3}
     dropElement:
       audios:
       - clip: {fileID: 8300000, guid: ee0ea9bbdfd08464cbcb42eee8f29b09, type: 3}
@@ -47,55 +47,20 @@ MonoBehaviour:
         audios: []
     mergeComboText:
     - particles:
-      - {fileID: 2838751024732315622, guid: f74a12bcb4eb77749a21af3a76cac563, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: 49a0473ce1545fd4086bc12c606e6292, type: 3}
-    - particles:
-      - {fileID: 1086005693611949256, guid: 70de81366278e2e43a8f0629e7ccd4af, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: 69f530f8d8ab2d3489c3bbe8ea695acc, type: 3}
-    - particles:
-      - {fileID: 2148151813042794434, guid: 61567f0cacf1f4247a88c4d08044279d, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: bcdcdc5b08d474d448e6422e009cc439, type: 3}
-    - particles:
-      - {fileID: 2365015965185553246, guid: 98ca1545a5a326d499c15395a449ea82, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: 381023b889c850a4eb3aad4b14af3dd7, type: 3}
-    - particles:
-      - {fileID: 8145106128252619856, guid: 2180466f30da6304d95a29f3318f739d, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: e3ec77bae9026d54786970a4dbe22218, type: 3}
-    - particles:
-      - {fileID: 1476300369419496993, guid: a54a154a3c2127b48bddf113585388a7, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: 18553dc6acca6c24dbf5d041ca35f486, type: 3}
-    - particles:
       - {fileID: 5269074398692245638, guid: 00df12d0fa3cd4048a6a10011183f7ce, type: 3}
       audios:
         audios:
         - clip: {fileID: 8300000, guid: 9c83c81e04015a94d872f61ad4fe85f4, type: 3}
-    - particles:
-      - {fileID: 5577681443997587611, guid: 728504fc9a327c84cb519f10ca35b603, type: 3}
-      audios:
-        audios:
-        - clip: {fileID: 8300000, guid: bea191225386442428ab5c29b1011a7e, type: 3}
     - particles:
       - {fileID: 2394224283531539923, guid: 1dfb2ddfd0434c34dbf8e42a13314726, type: 3}
       audios:
         audios:
         - clip: {fileID: 8300000, guid: 8f2d90f36494efe40b9a87770d77101a, type: 3}
     - particles:
-      - {fileID: 1012822399121246189, guid: 526f6deab0cb3324297ea50195568bce, type: 3}
+      - {fileID: 2365015965185553246, guid: 98ca1545a5a326d499c15395a449ea82, type: 3}
       audios:
         audios:
-        - clip: {fileID: 8300000, guid: 9cfed771de93bee4ea35ef9af8c3dce0, type: 3}
+        - clip: {fileID: 8300000, guid: 381023b889c850a4eb3aad4b14af3dd7, type: 3}
     dragHighlight:
       particles:
       - {fileID: 1429813147671620908, guid: 0811199619cc78340a61f843bdba873d, type: 3}

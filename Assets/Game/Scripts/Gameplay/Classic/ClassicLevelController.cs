@@ -5,6 +5,7 @@ using System.Collections.Generic;
 using System.Linq;
 using HAVIGAME;
 using UnityEngine;
+using Random = UnityEngine.Random;
 
 public class ClassicLevelController : LevelController, IPlayerInputListener
 {
@@ -449,6 +450,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     {
         if (draggingSlot == null) return;
 
+        if (countMoveCurrent >= LunaManager.ins.countMove)
+        {
+            LunaManager.ins.ShowEndCard();
+        }
         switch (inputSource)
         {
             case InputSource.Player:
@@ -525,10 +530,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
         highlightSlot = null;
         draggingSlot = null;
-        if (countMoveCurrent >= LunaManager.ins.countMove)
-        {
-            LunaManager.ins.ShowEndCard();
-        }
     }
     #endregion
 
@@ -589,9 +590,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
             if (slot != null && slot.View != null && slot.View.Instance != null)
             {
                 slot.View.Instance.PlayBounce(new Vector3(1.125f, 0.875f, 1), 0.125f, 0.1f, Ease.Linear, false, () =>
-            {
-
-            });
+                {
+                });
             }
         }
     }
@@ -599,7 +599,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     protected virtual void ResloveElements(Cell cell, Action onCompleteAnimReslove = null)
     {
         //ConfigDatabase.Instance.AudioConfig.mergeElement.Play();
-
+        int a = Random.Range(0, ConfigDatabase.Instance.VfxConfig.mergeComboText.Length);
+        ConfigDatabase.Instance.VfxConfig.mergeComboText[a].Play(cell.transform.position + new Vector3(0, 0f, -1f));
         isResolving = true;
         Debug.Log("ResloveElements");
         cell.PlayCompleteAnimation(() =>

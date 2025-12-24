@@ -7,8 +7,7 @@ public class ElementItem : MonoBehaviour {
     public static readonly Color disabledColor = new Color(0.4f, 0.4f, 0.4f, 1f);
 
     public static readonly int baseColorHash = Shader.PropertyToID("_BaseColor");
-
-    [SerializeField] private MeshRenderer meshRenderer;
+    
     [SerializeField] private SpriteRenderer spriteRenderer;
     [SerializeField] private SpriteRenderer shader;
     [SerializeField] bool is3D = false;
@@ -18,7 +17,7 @@ public class ElementItem : MonoBehaviour {
 
     private void OnEnable()
     {
-        meshRenderer.gameObject.SetActive(is3D);
+       
         if(spriteRenderer != null)
         {
             spriteRenderer?.gameObject.SetActive(!is3D);
@@ -27,12 +26,10 @@ public class ElementItem : MonoBehaviour {
         }
     }
 
-    public Bounds GetBounds() {
-        return meshRenderer.bounds;
-    }
+
 
     public void ShowNormalState() {
-        meshRenderer.material.SetColor(baseColorHash, normalColor);
+        
         if(spriteRenderer != null)
         {
             spriteRenderer.color = normalColor;
@@ -41,7 +38,6 @@ public class ElementItem : MonoBehaviour {
     }
 
     public void ShowDisabledState() {
-        meshRenderer.material.SetColor(baseColorHash, disabledColor);
         if (spriteRenderer != null)
         {
             spriteRenderer.color = disabledColor;
