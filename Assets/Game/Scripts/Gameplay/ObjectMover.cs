@@ -3,6 +3,11 @@ using System.Collections.Generic;
 
 public class ObjectMover : MonoBehaviour
 {
+    public static ObjectMover Instance;
+    private void Awake()
+    {
+        Instance = this;
+    }
     [SerializeField] private List<GameObject> leftMovingObjects = new List<GameObject>();
     [SerializeField] private List<GameObject> rightMovingObjects = new List<GameObject>();
     [SerializeField] private float moveSpeed = 5f;
@@ -10,9 +15,14 @@ public class ObjectMover : MonoBehaviour
     [SerializeField] private float endPositionLeft = -10f;
     [SerializeField] private float startPositionRight = -10f;
     [SerializeField] private float endPositionRight = 10f;
+    [SerializeField] public bool isMoving = false;
 
     private void Update()
     {
+        if (!isMoving)
+        {
+            return;
+        }
         // Move left objects
         foreach (var obj in leftMovingObjects)
         {

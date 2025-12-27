@@ -71,6 +71,7 @@ public class LunaManager : MonoBehaviour
     {
         if (Tutorial != null)
         {
+            
             Tutorial.StopTutorial();
             Tutorial.gameObject.SetActive(false);
         }
@@ -78,6 +79,7 @@ public class LunaManager : MonoBehaviour
         {
             StartCard.SetActive(false);
         }
+        ObjectMover.Instance.isMoving = true;
     }
 
     public void ShowEndCard()
