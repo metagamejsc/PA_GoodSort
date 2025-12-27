@@ -14,6 +14,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
 
     public List<Cell> cells;
+    public Cell tutorialCellA ;
+    public Cell tutorialCellB ;
     protected Slot draggingSlot;
     protected Slot highlightSlot;
     protected ParticleSystem highlightVFX;
@@ -80,6 +82,45 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     {
         CameraController.Instance.UpdateCamera(generator.Bounds);
     }
+    void SetupTutorialCells(Cell cellA, Cell cellB, int elementId)
+    {
+        // clear hết element đang có
+        cellA.DestroyAllElements();
+        cellB.DestroyAllElements();
+
+        // đảm bảo mỗi cell chỉ có 3 slot
+        Slot[] slotsA = cellA.Slots.Take(2).ToArray();
+        Slot[] slotsB = cellB.Slots.Take(2).ToArray();
+
+        ElementData data = ElementDatabase.Instance.GetDataById(elementId);
+
+        // fill 3 item giống nhau cho cell A
+        foreach (var slot in slotsA)
+        {
+            ElementItem item = Instantiate(
+                data.Prefab,
+                slot.View.Container.position,
+                Quaternion.identity,
+                Generator.ElementsContainer
+            );
+
+            slot.Cell.TakeElement(slot, item, data, false);
+        }
+
+        // fill 3 item giống nhau cho cell B
+        foreach (var slot in slotsB)
+        {
+            ElementItem item = Instantiate(
+                data.Prefab,
+                slot.View.Container.position,
+                Quaternion.identity,
+                Generator.ElementsContainer
+            );
+
+            slot.Cell.TakeElement(slot, item, data, false);
+        }
+    }
+
     public override void StartLevel()
     {
         base.StartLevel();
@@ -106,7 +147,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         base.OnStartLevel();
         startedTime = Time.time;
         TotalMove = 0;
-
+        int tutorialElementId = 101;
+        
         //infomation.OnStarted();
 
         //bagColllector = new BagColllector(gamePanel.ElementSpecialView);
@@ -116,7 +158,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
         FillElements();
 
-
+        SetupTutorialCells(tutorialCellA, tutorialCellB, tutorialElementId);
         int seconds = generator.Duration;
 
         StartCountdown(seconds);

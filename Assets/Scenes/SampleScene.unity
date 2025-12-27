@@ -2479,6 +2479,10 @@ PrefabInstance:
       propertyPath: bounds.m_Extent.y
       value: 10.049999
       objectReference: {fileID: 0}
+    - target: {fileID: 3513840578725027243, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_Name
+      value: cell_3_full_B
+      objectReference: {fileID: 0}
     - target: {fileID: 4302588366896773032, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: m_Name
       value: Level_2
@@ -2487,18 +2491,22 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: -50
       objectReference: {fileID: 0}
+    - target: {fileID: 5672290213731175066, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: m_Name
+      value: cell_3 (3)_A
+      objectReference: {fileID: 0}
     - target: {fileID: 6062702861545438029, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: hintCells.Array.size
-      value: 21
+      value: 2
       objectReference: {fileID: 0}
     - target: {fileID: 6062702861545438029, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: hintCells.Array.data[0]
       value: 
-      objectReference: {fileID: 120174209}
+      objectReference: {fileID: 230575480}
     - target: {fileID: 6062702861545438029, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: hintCells.Array.data[1]
       value: 
-      objectReference: {fileID: 230575480}
+      objectReference: {fileID: 345754611}
     - target: {fileID: 6062702861545438029, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: hintCells.Array.data[2]
       value: 
@@ -2583,6 +2591,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 10.5
       objectReference: {fileID: 0}
+    - target: {fileID: 7264884979513340365, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: tutorialCellA
+      value: 
+      objectReference: {fileID: 230575480}
+    - target: {fileID: 7264884979513340365, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
+      propertyPath: tutorialCellB
+      value: 
+      objectReference: {fileID: 345754611}
     - target: {fileID: 7264884979513340365, guid: be3585c18bc1c1a43b42f9f50677ea8d, type: 3}
       propertyPath: cells.Array.size
       value: 35

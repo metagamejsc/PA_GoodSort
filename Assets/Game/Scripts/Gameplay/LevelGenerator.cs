@@ -867,81 +867,53 @@ public static class LevelHelper {
     public static void FillElementData(LevelGenerator generator, List<Cell> cells, LayerSettings[] layerSettings, GenerateSettings generateSettings) {
         randomBagElements.Clear();
 
-        int maxLayer = layerSettings.Length;
+        int i = 0;
 
-        foreach (var item in cells) {
-            item.ClearAllLayer();
+        if (i < layerSettings.Length)
+        {
+            LayerSettings layerSetting = layerSettings[i];
 
-            if (item.Settings.Length > maxLayer) {
-                maxLayer = item.Settings.Length;
+            foreach (int sets in layerSetting.Sets)
+            {
+                if (randomBagElements.ContainsKey(sets))
+                    randomBagElements[sets] += 3;
+                else
+                    randomBagElements.Add(sets, 3);
             }
         }
 
-        for (int i = 0; i < maxLayer; i++) {
+        order.Clear();
+        foreach (var cell in cells)
+        {
+            if (i < cell.Settings.Length)
+                order.Add(cell);
+        }
 
-            if (i < layerSettings.Length) {
-                LayerSettings layerSetting = layerSettings[i];
+        order.Sort((b, a) =>
+        {
+            return a.Settings[i].CompareTo(b.Settings[i]);
+        });
 
-                foreach (int sets in layerSetting.Sets) {
-                    if (randomBagElements.ContainsKey(sets)) {
-                        randomBagElements[sets] += 3;
-                    } else {
-                        randomBagElements.Add(sets, 3);
-                    }
-                }
-            }
+        foreach (var cell in order)
+        {
+            int amount = cell.Settings[i];
+            randomBagIndexs.Clear();
 
-            order.Clear();
+            for (int j = 0; j < cell.Slots.Length; j++)
+                randomBagIndexs.Add(j);
 
-            foreach (var cell in cells) {
-                if (i < cell.Settings.Length) {
-                    order.Add(cell);
-                }
-            }
+            if (amount <= cell.Slots.Length)
+            {
+                int[] layerData = new int[cell.Slots.Length];
 
-            order.Sort((b, a) => {
-                return a.Settings[i].CompareTo(b.Settings[i]);
-            });
-
-            foreach (var cell in order) {
-                int amount = cell.Settings[i];
-
-                randomBagIndexs.Clear();
-
-                for (int j = 0; j < cell.Slots.Length; j++) {
-                    randomBagIndexs.Add(j);
+                for (int k = 0; k < amount; k++)
+                {
+                    int index = GetRandom(randomBagIndexs);
+                    int element = GetRandom(randomBagElements, 2, 3);
+                    layerData[index] = element;
                 }
 
-                if (amount <= cell.Slots.Length) {
-
-                    int[] layerData = new int[cell.Slots.Length];
-
-                    for (int k = 0; k < amount; k++) {
-                        int index = GetRandom(randomBagIndexs);
-
-                        int element = 0;
-
-                        switch (k) {
-                            case 1:
-                                if (generateSettings.duplicateChance >= UnityEngine.Random.Range(0f, 1f)) {
-                                    element = GetRandomWithDuplicate(randomBagElements, layerData);
-                                } else {
-                                    element = GetRandomWithIgnore(randomBagElements, layerData);
-                                }
-                                break;
-                            case 2:
-                                element = GetRandomWithIgnore(randomBagElements, layerData);
-                                break;
-                            default:
-                                element = GetRandom(randomBagElements, 2, 3);
-                                break;
-                        }
-
-                        layerData[index] = element;
-                    }
-
-                    cell.AddLayer(layerData);
-                }
+                cell.AddLayer(layerData);
             }
         }
     }

@@ -21833,7 +21833,7 @@
                     },
                     {
                         "name": "DestroyAllElements",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "Destroy$1",
@@ -23677,7 +23677,7 @@
                     },
                     {
                         "name": "GetDataById",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -27035,7 +27035,7 @@
                     },
                     {
                         "name": "ElementsContainer#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GenerateSettings#get",
@@ -28071,7 +28071,7 @@
                     },
                     {
                         "name": "Generator#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "BoosterUsed#get",
@@ -28196,6 +28196,10 @@
                     {
                         "name": "DoubleStars",
                         "excluded": true
+                    },
+                    {
+                        "name": "SetupTutorialCells",
+                        "excluded": false
                     }
                 ]
             },
@@ -37727,6 +37731,10 @@
                     },
                     {
                         "name": "Update",
+                        "excluded": false
+                    },
+                    {
+                        "name": "Awake",
                         "excluded": false
                     }
                 ]
