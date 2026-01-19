@@ -5,6 +5,13 @@ using HAVIGAME.UI;
 using UnityEngine;
 
 public class DragDropTutorial : Tutorial {
+    public static DragDropTutorial Instance;
+
+    private void Awake()
+    {
+        Instance = this;
+    }
+
     [SerializeField] private TutorialPointer pointer;
     [SerializeField]private ClassicLevelController classicLevelController;
     public override bool Playable => true;

@@ -34,6 +34,7 @@ public class Cell : MonoBehaviour
     public List<int[]> LayerDatas => layerDatas;
 
     public int LayerCount => layerDatas.Count;
+    public bool isSoldOut = false;
 
     public bool CanSelect => canSelect;
 
@@ -88,7 +89,7 @@ public class Cell : MonoBehaviour
             {
                 if (!slot.IsEmpty) return true;
             }
-            soldOut.SetActive(true);
+            //soldOut.SetActive(true);
             //gameObject.SetActive(false);
             return false;
         }
@@ -137,6 +138,8 @@ public class Cell : MonoBehaviour
                     if (slots[i].View.Data != data) return false;
                 }
 
+                isSoldOut = true;
+                soldOut.SetActive(true);
                 return true;
             }
             else

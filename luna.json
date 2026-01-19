@@ -2,7 +2,7 @@
     "version": "6.4.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "GMIS_V45_DungNV_ToiNV",
+    "creativeName": "GMIS_V47_DungNV_ToiNV",
     "pgServer": "EU",
     "window": {
         "‐′": true
@@ -604,21 +604,11 @@
                 "Assets/Game/Textures/Elements/new_item/Easter_23.png",
                 "Assets/Game/Textures/Elements/new_item/Easter_13.png",
                 "Assets/Game/Resources/Games/Elements/Element 1 17.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 1 15.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 1 13.prefab",
                 "Assets/Game/Data/Elements/Element 1 17.asset",
-                "Assets/Game/Data/Elements/Element 1 14.asset",
-                "Assets/Game/Resources/Games/Elements/Element 1 12.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 1 18.prefab",
-                "Assets/Game/Data/Elements/Element 1 12.asset",
-                "Assets/Game/Data/Elements/Element 1 13.asset",
-                "Assets/Game/Data/Elements/Element 1 15.asset",
                 "Assets/Game/Resources/Games/Elements/Element 1 16.prefab",
                 "Assets/Game/Data/Elements/Element 1 20.asset",
-                "Assets/Game/Data/Elements/Element 1 11.asset",
                 "Assets/Game/Data/Elements/Element 1 16.asset",
-                "Assets/Game/Resources/Games/Elements/Element 1 14.prefab",
-                "Assets/Game/Resources/Games/Elements/Element 1 11.prefab",
                 "Assets/Game/Data/Elements/Element 1 19.asset",
                 "Assets/Game/Data/Elements/Element 1 18.asset",
                 "Assets/Game/Resources/Games/Elements/Element 1 20.prefab",
@@ -772,7 +762,17 @@
                 "Assets/Audio/merge.wav",
                 "Assets/Audio/SFX_Ingame_PutDownGood.wav",
                 "Assets/Audio/perfect.mp3",
-                "Assets/Audio/Shakira - Try Everything (Official Video).mp3"
+                "Assets/Audio/Shakira - Try Everything (Official Video).mp3",
+                "Assets/Game/Resources/Games/Elements/Element 1 15.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 1 13.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 1 12.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 1 14.prefab",
+                "Assets/Game/Resources/Games/Elements/Element 1 11.prefab",
+                "Assets/Game/Data/Elements/Element 1 14.asset",
+                "Assets/Game/Data/Elements/Element 1 12.asset",
+                "Assets/Game/Data/Elements/Element 1 13.asset",
+                "Assets/Game/Data/Elements/Element 1 15.asset",
+                "Assets/Game/Data/Elements/Element 1 11.asset"
             ]
         },
         "scenes": [
@@ -7275,7 +7275,7 @@
             },
             {
                 "name": "UnityEngine.SpriteTileMode",
-                "excluded": true
+                "excluded": false
             },
             {
                 "name": "UnityEngine.StackTraceLogType",
@@ -19747,15 +19747,15 @@
                     },
                     {
                         "name": "size#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "tileMode#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "adaptiveModeThreshold#get",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "spriteSortPoint#get",
@@ -25243,7 +25243,7 @@
                     },
                     {
                         "name": "Get9TiledMesh",
-                        "excluded": true
+                        "excluded": false
                     }
                 ]
             },
@@ -37442,6 +37442,10 @@
                     {
                         "name": "Find",
                         "excluded": true
+                    },
+                    {
+                        "name": "Awake",
+                        "excluded": false
                     }
                 ]
             },

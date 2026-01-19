@@ -37,7 +37,7 @@ public class LevelGenerator : MonoBehaviour {
     public void Generate(List<Cell> cells) {
         switch (generateSettings.generateType) {
             case GenerateType.Standard:
-                UpdateBounds(cells);
+                //UpdateBounds(cells);
                 GenerateLevel(this, cells);
                 LevelHelper.FillElementData(this, cells, layerSettings, generateSettings);
                 break;
@@ -48,7 +48,7 @@ public class LevelGenerator : MonoBehaviour {
                 break;
         }
     }
-    private void UpdateBounds(List<Cell> cells) {
+    public void UpdateBounds(List<Cell> cells) {
             float xMin = float.MaxValue;
             float xMax = float.MinValue;
             float yMin = float.MaxValue;

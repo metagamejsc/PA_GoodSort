@@ -55,6 +55,7 @@ public class PlayerInputHandler : MonoBehaviour, IPointerDownHandler, IDragHandl
 
         if (listener != null) {
             listener.OnPointerDown(eventData.position);
+            
         }
         else
         {

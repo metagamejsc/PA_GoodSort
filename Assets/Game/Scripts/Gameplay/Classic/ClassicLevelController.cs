@@ -14,6 +14,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
 
     public List<Cell> cells;
+    public List<Cell> cellsCaculateBound;
     public Cell tutorialCellA ;
     public Cell tutorialCellB ;
     protected Slot draggingSlot;
@@ -72,7 +73,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
             cell.Initialize();
         }
         generator.Generate(cells);
-
+        generator.UpdateBounds(cellsCaculateBound);
         CameraController.Instance.UpdateCamera(generator.Bounds);
 
         OnStartLevel();
@@ -360,7 +361,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         if (raycaster.ScreenRaycast(screenPoint, out RaycastHit hit))
         {
             Slot hitSlot = hit.collider.GetComponent<Slot>();
-
+            if (hitSlot.Cell.isSoldOut)
+            {
+                return;
+            }
             if (hitSlot != null)
             {
                 if (!hitSlot.Cell.CanSelect)
@@ -437,7 +441,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         if (raycaster.WorldRaycast(hitPoint, out RaycastHit hit))
         {
             Slot hitSlot = hit.collider.GetComponent<Slot>();
-
+            if (hitSlot.Cell.isSoldOut)
+            {
+                return;
+            }
             if (hitSlot != null && hitSlot != draggingSlot && !hitSlot.Cell.IsLocked && hitSlot.Cell.CanTakeElement)
             {
                 if (hitSlot.IsEmpty)
