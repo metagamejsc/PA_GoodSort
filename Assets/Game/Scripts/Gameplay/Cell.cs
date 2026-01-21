@@ -51,8 +51,8 @@ public class Cell : MonoBehaviour
         get
         {
 
-            return !HasElement;
-            //return false;
+            //return !HasElement;
+            return false;
         }
     }
 

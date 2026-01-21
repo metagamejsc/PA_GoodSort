@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using System.Collections.Generic;
 
@@ -21,6 +22,11 @@ public class ObjectMover : MonoBehaviour
     [SerializeField] private float endPositionDown = -10f;
 
     [SerializeField] public bool isMoving = false;
+
+    private void Start()
+    {
+        moveSpeed = LunaManager.ins.speedLine;
+    }
 
     private void Update()
     {

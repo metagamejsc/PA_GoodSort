@@ -16,6 +16,7 @@ public class LunaManager : MonoBehaviour
     public RawImage imgRawLogoGame;
     public float currentTime = 30;
     [LunaPlaygroundField("numberSoldOut")]public int numberSoldOut = 5;
+    [LunaPlaygroundField("Speed Line")]public float speedLine=0.5f;
     public Text txtTime;
     private void Awake()
     {
