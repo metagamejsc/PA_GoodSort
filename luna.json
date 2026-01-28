@@ -2,7 +2,7 @@
     "version": "6.4.0",
     "projectId": "b5d92102d9c73774abcded9bcabbbb35",
     "applicationID": 24314,
-    "creativeName": "GMIS_V49_DungNV_ToiNV",
+    "creativeName": "GMIS_V50_DungNV_ToiNV",
     "pgServer": "EU",
     "window": {
         "‐′": true
@@ -441,7 +441,6 @@
                 "Assets/Game/Resources/Games/Elements/Element 11 13.prefab",
                 "Assets/Game/Resources/Games/Elements/Element 13 5.prefab",
                 "Assets/Game/Spines/UI/InGame/CellLock/lock.png",
-                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
                 "Assets/Game/Textures/UI/clock_box/0.Demo.png",
                 "Assets/Game/Audios/SoundFX/Gameplay/SFX_Ingame_Confetti.ogg",
                 "Assets/Game/Textures/Elements/items_size/Book_7.png",
@@ -452,7 +451,6 @@
                 "Assets/Game/Textures/Elements/items_size/Fast_Food_11.png",
                 "Assets/Game/Textures/Elements/items_size/hello_kitty_4.png",
                 "Assets/Game/Textures/Elements/items_size/Convenience_22.png",
-                "Assets/Game/Textures/Elements/items_size/Toy_Store_18.png",
                 "Assets/Game/Textures/Elements/items_size/Toy_Store_5.png",
                 "Assets/Game/Textures/Elements/items_size/Noel_5.png",
                 "Assets/Game/Textures/Elements/items_size/Toy_Store_17.png",
@@ -772,7 +770,9 @@
                 "Assets/Game/Data/Elements/Element 1 12.asset",
                 "Assets/Game/Data/Elements/Element 1 13.asset",
                 "Assets/Game/Data/Elements/Element 1 15.asset",
-                "Assets/Game/Data/Elements/Element 1 11.asset"
+                "Assets/Game/Data/Elements/Element 1 11.asset",
+                "Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset",
+                "Assets/Game/Textures/Elements/items_size/Toy_Store_18.png"
             ]
         },
         "scenes": [
@@ -33745,7 +33745,7 @@
                     },
                     {
                         "name": "ResizeInternalArray",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "AddFloatToInternalTextBackingArray",
@@ -33845,7 +33845,7 @@
                     },
                     {
                         "name": "ResizeLineExtents",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "GetTextInfo",
@@ -33857,11 +33857,11 @@
                     },
                     {
                         "name": "InsertNewLine",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "RestoreWordWrappingState",
-                        "excluded": true
+                        "excluded": false
                     },
                     {
                         "name": "SaveSpriteVertexInfo",
