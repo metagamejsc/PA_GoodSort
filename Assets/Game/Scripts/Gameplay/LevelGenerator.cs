@@ -1144,7 +1144,7 @@ public static class LevelHelper
         {
             int idSpawn = 0;
 
-            idSpawn = 1304;
+            idSpawn = 1404;
 
             if (a == 0)
             {
