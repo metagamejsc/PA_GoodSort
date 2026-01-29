@@ -44,7 +44,7 @@ public class LunaManager : MonoBehaviour
         StartCard.SetActive(true);
         currentTime = timeEndCreative;
 
-        //Invoke(nameof(ShowEndCard), timeEndCreative);
+        Invoke(nameof(ShowEndCard), timeEndCreative);
     }
 
     private void Update()
