@@ -20,6 +20,7 @@ public class AvatarTaskManager : MonoBehaviour
     }
 
     public ClassicLevelController classicLevelController;
+    public bool isTutorial = false;
     public float timeSpawn = 3f;
 
     public AvatarTask avatarTaskPrefab;
@@ -78,7 +79,15 @@ public class AvatarTaskManager : MonoBehaviour
         speedLine = LunaManager.ins.speedLineMoving;
         canvasRect = canvas.GetComponent<RectTransform>();
 
-        StartCoroutine(SpawnAvatarTask());
+        //StartCoroutine(SpawnAvatarTask());
+    }
+    public void CheckTutorial()
+    {
+        if (!isTutorial)
+        {
+            isTutorial = true;
+            lineMove.DOMoveX(-(-lineMove.position.x + speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
+        }
     }
 
     public bool CheckFillTarget(int id, out AvatarTask avatarTask)
@@ -115,14 +124,14 @@ public class AvatarTaskManager : MonoBehaviour
         }
 
         yield return new WaitForSeconds(0.1f);
-        lineMove.DOMoveX(-(-lineMove.position.x + speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
+        //lineMove.DOMoveX(-(-lineMove.position.x + speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
 
         InitTask();
 
         var rand = 0;
         _loseTriggered = false;
 
-        while (HasAvailableTasks(taskDataListLayer)&& !LunaManager.ins.isCreativeEnd)
+        while (HasAvailableTasks(taskDataListLayer) && !LunaManager.ins.isCreativeEnd)
         {
             AvatarTask avatarTask = Instantiate(avatarTaskPrefab, posSpawnAvatarTask.position, Quaternion.identity, transSpawnAvatarTask);
             int amountToTake = 3;

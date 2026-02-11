@@ -158,7 +158,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -11
   m_Sprite: {fileID: 21300000, guid: 3fdd1a701897bfc47b27a5ecb33c9f23, type: 3}
-  m_Color: {r: 0.17254902, g: 0.54901963, b: 0.12941177, a: 1}
+  m_Color: {r: 1, g: 0.9450981, b: 0.82745105, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -512,7 +512,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6886259153971192814, guid: 397d19d8f7725844cb262baf1cad583e, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects:
@@ -621,6 +621,10 @@ PrefabInstance:
       propertyPath: m_Size.x
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 8496551738623894247, guid: 60347583d544a474d9336395d6a2f0e5, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 1550655273731664451, guid: 60347583d544a474d9336395d6a2f0e5, type: 3}
     m_RemovedGameObjects: []
@@ -711,6 +715,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: shadow (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 6886259153971192814, guid: 397d19d8f7725844cb262baf1cad583e, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 4522879204876458441, guid: 397d19d8f7725844cb262baf1cad583e, type: 3}
     m_RemovedGameObjects:
@@ -774,7 +782,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_Sprite: {fileID: 21300000, guid: 49070eca42c0f0f47b3c43860b41361f, type: 3}
-  m_Color: {r: 0.039215688, g: 0.34509805, b: 0, a: 1}
+  m_Color: {r: 0.7960785, g: 0.6313726, b: 0.43137258, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -848,6 +856,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: shadow (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 6886259153971192814, guid: 397d19d8f7725844cb262baf1cad583e, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents:
     - {fileID: 4522879204876458441, guid: 397d19d8f7725844cb262baf1cad583e, type: 3}
     m_RemovedGameObjects:
@@ -911,7 +923,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: -1
   m_Sprite: {fileID: 21300000, guid: 3fdd1a701897bfc47b27a5ecb33c9f23, type: 3}
-  m_Color: {r: 0.03137255, g: 0.25882354, b: 0, a: 1}
+  m_Color: {r: 0.92549026, g: 0.7686275, b: 0.5294118, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -1002,6 +1014,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 5496584530948508667}
     m_Modifications:
+    - target: {fileID: 986667825670501920, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1124957595848949953, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -1009,6 +1025,14 @@ PrefabInstance:
     - target: {fileID: 2176392089502357439, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       propertyPath: m_Name
       value: box_3x2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2176392089502357439, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3795017427200398623, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4328175573542902684, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       propertyPath: m_LocalPosition.z
@@ -1058,15 +1082,19 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: 0.93
       objectReference: {fileID: 0}
+    - target: {fileID: 8894065766483634960, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects:
     - targetCorrespondingSourceObject: {fileID: 1537106036814699198, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       insertIndex: 1
-      addedObject: {fileID: 2428476528374811047}
+      addedObject: {fileID: 3720474157425853879}
     - targetCorrespondingSourceObject: {fileID: 1537106036814699198, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       insertIndex: 2
-      addedObject: {fileID: 3720474157425853879}
+      addedObject: {fileID: 2428476528374811047}
     - targetCorrespondingSourceObject: {fileID: 1537106036814699198, guid: 53afb455cf2874d4d958fcf8be235afa, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1575438784401727520}

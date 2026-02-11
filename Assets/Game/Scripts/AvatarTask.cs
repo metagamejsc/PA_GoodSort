@@ -126,6 +126,7 @@ public class AvatarTask : MonoBehaviour
 
     public void TaskComplete()
     {
+        AvatarTaskManager.Instance.CheckTutorial();
         PlayWin();
         AvatarTaskManager.Instance.PlayTaskCompleteVfx(transform.position);
         LunaManager.ins.CheckTaskShowEndCard();
