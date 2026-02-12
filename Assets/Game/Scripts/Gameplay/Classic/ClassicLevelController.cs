@@ -71,8 +71,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         }
         generator.Generate(cells);
 
-        CameraController.Instance.UpdateCamera(generator.Bounds);
-
+        //CameraController.Instance.UpdateCamera(generator.Bounds);
+        //UpdateCamera();
         OnStartLevel();
     }
     [ContextMenu("UpdateCamera")]

@@ -1153,9 +1153,9 @@ public static class LevelHelper
             if (a == 0)
             {
                 int[] firstCellLayerData = new int[cells[a].Slots.Length];
-                firstCellLayerData[0] = 203; // First slot
-                firstCellLayerData[1] = 205;   // Middle slot empty
-                firstCellLayerData[2] = 204; // Last slot same as first
+                firstCellLayerData[0] = 902; // First slot
+                firstCellLayerData[1] = 903;   // Middle slot empty
+                firstCellLayerData[2] = 906; // Last slot same as first
                 cells[a].AddLayer(firstCellLayerData);
             }
             // if (a == 1)

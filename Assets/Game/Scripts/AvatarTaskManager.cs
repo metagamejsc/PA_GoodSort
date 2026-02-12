@@ -39,6 +39,8 @@ public class AvatarTaskManager : MonoBehaviour
     public Transform lineMove;
     public float speedLine;
     public GameObject warningObject;
+    //--
+    public GameObject BlurTutorial;
 
     private bool _loseTriggered;
 
@@ -86,7 +88,12 @@ public class AvatarTaskManager : MonoBehaviour
         if (!isTutorial)
         {
             isTutorial = true;
+            BlurTutorial.SetActive(false);
             lineMove.DOMoveX(-(-lineMove.position.x + speedLine), 1f).SetLoops(-1, LoopType.Incremental).SetEase(Ease.Linear);
+        }
+        else
+        {
+            print("Đã hoàn thành tutorial rồi");
         }
     }
 
