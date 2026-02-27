@@ -138,8 +138,8 @@ public class Cell : MonoBehaviour
                     if (slots[i].View.Data != data) return false;
                 }
 
-                isSoldOut = true;
-                soldOut.SetActive(true);
+                //isSoldOut = true;
+                //soldOut.SetActive(true);
                 return true;
             }
             else

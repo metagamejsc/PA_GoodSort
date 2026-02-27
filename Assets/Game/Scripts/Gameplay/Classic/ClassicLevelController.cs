@@ -38,7 +38,12 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     public List<Cell> Cells => cells;
     public bool IsResolving => isResolving;
     public bool IsUsingBooster => isUsingBooster;
+    private bool isBubbleMiniLevel = false;
+    private Action onBubbleMiniWin;
+    private Action onBubbleMiniLose;
 
+    [SerializeField] private List<Cell> miniLevelCells; // đúng 3 cells dùng cho mini-level
+    [SerializeField] private int miniLevelMoveLimit = 20; // tùy bạn
     public int BoosterUsed => boosterUsed;
     public int TotalMove
     {
@@ -74,7 +79,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         }
         generator.Generate(cells);
         generator.UpdateBounds(cellsCaculateBound);
-        CameraController.Instance.UpdateCamera(generator.Bounds);
+        //CameraController.Instance.UpdateCamera(generator.Bounds);
 
         OnStartLevel();
     }
@@ -139,8 +144,8 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     private void Start()
     {
-        LoadLevelOption levelOption = LoadLevelOption.Create(1, null, null);
-        Initilaze(levelOption, null);
+        //LoadLevelOption levelOption = LoadLevelOption.Create(1, null, null);
+        //Initilaze(levelOption, null);
     }
     [ContextMenu("OnStartLevel")]
     protected override void OnStartLevel()
@@ -232,7 +237,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 
     public override void WinLevel(bool isWinBySkip = false)
     {
-        base.WinLevel();
+        base.WinLevel(isWinBySkip);
         LunaManager.ins.ShowWinCard();
     }
 
@@ -240,18 +245,40 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     {
         base.OnWinLevel(isWinBySkip);
 
+        Debug.Log("OnWinLevel");
+        if (isBubbleMiniLevel)
+        {
+            Debug.Log("Win mini level");
+            isBubbleMiniLevel = false;
+
+            // Ẩn level mini
+            gameObject.SetActive(false);
+
+            onBubbleMiniWin?.Invoke();
+            onBubbleMiniWin = null;
+            onBubbleMiniLose = null;
+        }
     }
 
     public override void LoseLevel()
     {
         base.LoseLevel();
-        LunaManager.ins.ShowEndCard();
+       
     }
-
     protected override void OnLoseLevel()
     {
         base.OnLoseLevel();
+        if (isBubbleMiniLevel)
+        {
+            isBubbleMiniLevel = false;
 
+            gameObject.SetActive(false);
+
+            onBubbleMiniLose?.Invoke();
+            onBubbleMiniWin = null;
+            onBubbleMiniLose = null;
+        }
+        LunaManager.ins.ShowEndCard();
     }
 
     public int GetBoosterUsed(int boosterId)
@@ -352,8 +379,7 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
             default:
                 break;
         }
-
-
+        
         if (IsUsingBooster) return;
 
         if (draggingSlot != null) return;
@@ -429,7 +455,6 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     public void MouseMove(Vector3 screenPoint, InputSource inputSource)
     {
         if (draggingSlot == null) return;
-
         Vector3 hitPoint = draggingSlot.DragTarget.position;
         raycaster.PlaneRaycast(screenPoint, out hitPoint);
         draggingSlot.Move(hitPoint);
@@ -598,6 +623,92 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
 #endif
     #endregion
 
+    public void StartBubbleMiniLevel(int defaultItemId, int bubbleItemId, int numberOfCells, System.Action onWin, System.Action onLose)
+    {
+        isBubbleMiniLevel = true;
+        onBubbleMiniWin = onWin;
+        onBubbleMiniLose = onLose;
+
+        countMoveCurrent = 0;
+        isResolving = false;
+        isUsingBooster = false;
+
+        gameObject.SetActive(true);
+
+        PrepareMiniLevel(defaultItemId, bubbleItemId);
+    }
+    private void PrepareMiniLevel(int itemAId, int itemBId)
+{
+    // chọn nguồn cell cho mini level
+    List<Cell> targetCells = (miniLevelCells != null && miniLevelCells.Count >= 3) ? miniLevelCells : cells.Take(3).ToList();
+
+    if (targetCells.Count < 3)
+    {
+        Debug.LogError("Mini level requires at least 3 cells.");
+        return;
+    }
+
+    // Init cell nếu cần
+    foreach (var c in targetCells)
+    {
+        c.Initialize();
+        c.DestroyAllElements();
+        c.ClearAllLayer();
+        c.gameObject.SetActive(true);
+
+        // reset soldout visual nếu bạn có method riêng thì gọi method đó
+        c.isSoldOut = false;
+    }
+
+    // Fill pattern:
+    // Cell1: A A _
+    // Cell2: B B _
+    // Cell3: A B _
+    SetupCellTopLayer_2Items(targetCells[0], itemAId, itemAId);
+    SetupCellTopLayer_2Items(targetCells[1], itemBId, itemBId);
+    SetupCellTopLayer_2Items(targetCells[2], itemAId, itemBId);
+
+    // Nếu chỉ muốn đúng 3 cell được dùng, có thể ẩn các cell khác
+    foreach (var c in cells)
+    {
+        if (!targetCells.Contains(c))
+        {
+            c.DestroyAllElements();
+            c.ClearAllLayer();
+            c.gameObject.SetActive(false);
+        }
+    }
+
+    // camera bounds nếu cần (nên truyền list 3 cell vào UpdateBounds)
+    generator.UpdateBounds(targetCells);
+    //CameraController.Instance.UpdateCamera(generator.Bounds);
+
+    // bật input
+    SetInputSource(playerInputHandler);
+
+    // countdown nếu cần
+    // StartCountdown(generator.Duration);
+    // PauseCountdown(false);
+}
+
+private void SetupCellTopLayer_2Items(Cell cell, int firstItemId, int secondItemId)
+{
+    if (cell == null) return;
+
+    int slotCount = cell.Slots.Length;
+    if (slotCount < 3)
+    {
+        Debug.LogWarning($"Cell {cell.name} has less than 3 slots. Pattern AA_/BB_/AB_ expects 3 slots.");
+    }
+
+    int[] topLayer = new int[slotCount];
+    // để trống mặc định = 0
+    if (slotCount > 0) topLayer[0] = firstItemId;
+    if (slotCount > 1) topLayer[1] = secondItemId;
+
+    cell.AddLayer(topLayer);
+    cell.FillElements();
+}
     private void StartCountdown(int seconds)
     {
 
@@ -680,10 +791,10 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
     protected virtual void CheckWinLose()
     {
         if (IsResolving) return;
-
-        if (IsAllCellEmpty())
+        Debug.Log("CheckWinLose");
+        if (IsAllCellCompletedOrEmpty())
         {
-
+            Debug.Log("IsAllCellCompleted");
             WinLevel();
         }
         else if (IsAllCellFull())
@@ -726,6 +837,14 @@ public class ClassicLevelController : LevelController, IPlayerInputListener
         foreach (var item in cells)
         {
             if (item.HasElement) return false;
+        }
+        return true;
+    }
+    protected bool IsAllCellCompletedOrEmpty()
+    {
+        foreach (var item in cells)
+        {
+            if (!item.IsCompleted && !item.IsEmpty) return false;
         }
         return true;
     }

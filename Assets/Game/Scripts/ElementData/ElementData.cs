@@ -13,6 +13,7 @@ public class ElementData : ScriptableObject, IIdentify<int> {
     [SerializeField] private ItemStack price;
     [System.NonSerialized] private ElementItem prefabLoaded;
     public int Id => id;
+    public Sprite Icon => icon;
     public ElementItem Prefab {
         get {
             if (prefabLoaded == null) {

@@ -64,7 +64,7 @@ public class DragDropTutorial : Tutorial {
 
     private void OnDisable()
     {
-        StopTutorial();
+        //StopTutorial();
     }
 
     public override void StopTutorial() {

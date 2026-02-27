@@ -71,22 +71,6 @@ MonoBehaviour:
     upToDate: 0
     keywords:
     - OUTLINE_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - OUTLINE_ON
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - OUTLINE_ON
     - UNDERLAY_ON
   - shaderCompilerPlatform: 9
     shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
@@ -112,24 +96,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords:
-    - UNITY_UI_ALPHACLIP
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - OUTLINE_ON
-    - UNITY_UI_ALPHACLIP
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - OUTLINE_ON
     - UNITY_UI_ALPHACLIP
   - shaderCompilerPlatform: 5
     shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
@@ -166,24 +132,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords:
-    - UNITY_UI_CLIP_RECT
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - OUTLINE_ON
-    - UNITY_UI_CLIP_RECT
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - OUTLINE_ON
     - UNITY_UI_CLIP_RECT
   - shaderCompilerPlatform: 5
     shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
@@ -231,6 +179,7 @@ MonoBehaviour:
     upToDate: 0
     keywords:
     - OUTLINE_ON
+    - UNDERLAY_ON
     - UNITY_UI_ALPHACLIP
     - UNITY_UI_CLIP_RECT
   - shaderCompilerPlatform: 9
@@ -241,6 +190,7 @@ MonoBehaviour:
     upToDate: 0
     keywords:
     - OUTLINE_ON
+    - UNDERLAY_ON
     - UNITY_UI_ALPHACLIP
     - UNITY_UI_CLIP_RECT
   - shaderCompilerPlatform: 5
@@ -251,9 +201,6 @@ MonoBehaviour:
     upToDate: 0
     keywords:
     - OUTLINE_ON
-    - UNDERLAY_ON
-    - UNITY_UI_ALPHACLIP
-    - UNITY_UI_CLIP_RECT
   - shaderCompilerPlatform: 9
     shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
     passType: 0
@@ -262,9 +209,92 @@ MonoBehaviour:
     upToDate: 0
     keywords:
     - OUTLINE_ON
-    - UNDERLAY_ON
+  - shaderCompilerPlatform: 5
+    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - UNITY_UI_ALPHACLIP
+    - OUTLINE_ON
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - UNITY_UI_ALPHACLIP
+    - OUTLINE_ON
+  - shaderCompilerPlatform: 5
+    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - UNITY_UI_CLIP_RECT
+    - OUTLINE_ON
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - UNITY_UI_CLIP_RECT
+    - OUTLINE_ON
+  - shaderCompilerPlatform: 5
+    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
     - UNITY_UI_ALPHACLIP
     - UNITY_UI_CLIP_RECT
+    - OUTLINE_ON
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 4800000, guid: fe393ace9b354375a9cb14cdbbc28be4, type: 3}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - UNITY_UI_ALPHACLIP
+    - UNITY_UI_CLIP_RECT
+    - OUTLINE_ON
+  - shaderCompilerPlatform: 5
+    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords: []
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords: []
+  - shaderCompilerPlatform: 5
+    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - PIXELSNAP_ON
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 0
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - PIXELSNAP_ON
   - shaderCompilerPlatform: 5
     shader: {fileID: 10708, guid: 0000000000000000f000000000000000, type: 0}
     passType: 1
@@ -324,22 +354,6 @@ MonoBehaviour:
     keywords:
     - _STRAIGHT_ALPHA_INPUT
   - shaderCompilerPlatform: 5
-    shader: {fileID: 4800000, guid: 1e8a610c9e01c3648bac42585e5fc676, type: 3}
-    passType: 8
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 4800000, guid: 1e8a610c9e01c3648bac42585e5fc676, type: 3}
-    passType: 8
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 5
     shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
     passType: 4
     passId: 0
@@ -373,124 +387,6 @@ MonoBehaviour:
     keywords:
     - DIRECTIONAL
     - LIGHTPROBE_SH
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - SHADOWS_SCREEN
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - SHADOWS_SCREEN
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - LIGHTPROBE_SH
-    - SHADOWS_SCREEN
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - LIGHTPROBE_SH
-    - SHADOWS_SCREEN
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - LIGHTPROBE_SH
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - LIGHTPROBE_SH
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - SHADOWS_SCREEN
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - SHADOWS_SCREEN
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - LIGHTPROBE_SH
-    - SHADOWS_SCREEN
-    - VERTEXLIGHT_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10703, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 4
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - DIRECTIONAL
-    - LIGHTPROBE_SH
-    - SHADOWS_SCREEN
-    - VERTEXLIGHT_ON
   - shaderCompilerPlatform: 5
     shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
     passType: 1
@@ -505,38 +401,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords: []
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - POINT
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - POINT
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SPOT
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SPOT
   - shaderCompilerPlatform: 5
     shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
     passType: 2
@@ -551,52 +415,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords: []
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10701, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords: []
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords: []
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - PIXELSNAP_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 10753, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - PIXELSNAP_ON
   - shaderCompilerPlatform: 5
     shader: {fileID: 10721, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
@@ -769,40 +587,6 @@ MonoBehaviour:
     keywords: []
   - shaderCompilerPlatform: 5
     shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-    - _ALPHABLEND_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 1
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-    - _ALPHABLEND_ON
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
     passId: 4
     subShaderIndex: 0
@@ -822,23 +606,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords:
-    - _ALPHABLEND_ON
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 4
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - _ALPHABLEND_ON
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 0
-    passId: 4
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - _ALPHABLEND_ON
     - _FADING_ON
   - shaderCompilerPlatform: 9
     shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
@@ -847,9 +614,42 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords:
-    - _ALPHABLEND_ON
     - _FADING_ON
   - shaderCompilerPlatform: 5
+    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 4
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - _ALPHABLEND_ON
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 4
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - _ALPHABLEND_ON
+  - shaderCompilerPlatform: 5
+    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 4
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - _FADING_ON
+    - _ALPHABLEND_ON
+  - shaderCompilerPlatform: 9
+    shader: {fileID: 211, guid: 0000000000000000f000000000000000, type: 0}
+    passType: 0
+    passId: 4
+    subShaderIndex: 0
+    upToDate: 0
+    keywords:
+    - _FADING_ON
+    - _ALPHABLEND_ON
+  - shaderCompilerPlatform: 5
     shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
     passType: 1
     passId: 0
@@ -863,38 +663,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords: []
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - POINT
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - POINT
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SPOT
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 1
-    passId: 0
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SPOT
   - shaderCompilerPlatform: 5
     shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
     passType: 2
@@ -909,22 +677,6 @@ MonoBehaviour:
     subShaderIndex: 0
     upToDate: 0
     keywords: []
-  - shaderCompilerPlatform: 5
-    shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
-  - shaderCompilerPlatform: 9
-    shader: {fileID: 6, guid: 0000000000000000f000000000000000, type: 0}
-    passType: 8
-    passId: 2
-    subShaderIndex: 0
-    upToDate: 0
-    keywords:
-    - SHADOWS_DEPTH
   - shaderCompilerPlatform: 5
     shader: {fileID: 207, guid: 0000000000000000f000000000000000, type: 0}
     passType: 0
@@ -1142,7 +894,7 @@ MonoBehaviour:
     upToDate: 1
     keywords: []
   _excludedShaderVariants: []
-  version: 451
+  version: 921
   _shaderParsedShaders:
   - ParsedSubShaders:
     - Index: 0

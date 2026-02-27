@@ -30,11 +30,11 @@ public class LevelController : MonoBehaviour {
     }
 
     public virtual void WinLevel(bool isWinBySkip = false) {
-        if (parent != null)
+        /*if (parent != null)
         {
             parent.WinLevel();
             return;
-        }
+        }*/
 
         OnWinLevel();
     }
